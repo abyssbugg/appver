@@ -1,0 +1,1774 @@
+x
+`
+H
+\
+p
+Updatest/AppDelegate.swift
+Updatest/MainSplitViewController.swift
+Updatest.MainSplitViewController
+init(nibName:bundle:)
+Updatest/MainWindowController.swift
+Updatest.MainWindowController
+init(window:)
+isInspectorVisible
+chevron.backward
+dockAndMenuBar
+menuBarOnly
+dockOnly
+termsAndPrivacyAccepted
+termsAcceptedVersion
+hasAppManagementPermission
+hasCompletedWelcomeTour
+welcomeTourCompletedVersion
+disableMASAdoption
+selectedAppearance
+com.apple.Terminal
+enableMASUpdates
+enableElectronUpdates
+enableGitHubUpdates
+autoRefreshInterval
+showBrewAdoption
+showAllSparkleUpdates
+suppressTerminalAlert
+suppressManualAdoptionAlert
+suppressManualSourceAlert
+suppressManualSourceRemovalAlert
+showsNoUpdateSourceNotice
+hiddenNoUpdateSourceNoticeApps
+suppressUpdateAllAlert
+suppressOpenAppsAlert
+suppressSingleOpenAppAlert
+showSecurityInfo
+showsSecurityDetails
+showUnverifiedUpdates
+showIncompatibleOSUpdates
+showHomebrewPreReleaseUpdates
+includesAPIUpdatesInBadgeCount
+showsListReleaseNotes
+customDiscoveryLocations
+showAPIPreReleaseUpdates
+showLowConfidenceAPIUpdates
+Updatest/AppState.swift
+Auto
+Light
+Dark
+suspendedLicenseInstanceId
+lastAutoRefreshDate
+x-apple.systempreferences:com.apple.preference.security?Privacy_AppBundles
+Failed to create App Management settings URL
+ launch at login: 
+https://api.updatest.network
+hw.optional.arm64
+Homebrew will stop managing this app. The app stays installed, and Updatest keeps checking it for updates from its other sources.
+Updatest is looking in apps for their GitHub repositories. Apps it finds get GitHub releases as an update source.
+Updatest/SystemAppStateAccess.swift
+NSScrollAnimationEnabled
+Updatest/UpdatestApp.swift
+Visit our Website...
+https://updatest.app
+Frequently Asked Questions...
+Report an Issue...
+https://updatest.app/howto/
+https://updatest.app/faq
+Show Welcome Tour
+graduationcap.fill
+Updatest/AdoptionCoordinator.swift
+ to Homebrew (this may take a moment)...
+Adoption cancelled
+Adoption completed successfully
+Homebrew couldn't adopt it, and didn't say why.
+Waiting in queue...
+Updatest/APICoordinator.swift
+Checking for fresh data
+Failed to remove rejected license from keychain: 
+rejectedLicenseInstanceId
+Failed to access keychain
+Failed to store refreshed license details in keychain
+Failed to load stored license: 
+Your Updatest Network subscription has expired. Renew it to keep using the Updatest Network
+Could not restore Updatest Network updates for 
+Could not ignore Updatest Network update: 
+app.updatest.Updatest
+Update found for 
+Pre-release update found for 
+No Updatest Network updates available
+Using cached Updatest Network data until next scheduled check
+: using its own update mechanism instead of Updatest Network
+MAS CLI is not installed. Install from https://github.com/mas-cli/mas
+Homebrew is not installed. Install from https://brew.sh
+System environment is not ready. Network connection required.
+App cannot be adopted by Homebrew
+No update available for this app
+An adoption operation is already in progress
+An update operation is already in progress
+Discovery is already in progress
+Updatest/DiscoveryCoordinator.swift
+Updatest/ApplicationStore.swift
+: cleared stale Updatest Network cache after version update to 
+[UPDATEST NETWORK] 
+: cleared Updatest Network cache (app has managed update mechanism)
+: cleared stale Updatest Network update (version 
+ is now current or newer)
+: cleared stale Updatest Network update (now at 
+: cleared Updatest Network update (app has managed update mechanism)
+Swift/arm64e-apple-macos.swiftinterface
+Fatal error
+Duplicate values for key: '
+Updatest/FormulaStore.swift
+Detected cask change: 
+Detected formula change: 
+Detected pin change: 
+Detected formula removal: 
+Detected cask removal: 
+Updatest/FileSystemCoordinator.swift
+Detected app update: 
+Detected app removal: 
+Detected new app: 
+/var/homebrew/pinned
+/var/homebrew/pinned_casks
+/opt/homebrew/Library/Homebrew
+/usr/local/Homebrew/Library/Homebrew
+runPgrepCheck(pattern:)
+uninstall_artifacts
+Updatest/StartupCoordinator.swift
+CFBundleDisplayName
+CFBundleShortVersionString
+observeStartupConditions()
+Updatest/SystemUpdateCoordinator.swift
+ couldn't be installed. 
+Kept the last check's System updates (
+Updatest/UpdateCoordinator.swift
+Checking for updates...
+Discovering apps...
+Some of these updates need your administrator password. You'll only be asked once.
+Packages outdated: 
+[UPDATER] Homebrew update check skipped due to errors - non-Homebrew sources checked successfully
+Homebrew update check failed. Non-Homebrew updates are shown.
+Update checks done after 
+ apps, starting 
+Kept the last check's results for 
+ apps; checking 
+ packages from the last launch while they're checked
+ packages from the last check (
+) while they're checked again
+), which is recent, so only what's new or changed since is checked
+modificationDate
+bundleIdentifier
+temporaryIgnoreExpiration
+temporarySkipExpiration
+alternateSkippedVersion
+alternateSkipExpiration
+apiUpdatesIgnored
+unverifiedUpdatePreference
+managedUpdaterInfo
+releaseNotesText
+alternativeCasks
+incompatibleVersions
+discoveryFailedSources
+candidateUpdates
+userSelectedFiles
+fileProviderDomain
+removableVolumes
+nearbyInteraction
+speechRecognition
+systemAdministration
+Full Disk Access
+Input Monitoring
+Screen Recording
+User Selected Files
+Removable Volumes
+Documents Folder
+Downloads Folder
+Media & Apple Music
+Nearby Interaction
+Speech Recognition
+Motion & Fitness
+System Administration
+camera
+microphone
+location
+contacts
+calendars
+reminders
+photos
+appleEvents
+bluetooth
+homeKit
+health
+motion
+faceID
+localNetwork
+focusStatus
+mediaLibrary
+downloadsFolder
+picturesFolder
+musicFolder
+moviesFolder
+documentsFolder
+desktopFolder
+networkVolumes
+screenCapture
+inputMonitoring
+fullDiskAccess
+accessibility
+Apps with this access can view and send email, edit contacts and photos, monitor your keyboard, track websites, record your screen, control any app on your Mac, and more.
+Allow the applications below to access data like Mail, Messages, Safari, Home, Time Machine backups, and certain administrative settings for all users on this Mac.
+Allow the applications below to monitor input from your keyboard even while using other applications.
+Allow the applications below to record the content of your screen and audio, even while using other applications.
+Allow the applications below to access files you choose in Open and Save dialogs.
+Allow the applications below to access files from file providers, such as cloud storage services.
+Allow the applications below to access data on network file shares.
+Allow the applications below to access data on removable storage while attached to your computer.
+Allow the applications below to access files on your desktop.
+Allow the applications below to access files in your Documents folder.
+Allow the applications below to access files in your Movies folder.
+Allow the applications below to access files in your Music folder.
+Allow the applications below to access files in your Pictures folder.
+Allow the applications below to access files in your Downloads folder.
+Allow the applications below to access Apple Music, your music and video activity, and your media library.
+Allow the applications below to see and share your Focus status.
+Allow the applications below to find and interact with nearby devices.
+Allow the applications below to find and communicate with devices on your local network.
+Allow the applications below to use Face ID.
+Allow the applications below to access speech recognition. Speech recognition sends recorded voice to Apple to process your requests.
+Allow the applications below to access your motion and fitness activity.
+Allow the applications below to access your health data.
+Allow the applications below to access home data.
+Allow the applications below to use Bluetooth.
+Allow the applications below to make changes that need an administrator's name and password.
+Allow the applications below to control other applications. This will provide access to documents and data in those applications, and to perform actions with them.
+Allow the applications below to access your photos.
+Allow the applications below to access your reminders.
+Allow the applications below to access your calendars.
+Allow the applications below to access your contacts.
+Allow the applications and services below to determine your location.
+Allow the applications below to access your microphone.
+Allow the applications below to access your camera.
+internaldrive.fill
+rectangle.dashed.badge.record
+externaldrive.connected.to.line.below.fill
+externaldrive.fill
+menubar.dock.rectangle
+photo.on.rectangle
+arrow.down.circle.fill
+dot.radiowaves.left.and.right
+gearshape.2.fill
+person.crop.circle.fill
+homebrew
+electron
+manual
+api
+other
+estimatedCompletion
+queued
+downloading
+adopting
+verifying
+completed
+failed
+cancelled
+adoptionRequiresSudo
+hasManualInstaller
+isInstallPathPackage
+directInstallBlocker
+minimumMacOSVersion
+minimumMacOSRequirement
+requiresAppleSilicon
+installedVersion
+isInstalledOnRequest
+replacementFormula
+minimumOSVersion
+/opt/homebrew/bin/brew
+/usr/local/bin/brew
+/opt/homebrew/bin/mas
+/usr/local/bin/mas
+com.microsoft.autoupdate2
+hasMicrosoftAutoUpdate
+defaultBrowserName
+notarizationStatus
+gatekeeperStatus
+certificateStatus
+Updatest Network
+Homebrew Catalog
+App Store lookup failed: 
+Update timed out - the operation took too long to complete
+Failed to check system environment
+Homebrew only adopts an app at the version its cask installs.
+' is already managing another application at '
+', so it can't be adopted.
+' is already installed.
+' not found. Please check the cask name and try again.
+iOS apps must be updated through the Mac App Store
+Failed to load application bundle
+Update is already in progress for this application
+Unable to update 
+Update source is not supported
+Missing App Store information
+Missing Homebrew cask information
+No update available for this application
+Failed to trigger Sparkle update
+Sparkle framework not found in application bundle
+Unknown purchase result
+Purchase is pending approval
+Update cancelled by user
+Product not found in App Store
+Invalid App Store application ID
+Failed to parse Homebrew output - the data format is invalid
+App Store opened - please complete the update there
+MAS CLI is not installed - App Store opened for update
+MAS command failed to execute
+Homebrew command timed out after 
+. Large packages like Qt may require more time to build.
+Homebrew command failed to execute
+Homebrew is not installed on this system
+Directory not found: 
+all
+updates
+adoptable
+skipped
+outOfSync
+ignored
+ignoredByYou
+ignoredSetapp
+ignoredTestFlight
+ignoredAdoption
+ignoredAPI
+ignoredPinned
+missingApp
+warningHomebrew
+warningSparkle
+deprecatedHomebrew
+disabledHomebrew
+Cask App Missing
+Homebrew Adoption
+exclamationmark.octagon
+exclamationmark.triangle
+shippingbox.and.arrow.backward
+square.stack.3d.up
+arrow.triangle.2.circlepath
+arrow.down.circle
+Homebrew hasn't disabled anything it manages here.
+Homebrew hasn't deprecated anything it manages here.
+No apps with Sparkle warnings were found.
+No apps with Homebrew warnings were found.
+No casks with missing apps were found.
+Nothing here is pinned in Homebrew.
+You haven't ignored any apps from Updatest Network.
+You haven't ignored any apps from Homebrew adoption.
+No TestFlight beta apps were found.
+No Setapp apps were found.
+You haven't manually ignored any items.
+You haven't ignored any items.
+Homebrew's record matches every app it installed.
+You haven't skipped any updates.
+No apps with matching Homebrew casks were found.
+Everything is up to date.
+No items were found.
+Nothing Disabled in Homebrew
+Nothing Deprecated in Homebrew
+No Sparkle Warnings
+No Homebrew Warnings
+No Casks with Missing Apps
+No Apps Ignored from Updatest Network
+No Apps Ignored from Homebrew Adoption
+No TestFlight Apps
+No Ignored Items
+No Packages Out of Sync
+No Skipped Updates
+No Adoptable Apps
+Sparkle Warnings
+Homebrew Warnings
+Updatest Network Ignored
+Adoption Ignored
+requiresAuthentication
+None
+System
+Manual
+Manually
+Daily
+Weekly
+Monthly
+newestHighConfidence
+newestStableHighConfidence
+high
+medium
+low
+electronProvider
+deviceReportRefreshed
+ of participating Macs reporting this app have reported version 
+ of participating Macs reporting this app) 
+ reported version 
+/latest-mac-universal.yml
+/latest-mac-arm64.yml
+updaterCacheDirName
+supportsAutoUpdate
+generic
+github
+s3
+spaces
+keygen
+snapStore
+custom
+squirrelServer
+availableVersion
+searchesWithoutMatch
+repositoriesToConfirm
+updaterBundleIdentifier
+cask
+supportsAutomaticUpdates
+usedFallbackDetection
+minimumSystemVersion
+maximumSystemVersion
+apps
+packages
+system
+search
+searchResults
+systemUpdates
+applications
+formulae
+dependency
+casks
+appStore
+homebrewCatalog
+sparkle
+gitHub
+managedUpdater
+noLocalSource
+questionmark.app
+chevron.left.forwardslash.chevron.right
+arrow.down.app.dashed
+Every app has an update source on this Mac.
+No apps have manually configured update sources.
+The Updatest Network doesn't check any of these apps.
+No apps with a managed updater were found.
+No Electron apps were found.
+No apps with GitHub release updates were found.
+No apps with Homebrew Catalog update sources were found.
+No apps using Sparkle for updates were found.
+No apps installed via Homebrew Cask were found.
+No apps from the Mac App Store were found.
+No Apps Without a Local Source
+No Manual Sources
+No Updatest Network Apps
+No Managed Updater Apps
+No Electron Apps
+No Homebrew Catalog Apps
+No Homebrew Casks
+No App Store Apps
+softwareUpdate
+installing
+appleSiliconRequired
+insecureDownload
+unversioned
+nestedDownload
+manualInstaller
+installSteps
+moreThanApp
+packageOptions
+noApp
+packageLocation
+newerMacOS
+apiSkippedVersions
+temporarySkipExpirations
+temporaryAPISkipExpirations
+temporaryIgnoreExpirations
+adoptionIgnoredApps
+apiUpdatesIgnoredApps
+unverifiedUpdatePreferences
+ignoredFormulaVersions
+temporaryFormulaSkipExpirations
+temporaryFormulaIgnoreExpirations
+ignoredSystemItems
+skippedSystemVersions
+temporarySystemSkipExpirations
+temporarySystemIgnoreExpirations
+applicationsCheckedAt
+applicationsCheckSettings
+homebrewRefreshedAt
+formulaeCheckedAt
+formulaeCheckFailed
+checkedFormulaVersions
+systemInstalledVersions
+systemCheckFailed
+isUpdateAvailable
+useGlobalSetting
+alwaysShow
+neverShow
+Invalid number of keys found, expected one.
+Grant Permission...
+ to install the update
+Download the installer in 
+Download the update in 
+Open the GitHub release in 
+Open the App Store to install the update
+Open Microsoft AutoUpdate to install the update
+ to check for the update other Macs reported
+Open Settings to allow Updatest to update apps
+Sync with Homebrew
+Sync with Homebrew (
+Open Microsoft AutoUpdate
+Download Installer
+Open GitHub Release
+Open in App Store
+Update (With Password)
+available
+updating
+updated
+X-Updatest-Client
+instance_not_found
+activation_limit
+This license is already active on the maximum number of Macs. Deactivate one from Manage Activations, then try again
+This license key isn't valid
+This license key isn't valid for the Updatest Network
+This Mac is no longer activated. Please re-enter your license key
+Your license has been disabled. Please contact 
+help@updatest.app
+Could not reach Updatest Network for license request
+Updatest Network license request unavailable
+Couldn't reach the Updatest Network to free this Mac's activation. Please check your internet connection and try again
+Updatest Network had no activation to free for this license
+Couldn't reach the Updatest Network. Please check your internet connection and try again
+Invalid or expired license key
+application/json
+Could not reach Updatest Network, will retry next cycle
+Sync failed, will retry next cycle
+Service temporarily unavailable, will retry next cycle
+Recently synced, using cached data until next scheduled check
+Sync unavailable
+Updatest Network rejected the license
+https://itunes.apple.com/lookup?bundleId=
+&limit=1&cacheKey=
+invalid lookup URL for 
+no HTTP response
+unreadable response
+listing is missing required fields
+currentVersionReleaseDate
+minimumOsVersion
+https://itunes.apple.com/lookup?id=
+App Store ID lookup failed for 
+ is an App Store app with no store listing
+Wrapper/iTunesMetadata.plist
+iTunesMetadata.plist
+Updatest/AppStoreService.swift
+[_\-\s]\d+(\.\d+)*$
+Failed to parse cask info for 
+' is already installed
+Failed to add tap: 
+' is already managing another app at: 
+Removed Homebrew's record of 
+ into Homebrew...
+Homebrew didn't adopt 
+: the installed version differs from the cask's
+ adopted successfully
+Didn't adopt with 
+existing App is different
+bundle short version
+: Homebrew couldn't read the cask
+brew_api_etag.txt
+https://formulae.brew.sh/api/cask.json
+Brew API fetch: 
+Brew API revalidated (304): 
+installed_versions
+Homebrew catalog: 
+Failed to read pipe output: 
+Homebrew needs your administrator password to 
+Couldn't set up password prompts for 
+Executable not found at path: 
+File is not executable: 
+HOMEBREW_NO_AUTO_UPDATE
+HOMEBREW_NO_INSTALL_CLEANUP
+HOMEBREW_NO_ENV_HINTS
+Failed to launch process: 
+No output captured
+Brew lock conflict (attempt 
+Brew command failed: 
+Brew outdated stderr: 
+please wait for it to finish
+desc\s+"([^"]+)"
+homepage\s+"([^"]+)"
+license\s+"([^"]+)"
+Details for casks from third-party taps couldn't be loaded
+missing metadata
+Homebrew cask data loaded: 
+unable to determine .app bundle
+Homebrew receipts: 
+Updatest/BrewMetadataService.swift
+Loading Homebrew cask data...
+runtime_dependencies
+installed_on_request
+Updatest/BrewReceiptService.swift
+/.metadata/INSTALL_RECEIPT.json
+/INSTALL_RECEIPT.json
+corrupted metadata
+Updatest/BrewService.swift
+Homebrew formulae
+Brew update failed: 
+Brew update completed with warnings
+update(force:command:)
+Updatest/BrewUpdateService.swift
+Homebrew's formula catalog couldn't be read: 
+Homebrew's formula catalog couldn't be read (HTTP 
+Updatest/FormulaDeprecationService.swift
+Package update verified: 
+Package update failed verification: 
+Update did not complete
+Updating formulae...
+Updating casks...
+Batch formula update command exited with error (will verify individual results): 
+Cask update for 
+ exited with error: 
+[UPDATER] Batch cask update was cancelled
+Package update verified despite command error: 
+Update cancelled
+Package updated before the batch was cancelled: 
+Batch package update finished: 
+[UPDATER] Batch formula update was cancelled
+application/vnd.github+json
+https://api.github.com/repos/Homebrew/brew/releases/latest
+Homebrew couldn't update itself to 
+No program Updatest can run was found at 
+ didn't answer as Homebrew when asked for its version.
+Updatest/HomebrewStatusService.swift
+Couldn't uninstall 
+Contents/Resources
+out/vs/code/electron-main/main.js
+out/bootstrap.js
+Contents/Resources/build_info.json
+https://github.com/
+UPDATE_ENDPOINT\s*[=:]\s*['"`]([^'"`]+)['"`]
+NEW_UPDATE_ENDPOINT\s*[=:]\s*['"`]([^'"`]+)['"`]
+updateURL\s*[=:]\s*['"`]([^'"`]+)['"`]
+feedURL\s*[=:]\s*['"`]([^'"`]+)['"`]
+setFeedURL\s*\(\s*['"`]([^'"`]+)['"`]
+autoUpdater\.setFeedURL\s*\(\s*\{\s*url\s*:\s*['"`]([^'"`]+)['"`]
+\|\|\s*['"`](https?://[^'"`]*update[^'"`]*)['"`]
+['"`](https?://updates?\.[^'"`]+)['"`]
+['"`](https?://update\.electronjs\.org/[^'"`]+)['"`]
+app_bootstrap/Constants.js
+common/updater.js
+update.electronjs.org
+Contents/Frameworks/Electron Framework.framework
+Contents/Resources/app-update.yml
+Contents/Resources/app.asar
+Contents/Resources/app
+[/-]v?(\d+\.\d+\.\d+)
+[/-](\d+\.\d+\.\d+)
+version[/-]?(\d+\.\d+\.\d+)
+updates.discord.com
+update.code.visualstudio.com
+?platform=osx&version=
+https://update.electronjs.org/
+https://discord.com/api/updates/
+https://api.github.com/repos/
+/releases/latest
+application/vnd.github.v3+json
+browser_download_url
+electron-angular
+Contents/Frameworks/Squirrel.framework
+releases?per_page=
+CFBundleExecutable
+Contents/Info.plist
+Found GitHub releases for 
+'s GitHub releases again: 
+'s releases aren't for the Mac
+ isn't named as it is
+Updatest/GitHubRepositoryService.swift
+/releases/expanded_assets/
+<span[^>]*class="Label[^"]*"[^>]*>\s*Pre-release\s*</span>
+Updatest/GitHubService.swift
+https://api.github.com/rate_limit
+X-RateLimit-Remaining
+X-RateLimit-Reset
+app_preferences.json
+manual_source_cache.json
+Failed to create support directory: 
+Failed to save app preferences: 
+Failed to save manual sources: 
+Failed to load manual sources: 
+Failed to clear app preferences at 
+Failed to load app preferences: 
+Failed to delete value from keychain for account 
+Failed to retrieve value from keychain for account 
+Failed to store value in keychain for account 
+Failed to delete license from keychain: 
+Failed to load license from keychain: 
+Invalid license data in keychain
+Failed to store license in keychain: 
+Could not update license in keychain (
+Couldn't keep this check's results for the next launch: 
+migrationVersion
+Failed to create support directory for JSON migration: 
+ignored.backup.json
+updatest_network_cache.json
+brew_api_cache.json
+ still in cache directory: 
+ JSON cache file
+ to Application Support
+Failed to relocate 
+ to support directory: 
+Could not compare modification dates for 
+; leaving both copies in place for retry
+Failed to replace stale 
+ in support directory: 
+selectedSidebarCategory
+selectedContentCategory
+File migration to v
+ incomplete; will retry on next launch
+community_cache.json
+Failed to remove old 
+enableAPIUpdates
+showIgnoredInAllFilter
+showSkippedInAllFilter
+currentApplicationFilters
+showCompatibleBadge
+formulaeFilterMode
+apiLastSyncTimestamp
+apiFoundVersions
+userOverrideMASCLIWarning
+sidebarUpdatesExpanded
+sidebarInstalledExpanded
+sidebarSourcesExpanded
+sidebarSourcesAppsExpanded
+sidebarSourcesCLTExpanded
+isSidebarVisible
+useBrewForceUpgrade
+enableInAppUpdates
+ obsolete Updatest settings
+SUPublicDSAKeyFile
+Contents/Frameworks
+Sparkle.framework
+run(operation:appName:timeout:)
+Updatest/SparkleService.swift
+Sparkle update timed out for 
+Starting Sparkle update for 
+ update failed: 
+Update completed successfully
+ updated successfully
+Installing update...
+Extracting update...
+Downloading update...
+ absolute timeout after 
+checkApp(_:bundle:showAllSparkleUpdates:macOSCompatibility:cacheKey:softTimeout:)
+ didn't quit, so it was force quit
+Updatest/AppOpenService.swift
+: administrator password requested
+: password prompt cancelled
+: using the administrator password entered earlier
+: the administrator password was incorrect
+[SYSTEM] Password prompts stopped responding
+Updatest/AskpassService.swift
+[UPDATER] Updatest quit while an administrator password was still being checked
+startExclusiveBatch()
+Updatest/DiscoveryService.swift
+/Applications/Utilities
+Not scanning subfolders of 
+: treated as the install folder for 
+Homebrew cask data couldn't be loaded: 
+INSTALL_RECEIPT.json
+s for Homebrew cask data
+CFBundleIdentifier
+Failed to detect MAS CLI version: 
+checkNetworkPath()
+Updatest/EnvironmentService.swift
+Updatest/FileSystemMonitor.swift
+Path does not exist for monitoring: 
+Failed to open file descriptor for path: 
+/usr/bin/codesign
+Failed to read entitlements for 
+No system proxy detected
+Invalid proxy configuration
+Invalid PAC URL: 
+https://formulae.brew.sh
+[NETWORK] Failed to resolve proxies from PAC file
+Direct connection
+Proxy detected: 
+Notarized Developer ID
+com.apple.security.app-sandbox
+version=0x[0-9a-fA-F]+
+library-validation
+Apple Development
+Apple Distribution
+Apple Mac OS Application Signing
+/Library/Preferences/com.apple.SoftwareUpdate.plist
+Updatest/SoftwareUpdateNotesService.swift
+60b55e25-a8ed-4f45-826c-c1495a4ccc65
+SUDocumentationID
+https://gdmf.apple.com/v2/assets
+com.apple.MobileAsset.SoftwareUpdateDocumentation
+<p\s+class="p1"\s*>([\s\S]*?)</p>
+<p><b>$1</b></p>
+com.apple.MobileAsset.MacSoftwareUpdate
+/System/Library/CoreServices/SystemVersion.plist
+ProductBuildVersion
+IODeviceTree:/
+hw.model
+Turn Off Touch ID for sudo
+Updatest needs your administrator password to change how sudo signs you in.
+Couldn't change Touch ID for sudo
+Turn On Touch ID for sudo
+Couldn't read /etc/pam.d/sudo_local
+Updatest/SudoTouchIDService.swift
+s/^([[:space:]]*
+auth[[:space:]]+[^[:space:]#]+[[:space:]]+([^[:space:]#]*\/)?pam_tid\.so(\.[0-9]+)?([[:space:]].*)?
+/etc/pam.d/sudo_local
+Touch ID for sudo turned 
+s/^([[:space:]]*)#[[:space:]]*(
+auth[[:space:]]+sufficient[[:space:]]+([^[:space:]#]*\/)?pam_tid\.so(\.[0-9]+)?([[:space:]].*)?
+auth       sufficient     pam_tid.so
+^[[:space:]]*#[[:space:]]*
+/usr/sbin/pkgutil
+command-line-tools
+Command Line Tools for Xcode
+Command Line Tools
+com.apple.pkg.CLTools_Executables
+com.apple.pkg.RosettaUpdateAuto
+ProductVersionExtra
+/System/Applications
+/System/Volumes/Preboot/Cryptexes/App/System/Applications
+.app/Contents/Info.plist
+/usr/sbin/softwareupdate
+Software Update couldn't check for updates
+Failed to check cask update for 
+Updatest/HomebrewCatalogSource.swift
+Library/Application Support/Adobe/OOBE
+com.adobe.accc.apps.
+com.adobe.accc.apps.default.prefs
+com.adobe.acc.AdobeCreativeCloud
+com.adobe.Photoshop
+com.adobe.LightroomClassicCC
+com.adobe.LightroomClassicCC7
+com.adobe.lightroomCC
+com.adobe.illustrator
+com.adobe.Illustrator
+com.adobe.InDesign
+com.adobe.InCopy
+com.adobe.AfterEffects
+com.adobe.PremierePro
+com.adobe.AdobeMediaEncoder
+com.adobe.Audition
+com.adobe.Animate
+com.adobe.dreamweaver
+com.adobe.bridge
+com.adobe.CharacterAnimator
+com.adobe.dimension
+com.adobe.Acrobat.Pro
+Downloading update... (this may take a moment)
+Updatest can't install this update for 
+Updatest/AppUpdateExecutor.swift
+macappstore://itunes.apple.com/app/id
+Starting Homebrew update for 
+ updated via Homebrew
+Homebrew didn't upgrade 
+Auto-refresh failed: 
+Updatest/AutoRefreshScheduler.swift
+The installer for 
+ isn't signed by the developer of the installed app, so it wasn't run.
+macOS wouldn't run the installer for 
+, so it wasn't run.
+Updatest can't tell whether the update for 
+ is newer than the version installed, so it wasn't installed. Open 
+, older than the one installed, so it wasn't installed.
+ is already installed. The download for this update is the same version, so there's nothing to install.
+ isn't signed by the developer of the installed app, so it wasn't installed.
+The update found for 
+ is a different app, so it wasn't installed.
+macOS wouldn't open the update for 
+, so it wasn't installed.
+ or later, so it wasn't installed.
+ isn't built for this Mac, so it wasn't installed.
+ doesn't match the checksum its source lists for it, so it wasn't installed.
+ was opened while it was being updated, so it wasn't replaced. Quit it, then update it again.
+Updatest/DirectInstallService.swift
+ contains more than one copy of the app, so Updatest can't tell which to install.
+ doesn't contain the app.
+ doesn't contain 
+, where its source lists it.
+ contains more than one installer, so Updatest can't tell which to run.
+ doesn't contain its installer.
+Updatest can't open the kind of file the update for 
+ comes in. Open 
+Updatest can't confirm who made the installed 
+, so it can't check the update is from them. Open 
+Updatest can only replace 
+ as an administrator on your startup disk. Open 
+Checking the update...
+ is an installer, not the app. Open 
+Updatest couldn't find 
+ in its installer to check it first, so the installer wasn't run. Open 
+, or use the download link, to update it.
+ProtectedPackage
+ would put it somewhere other than where it is now, so it wasn't run. Open 
+, then update it again.
+ temporary ignores, 
+ skipped versions
+Updatest/IgnoreService.swift
+sparkle:releaseNotesLink
+sparkle:shortVersionString
+Sparkle release notes
+] Failed to fetch 
+MAS release notes
+Managed Updater (
+Homebrew preload failed after 
+ retries, continuing with non-Homebrew sources
+Homebrew preload failed (attempt 
+[UPDATER] Homebrew preload cancelled during retry wait
+Homebrew preload succeeded on retry 
+/Applications/Setapp/
+Updatest/UpdateCheckService.swift
+Failed to check for package updates: 
+Failed to load cask metadata for macOS compatibility: 
+Updates discovered in 
+[UPDATER] All apps are up to date
+[UPDATER] Loading Homebrew outdated casks...
+Failed to load outdated Homebrew casks: 
+ apps for updates...
+First update results after 
+Homebrew preload: 
+Update cancelled: 
+enqueueAndWaitForUpdate(target:progressHandler:resultHandler:)
+Updatest/UpdateExecutionService.swift
+Queued for update...
+Update already in progress or queued
+appsCategoryFilter
+packagesCategoryFilter
+systemCategoryFilter
+default
+nameAscending
+nameDescending
+Updatest/ReleaseNotesTextStore.swift
+Updatest/SystemUpdateStore.swift
+IOPlatformExpertDevice
+com.apple.shortcuts.droplet.
+com.apple.Safari.WebApp.
+com.apple.Safari
+com.apple.appleseed.FeedbackAssistant
+CFBundleIconName
+CFBundleIconFile
+CFBundleIconFiles
+CFBundlePrimaryIcon
+NSCameraUsageDescription
+NSMicrophoneUsageDescription
+NSLocationUsageDescription
+NSLocationWhenInUseUsageDescription
+NSLocationAlwaysUsageDescription
+NSLocationAlwaysAndWhenInUseUsageDescription
+NSContactsUsageDescription
+NSCalendarsUsageDescription
+NSCalendarsFullAccessUsageDescription
+NSCalendarsWriteOnlyAccessUsageDescription
+NSRemindersUsageDescription
+NSRemindersFullAccessUsageDescription
+NSPhotoLibraryUsageDescription
+NSPhotoLibraryAddUsageDescription
+NSAppleEventsUsageDescription
+NSSystemAdministrationUsageDescription
+NSBluetoothAlwaysUsageDescription
+NSBluetoothPeripheralUsageDescription
+NSHomeKitUsageDescription
+NSHealthShareUsageDescription
+NSHealthUpdateUsageDescription
+NSMotionUsageDescription
+NSSpeechRecognitionUsageDescription
+NSFaceIDUsageDescription
+NSLocalNetworkUsageDescription
+NSNearbyInteractionUsageDescription
+NSNearbyInteractionAllowOnceUsageDescription
+NSFocusStatusUsageDescription
+NSAppleMusicUsageDescription
+NSDownloadsFolderUsageDescription
+NSDocumentsFolderUsageDescription
+NSDesktopFolderUsageDescription
+NSRemovableVolumesUsageDescription
+NSNetworkVolumesUsageDescription
+NSFileProviderDomainUsageDescription
+com.apple.security.device.camera
+com.apple.security.device.microphone
+com.apple.security.device.audio-input
+com.apple.security.personal-information.location
+com.apple.security.personal-information.addressbook
+com.apple.security.personal-information.calendars
+com.apple.security.personal-information.photos-library
+com.apple.security.automation.apple-events
+com.apple.security.device.bluetooth
+com.apple.security.files.user-selected.read-only
+com.apple.security.files.user-selected.read-write
+com.apple.security.files.downloads.read-only
+com.apple.security.files.downloads.read-write
+com.apple.security.files.pictures.read-only
+com.apple.security.files.pictures.read-write
+com.apple.security.files.movies.read-only
+com.apple.security.files.movies.read-write
+com.apple.security.files.music.read-only
+com.apple.security.files.music.read-write
+com.apple.security.assets.pictures.read-only
+com.apple.security.assets.pictures.read-write
+com.apple.security.assets.movies.read-only
+com.apple.security.assets.movies.read-write
+com.apple.security.assets.music.read-only
+com.apple.security.assets.music.read-write
+com.apple.security.temporary-exception.apple-events
+com.apple.security.scripting-targets
+com.apple.security.files.bookmarks.app-scope
+com.apple.security.files.bookmarks.document-scope
+kMDItemAppStoreAdamID
+anchor apple generic and certificate leaf[field.1.2.840.113635.100.6.1.9] exists
+Contents/_MASReceipt/receipt
+Homebrew can't adopt this version. Try again once the app and Homebrew's cask are on the same version.
+Homebrew can't adopt this version yet: it's newer than Homebrew's cask (
+). Try again once the cask is updated.
+Homebrew can't adopt this version. Update it to 
+, the version Homebrew's cask installs, then try again.
+Error: A step of the update 
+` (exited with \d+|was terminated by uncaught signal \w+)\.
+^Error: (?:[^\s:]+: )?Failure while executing;
+Failed to download 
+Failed to replace 
+/homebrew-core failed!
+/homebrew-cask failed!
+does not exist! Run `brew untap 
+deprecation_date
+deprecation_reason
+deprecation_replacement_formula
+deprecation_replacement_cask
+disable_replacement_formula
+disable_replacement_cask
+supported_platforms
+postflight_steps
+uninstall_preflight_steps
+uninstall_postflight_steps
+generate_completions_from_executable
+requires authentication
+admin privileges
+Warning: Not upgrading 
+, no newer app version was detected
+Homebrew still updates it, for now.
+Homebrew deprecated the 
+. It still installs and updates, with a warning, until Homebrew disables it
+Deprecated in Homebrew
+Disabled in Homebrew
+Uninstall it if you no longer need it.
+Unadopt it before Homebrew disables it.
+Unadopt it, since Homebrew no longer updates it.
+, which it plans to on 
+Homebrew stops updating it on 
+Homebrew disabled the 
+. Homebrew no longer installs or updates it.
+Homebrew no longer installs or updates it.
+Homebrew suggests the formula "
+Homebrew suggests the cask "
+ Updatest still checks it for updates from Homebrew's catalog until Homebrew disables it
+Its cask is deprecated, so it isn't offered for adoption.
+, but doesn't offer to adopt 
+Its cask is disabled, so it isn't checked or offered for adoption.
+ So Updatest doesn't offer to adopt 
+ with it, or check it for updates from Homebrew's catalog.
+_replacement_formula
+_replacement_cask
+is discontinued upstream
+is now exclusively distributed on the Mac App Store
+no_longer_available
+is no longer available upstream
+no_longer_meets_criteria
+no longer meets the criteria for acceptable casks
+is not maintained upstream
+fails_gatekeeper_check
+does not pass the macOS Gatekeeper check
+is no longer reliably reachable upstream
+has an archived upstream repository
+has a removed upstream repository
+is not supported upstream
+deprecated_upstream
+is deprecated upstream
+versioned_formula
+is a versioned formula
+checksum_mismatch
+was built from a source file whose checksum has since changed upstream
+https://formulae.brew.sh/api/formula.json
+brew upgrade --force --cask
+brew reinstall --force --cask
+app.updatest.askpass
+/opt/homebrew/Caskroom
+/usr/local/Caskroom
+/opt/homebrew/Cellar
+/usr/local/Cellar
+anchor apple generic
+anchor apple generic and certificate leaf[subject.OU] = "
+/releases/download/
+Its update feed has no disk image or zip for this Mac.
+Its release has no disk image or archive for this Mac.
+The App Store keeps this app up to date.
+TestFlight keeps this app up to date.
+Setapp keeps this app up to date.
+It needs a Mac with Apple silicon.
+It needs a newer macOS.
+The installer would place the app in a different location.
+Its download doesn't contain an app.
+Its installer has options Homebrew picks.
+Its download installs more than the app.
+Homebrew runs extra steps to install it.
+It comes as an installer you run yourself.
+The app is packed inside another download.
+Its download isn't over a secure connection.
+Homebrew doesn't give its download a version.
+signed by a developer certificate issued by Apple for distribution
+Developer ID Installer:
+relocate/bundle/@id
+install-location
+//@customLocation
+//choices-outline//line[@choice]
+/usr/sbin/installer
+Updatest needs your administrator password to run the installer for 
+Updatest-Protected.
+Updatest needs your administrator password to remove the copy of the update it made for 
+Updatest needs your administrator password to update 
+ couldn't be copied to check it.
+/private/tmp/Updatest-Protected.
+Updatest couldn't get permission to update 
+The update's installer couldn't be opened to check it.
+ couldn't be replaced: 
+Updatest needs your administrator password to replace 
+ couldn't be replaced.
+ couldn't be replaced, and the version that was installed couldn't be put back. It's at 
+: move it back to 
+ before you restart your Mac.
+The update couldn't be copied into place.
+--check-signature
+LSMinimumSystemVersion
+LSMinimumSystemVersionByArchitecture
+The update couldn't be unpacked.
+/usr/sbin/diskutil
+/usr/bin/hdiutil
+The update's disk image couldn't be opened.
+The update isn't offered over a secure connection.
+The update couldn't be downloaded.
+Expires in <1 minute
+Expires in 1 minute
+Expires in 1 hour
+Expires in 1 day
+Last checked: Never
+(\s[^>]*)?>[\s\S]*?</
+<hr(\s[^>]*)?/?>
+<br(\s[^>]*)?/?>
+<(b|strong)(\s[^>]*)?>
+<(i|em)(\s[^>]*)?>
+<code(\s[^>]*)?>
+(?<!\*)\*\s+\*(?!\*)
+&#x([0-9a-fA-F]+);
+<a\s[^>]*href\s*=\s*(["'])(.+?)\1[^>]*>([\s\S]*?)</a>
+<(?!/?(b|strong|i|em|code)[\s>])[^>]+>
+<(/?)(ol|ul|li)(\s[^>]*)?>
+Updatest, checking for updates, 
+Updatest, finding apps
+ updates available
+, all need your help
+, needs your help
+1 update available
+githubusercontent.com/
+GitHubUserContent.com/
+GITHUBUSERCONTENT.COM/
+api\.github\.com/repos/([A-Za-z0-9_-]+)/([A-Za-z0-9_.-]+)(/releases)?
+(?<![A-Za-z0-9_.-])(?:www\.)?github\.com/([A-Za-z0-9_-]+)/([A-Za-z0-9_.-]+)(/releases)?
+raw\.githubusercontent\.com/([A-Za-z0-9_-]+)/([A-Za-z0-9_.-]+)()
+customer-stories
+<link[^>]*href="([^"]+)"
+<content[^>]*>([\s\S]*?)</content>
+<updated>([^<]+)</updated>
+aria-label="Copy to clipboard digest for ([^"]+)"[^>]*?value="sha256:([0-9a-fA-F]{64})"
+href="[^"]*/releases/download/[^"]*/([^"/]+)"
+<relative-time[^>]*\sdatetime="([^"]+)"
+data-test-selector="body-content"
+Finding GitHub releases (
+Optional. Updatest reads releases from GitHub's pages first, and asks GitHub's API only when it can't. A token lets it ask the API 5,000 times an hour instead of 60. [Create a fine-grained token](
+https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-fine-grained-personal-access-token
+) with read-only access to public repositories; it needs no other permissions, and it's kept in your keychain.
+Homebrew package for this app
+This appears to be a major version update. If this app is licensed, it may be a paid upgrade: check the release notes or the developer's website first.
+Couldn't repair: 
+This app's update feed is unavailable, so Updatest can't check it for updates. The app may update itself instead.
+This app's update feed is unavailable. Updates are checked using 
+Homebrew installation data is missing. Repair to restore Homebrew management.
+, or use the Direct Download link.
+Open the app to check for updates
+Updatest downloads this update from its Direct Download link and installs it. First, it checks the update is signed by your app's developer and accepted by macOS.
+Download it from its GitHub release page.
+This update installs from within the app. 
+Open the app to install this update.
+ The app updates itself: open it to install this update.
+Homebrew can't update this app because its cask only provides an installer you run yourself.
+ Download and run this update's installer.
+Download and run this update's installer.
+Instead of the App Store, you can install this update in Terminal with mas, the App Store's command-line tool. Terminal will ask for your administrator password.
+You can also install this update using Terminal.
+To install this update, you'll need to provide your administrator password.
+You'll be asked for your Mac password to install this update.
+Homebrew can't compare this app's version, so updating reinstalls the cask.
+. This update may not be available for your Mac yet.
+Open the app and check for updates
+Updatest Network helps discover newer app versions that may not appear in local update sources. Participating Macs anonymously share the latest versions they've seen, helping others discover updates.
+What does the percentage mean?
+What if the update isn't available?
+developer's website
+https://apps.apple.com/app/id
+Updatest can't install this update directly.
+Updatest can't install this update directly. 
+, so Updatest can't install this update directly.
+Updatest downloads this update from its Direct Download link and 
+ First, it checks the update is signed by your app's developer and accepted by macOS.
+runs its installer, which asks for your administrator password.
+Downloads and runs this update's installer. Your Mac password will be required.
+https://formulae.brew.sh/cask/
+Finds updates by matching installed apps with packages in Homebrew's catalog.
+Homebrew will reinstall 
+ to restore its missing receipt. Some app data or settings may be reset.
+This update can't be verified.
+Version Mismatch
+ keeps this app up to date.
+ is installed and kept up to date by 
+This app is running.
+Homebrew can manage this app's updates.
+Homebrew has a cask for 
+Stop Suggesting Homebrew Adoption
+Hide Notice for All Apps
+This app has no local update source.
+Local Updates Unavailable
+Homebrew says version 
+ is available, but the app itself says it's on 
+, and Updatest can't confirm 
+Homebrew couldn't adopt this app.
+Couldn't Adopt with Homebrew
+Homebrew couldn't adopt 
+Bundle Identifier
+The processor architectures this app supports. Universal apps run natively on both Intel and Apple Silicon Macs.
+The validity status of the code signing certificate used to sign this app.
+Developer ID Application: 
+Apple Development: 
+Apple Distribution: 
+The developer or organization that signed this app with their Apple-issued certificate.
+Gatekeeper verifies that apps are from identified developers and haven't been tampered with.
+Notarization means Apple has scanned the app for malicious content and verified the developer's identity.
+Hardened Runtime protects against code injection, memory tampering, and other runtime attacks.
+App Sandbox restricts the app's access to system resources and user data, providing an extra layer of security.
+You'll see new versions again when the ignore ends, or when you clear it.
+Updates for this 
+Ignored Temporarily
+You won't see new versions until you clear the ignore.
+Updates are skipped for now.
+Updates Skipped Temporarily
+You chose to skip updates for a while, so every version is skipped until then, including any released in the meantime. You'll see the latest version when the skip ends, or when you clear it.
+This update is skipped.
+ is available, but you chose to skip it. You'll be notified again when a newer version is released.
+It's pinned in Homebrew, so Homebrew won't update it, and Updatest doesn't offer its updates. Unpin it to update it again.
+Updates are paused while it's pinned.
+Installed app for this package
+Homebrew Formula
+Explicitly Installed
+Finds updates using Homebrew.
+, you'll need to provide your administrator password.
+Homebrew can't update this cask because it only provides an installer you run yourself. Download and run this update's installer.
+, but Homebrew records 
+Homebrew's record is out of sync.
+Homebrew Is Out of Sync
+ as its latest version.
+brew reinstall --cask 
+brew uninstall --cask 
+ was updated outside Homebrew, so Homebrew still reports an older version.
+Why can't I sync it?
+What does Sync do?
+Sync reinstalls the current version through Homebrew, bringing its package record up to date. The app is downloaded again, but its version stays the same.
+Homebrew's latest version may not be the one the app is on, so syncing now could install a different build. Homebrew's record catches up once its cask matches the app's version.
+Homebrew's cask is still on 
+, older than the app, so syncing now would install that older version. Homebrew's record catches up once its cask reaches the app's version.
+Homebrew has a newer version, 
+. Installing it brings Homebrew's record up to date too.
+This cask only provides an installer you run yourself, which Homebrew can't reinstall, so its record can't be synced here.
+ updates itself and reports 
+, which Homebrew can't compare with 
+Its record shows an older version, so Updatest reinstalls the cask.
+https://formulae.brew.sh/
+Homebrew installation data is missing. Homebrew's latest version, 
+, is older than this one, so repairing it would put 
+ back to it. Repair is offered once Homebrew catches up.
+Homebrew installation data is missing. Homebrew's latest version of 
+ or later, so it can't be repaired on this Mac. Unadopt it to stop Homebrew managing it.
+Homebrew installation data is missing, and Homebrew can't repair it: 
+ installs with its own installer. Unadopt it to stop Homebrew managing it.
+Homebrew receipt is missing
+This app's update feed is unavailable
+Not Enough Reports
+The update source for this app couldn't be determined.
+Finds updates from the versions other Macs report.
+Finds updates through the developer's own updater app.
+Finds updates through the source you chose for this app.
+Finds updates through the Homebrew cask you chose for this app.
+Finds updates in the GitHub releases you chose for this app.
+Finds updates in the app's releases on GitHub.
+Finds updates through the app's built-in Electron updater.
+Finds updates through the Mac App Store.
+Finds updates through the app's built-in Sparkle updater.
+A Homebrew cask matches this app, so it can be adopted and updated through Homebrew.
+Finds updates through Homebrew, which manages this app.
+brew reinstall --cask
+Version Comparison
+ is indeterminate
+ is the same as 
+, needs a newer macOS
+No source offered a newer version at the last check.
+it's ignored, skipped, or pinned
+ was found, but 
+the installed version has since reached it
+%{public}@
+logDirectoryPath
+yyyy-MM-dd_HH-mm-ss
+Updatest.ProxyMonitor
+[NETWORK] Failed to create SCDynamicStore for proxy monitoring
+State:/Network/Global/Proxies
+[NETWORK] Failed to create run loop source for proxy monitoring
+[NETWORK] Failed to set proxy notification keys
+Updatest/WebKitLoader.swift
+document.body?.innerText || ''
+_createCheckedThrowingContinuation(_:)
+load(from:proxyConfiguration:)
+Failed to decode ignored items: 
+launch_snapshot.json
+The last check's results couldn't be read, so they're checked again: 
+.lproj/ReadMe.html
+PrerequisiteBuild
+"SU_DESCRIPTION"\s*=\s*'
+10.16-10.15-10.14-10.13-10.12-10.11-10.10-10.9-mountainlion-lion-snowleopard-leopard
+https://swscan.apple.com/content/catalogs/others/index-
+.merged-1.sucatalog.gz
+RecommendedUpdates
+MobileSoftwareUpdate
+https://github.com/Homebrew/brew
+Finds updates through Homebrew's releases on GitHub.
+Finds updates through macOS Software Update.
+^(.+?)\s*\([^)]+\)\s*$
+<sparkle:deltas
+sparkle:fullReleaseNotesLink
+sparkle:minimumSystemVersion
+sparkle:maximumSystemVersion
+sparkle:hardwareRequirements
+sparkle:phasedRolloutInterval
+sparkle:installationType
+</sparkle:deltas>
+\s*=\s*["']([^"']*)["']
+EEE, dd MMM yyyy HH:mm:ss Z
+EEE, dd MMM yyyy HH:mm:ss zzz
+yyyy-MM-dd'T'HH:mm:ssZ
+<enclosure[^>]*>
+Updatest/MinimalSparkleUserDriver.swift
+Updatest/SparkleUpdateChecker.swift
+Updatest.SparkleUpdateChecker
+sparkle:releasenotes
+Sparkle check skipped for 
+: bundle has no identifier
+Updatest/SparkleUpdateOperation.swift
+Updatest.SparkleUpdateOperation
+init()
+Sparkle non-critical error for 
+Sparkle critical error for 
+Sparkle update has invalid or missing download URL for 
+Sparkle update has unsupported URL scheme for 
+Sparkle update skipped for 
+Unable to load app bundle
+ outdated: done after 
+Slowest app check: 
+Requires a Mac with Apple silicon
+ on a Mac with Apple silicon
+\s+(release|final|stable|gold|rtm|ga)\b
+^(.+?)\s*\((?:[Bb]uild\s*)?([^)]+)\)\s*$
+^[0-9]+(\.[0-9]+)+$
+\(([0-9]+)\)\s*$
+\s*\([0-9]+\)\s*$
+[0-9](a|b|alpha|beta|rc|pre|dev)([0-9]|\.|$)
+No update is shown because the version formats can't be compared reliably.
+ The versions were compared as 
+No update is shown because the versions are equivalent.
+No update is shown because the installed version ranks higher than the latest.
+No update is shown because the installed version ranks higher. They first differ at the 
+An update is available because the latest ranks higher than the installed version.
+An update is available because the latest ranks higher. They first differ at the 
+^(.+?)\s*\(([^)]+)\)\s*$
+^.+?\s*\(([^)]+)\)\s*$
+Library/Application Support/Updatest
+formula_deprecation_cache.json
+github_repository_cache.json
+Library/Caches/Updatest
+Library/Caches/Homebrew
+com.microsoft.Word
+com.microsoft.Excel
+com.microsoft.Powerpoint
+com.microsoft.Outlook
+com.microsoft.onenote.mac
+com.microsoft.OneDrive
+https://updatest.app/privacy
+Updatest/AdoptionViewModel.swift
+Couldn't remove 
+ from Homebrew: 
+Homebrew's record of the app couldn't be removed. 
+Couldn't Unadopt 
+' is already displayed. Use the Homebrew Available option above instead.
+sudo mas uninstall 
+Choose where to save Updatest's logs
+Updatest/ConsoleViewModel.swift
+Updatest/DetailViewModel.swift
+com.googlecode.iterm2
+com.mitchellh.ghostty
+tell application id "
+brew cleanup --prune=all
+Updatest/FormulaDetailViewModel.swift
+Homebrew will remove 
+ completely. If it needs your administrator password, Updatest asks for it.
+https://updatest.app/pricing
+Please enter a valid license key
+Couldn't reach the Updatest Network. Please check your internet connection and try again.
+https://app.lemonsqueezy.com/my-orders
+This is the same license key you already have
+The Updatest Network finds updates for apps that Updatest can't check on its own. Everything else in Updatest is free.
+Failed to remove license. Please try again.
+Updatest/ListViewModel.swift
+ couldn't be closed, so it wasn't updated. Quit it and try again.
+Available once update checks finish
+Updatest needs App Management permission to update apps
+Each of these updates needs your input, so there's nothing to update all at once
+No app updates available
+Available once app updates finish
+Available once package updates finish
+These updates need their app reinstalled or an installer run, so update them one at a time
+No package updates available
+Available once the uninstall finishes
+Update every package that can update in place
+Update every app that can update in place
+Already checking for updates
+Checking for updates
+Refresh and check for updates
+Homebrew Warning
+They'll start updating now.
+ your administrator password. You'll only be asked for it once.
+ These updates need your administrator password. You'll only be asked for it once.
+ shares its Homebrew cask with 
+, which is being updated or adopted, so it wasn't updated. Try again once that's done.
+Ignored from Updatest Network
+Updatest Network updates ignored for this app
+Ignored from Homebrew Adoption
+Homebrew adoption ignored for this app
+Update temporarily skipped
+App temporarily ignored
+ temporarily skipped
+ is already on this version. Homebrew reports 
+ is on this version. Homebrew records 
+System Is Up to Date
+macOS and Homebrew have no updates right now.
+No Packages Found
+No Homebrew packages are installed.
+No applications were discovered on your system.
+No items matched your search.
+No Dependency Packages
+No packages were installed as dependencies.
+arrow.triangle.branch
+No Explicitly Installed Packages
+No packages were explicitly installed by you.
+No Homebrew casks are installed.
+No Formulae Found
+No Homebrew formulae are installed.
+No Matching Packages
+No packages match the selected type and source.
+No Apps Only from 
+ as their only source.
+Homebrew is still checking for updates.
+No Matching Updates
+No updates match the selected filters.
+macappstore://apps.apple.com/app/id
+This will remove the manually configured update source for 
+This will remove the manually configured update source and clear the pending update for 
+Updatest/ManualSourceViewModel.swift
+Updatest/MenuBarViewModel.swift
+Return to Updatest to continue
+No updates available
+ Results Selected
+ System Items Selected
+ Packages Selected
+That password was incorrect. Enter your administrator password to try again.
+proxyManualUsername
+Failed to save proxy password to keychain: 
+proxyManualRequiresAuth
+proxyManualServer
+proxyManualEnabled
+HTTP
+HTTPS
+SOCKS5
+Failed to load proxy password from keychain: 
+Failed to delete proxy password from keychain: 
+Updatest/SearchViewModel.swift
+Updatest/SecurityViewModel.swift
+General
+Discovery
+Installation
+Ignored
+Advanced
+About
+Failed to select folder: 
+Updatest/SettingsViewModel.swift
+/opt/homebrew/bin
+Requires mas, the App Store's command-line tool.
+Adds options to update App Store apps in Terminal, one app at a time. Update All leaves them out.
+mas asks for your password, and updates run in Terminal.
+Requires mas 4.0 or later. Version **
+** is installed.
+Sends your app versions to the Updatest Network to help it detect new app updates for everyone.
+Updatest Network updates require sharing to be on.
+https://updatest.app/changelog/
+. All Rights Reserved.
+Couldn't remove the token from your keychain.
+GitHub accepted this token, but it couldn't be saved in your keychain. Check that your keychain is unlocked, then try again.
+Couldn't reach GitHub to check this token. Try again in a moment.
+GitHub didn't accept this token. Check it was copied in full and hasn't expired.
+Lets Updatest update and replace apps.
+If you see "Updatest.app was prevented from modifying apps" notifications, the permission may have been turned off in System Settings.
+Updatest Network update data syncs on the next refresh
+When Updatest Network update data will next sync
+Couldn't reach the Updatest Network
+Updatest Network syncs on the next refresh
+Updatest Network syncs in 
+Unable to reach Updatest Network - will try again on next refresh
+Updatest/StatusBarViewModel.swift
+Couldn't change this setting. Try again.
+Touch ID for sudo change failed: 
+Homebrew updates that need your administrator password can use Touch ID instead. This applies to sudo across your Mac, so commands in Terminal will ask for Touch ID too. Changing this asks for your password.
+Touch ID isn't available on this Mac, so sudo asks for your password. You can still turn this off. Changing this asks for your password.
+Updatest can't read /etc/pam.d/sudo_local, so it can't change this setting.
+Touch ID isn't available on this Mac.
+Check for system updates
+Checking for system updates
+Already checking for system updates
+Updatest/SystemUpdatesViewModel.swift
+Couldn't Check for Updates
+No Homebrew Items
+Homebrew wasn't found on this Mac.
+No Software Update Items
+No items from macOS Software Update were found.
+x-apple.systempreferences:com.apple.Software-Update-Settings.extension
+https://github.com/Homebrew/brew/releases/tag/
+Updatest/WelcomeTourViewModel.swift
+No license added
+View.task @ Updatest/MenuBarLabelView.swift:
+Updatest/MenuBarLabelView.swift
+Updatest/MenuBarUpdateSectionView.swift
+Updatest/MenuBarView.swift
+Updatest/StatusBarToggleButton.swift
+Updatest/StatusBarView.swift
+View.task @ Updatest/StatusBarView.swift:
+Hide the non-interactive console
+Show the non-interactive console
+sidebar.trailing
+Hide the detail inspector
+Show the detail inspector
+wrench.and.screwdriver
+square.and.arrow.up
+Run Brew Cleanup
+exclamationmark.triangle.fill
+Unable to check Homebrew
+Updatest/CheckForUpdatesView.swift
+Updatest/ConsoleView.swift
+Updatest/ContentView.swift
+isConsoleVisible
+Run Brew Doctor?
+This will open Terminal and run brew doctor to check your Homebrew installation for potential issues.
+Run Brew Cleanup?
+This will open Terminal and run brew cleanup to remove old versions and cached downloads from Homebrew.
+View.task @ Updatest/ContentView.swift:
+No Result Selected
+No System Selected
+No Package Selected
+View.task @ Updatest/DetailInspectorView.swift:
+Updatest/FileMenuView.swift
+arrow.down.document
+Stop Saving Logs
+Updatest/InspectorRouteModifier.swift
+Updatest/InspectorToggleCommand.swift
+Updatest/RefreshCommandButton.swift
+Updatest/TabPageView.swift
+Updatest/UpdateCheckErrorView.swift
+Continue Without Fixing?
+Technical Details
+Open Terminal and run this command to update Homebrew:
+brew update && brew upgrade
+Then run Homebrew's diagnostic tool:
+Fix any issues reported by brew doctor, then click Try Again below.
+After fixing the issues above, try checking for updates again.
+Continue with working sources only. You can fix this anytime.
+Something unexpected went wrong.
+To help us diagnose this:
+Click Try Again below to reproduce the error.
+Email the saved log file to help@updatest.app
+Unable to Check Homebrew
+Updatest couldn't check for Homebrew Cask updates. This is usually easy to fix.
+Updatest/ViewMenuListFilters.swift
+Updatest/DraggableConsoleWrapperView.swift
+Copy console log output to clipboard
+Clear console log output
+. Click to show it in Finder.
+Save the console's logs, and everything logged from now on, to a file
+Stop saving logs to a file
+Updatest/EmptyMessageView.swift
+Updatest/ExplanationPopoverView.swift
+Update in Terminal
+Alternatively, copy and paste this command into Terminal to run it yourself:
+Updatest/InlineNoteView.swift
+Updatest/LoadingMessageView.swift
+Updatest/SectionHeaderView.swift
+Updatest/SectionView.swift
+Updatest/AppManagementToggle.swift
+Enable App Management?
+Open System Settings
+Updatest/BorderedMenuButton.swift
+Contradictory frame constraints specified.
+Updatest/CopyableFieldView.swift
+Updatest/CopyStatusIconView.swift
+Updatest/ExpandableCommandView.swift
+Updatest/ExpandableReleaseNotesView.swift
+Updatest/InfoButton.swift
+Updatest/LicenseKeyEntryView.swift
+Updatest/LicenseKeyTextFieldView.swift
+Updatest/LinkTextButton.swift
+View.task @ Updatest/AppIconView.swift:
+Updatest/AppSourcesView.swift
+This iOS app can only be updated through the Mac App Store
+Updatest/ChipView.swift
+Updatest/PackageIconView.swift
+Updatest/PermissionChipView.swift
+Shows what this permission allows
+Updatest/AdaptiveGridView.swift
+Ignore Temporarily
+Skip Update Temporarily
+Clear Skipped Update
+Stop Sharing with Updatest Network
+Share with Updatest Network
+Suggest Homebrew Adoption
+Ignore Apps Temporarily (
+Clear Ignored Apps (
+Skip Updates Temporarily (
+Clear Skipped Updates (
+Stop Suggesting Homebrew Adoption (
+Suggest Homebrew Adoption (
+Stop Sharing with Updatest Network (
+Share with Updatest Network (
+Updatest/DurationMenu.swift
+Ignore Packages (
+Ignore Packages Temporarily (
+Clear Ignored Packages (
+Updatest/MenuActionButton.swift
+Check for Updates
+View Release on GitHub
+Updatest/AppearTransitionModifier.swift
+Updatest/CardViewModifier.swift
+ is currently open
+You should close the app before updating. Any unsaved work may be lost.
+Close and Update
+Updatest/CloseAppAlertModifier.swift
+Some apps you're updating are open
+Open apps should be closed before updating. They'll be reopened once they're updated. Any unsaved work may be lost.
+Close and Update All
+Updatest/OpenAppsAlertModifier.swift
+View.task @ Updatest/ReleaseNotesFetchModifier.swift:
+Before you email us
+Updatest/SupportAlertModifier.swift
+If this is about a missing app update, please check our FAQ first. It covers the most common reasons an update may not show up.
+mailto:help@updatest.app
+https://updatest.app/faq#why-doesn-t-updatest-find-the-update-for-my-app
+Updatest/SuppressibleAlertModifier.swift
+Couldn't Install Update
+Updatest/SystemInstallErrorAlertModifier.swift
+Updatest/TerminalCommandConfirmationModifier.swift
+Update App via Terminal?
+Unable to generate install command for this application.
+ is currently open and will be closed during the update. Any unsaved work may be lost.
+Couldn't Uninstall 
+Updatest/UninstallFailureAlertModifier.swift
+Updatest/UnpinFailureAlertModifier.swift
+Updatest/UpdateAllConfirmationModifier.swift
+Updatest/WelcomeCardModifier.swift
+Updatest/AppOptionsSheetView.swift
+Unlock the Updatest Network
+Updatest/LicenseActivationSheetView.swift
+Enter your license key
+Updatest/SheetLayoutView.swift
+Updatest/TerminalActionsView.swift
+Click Open in Terminal or copy and paste:
+Open in Terminal...
+Updatest/AdoptionOptionsView.swift
+Homebrew will keep it up to date from now on. The app stays installed as it is.
+Confirm Adoption
+ with Homebrew's Version?
+View.task @ Updatest/AdoptionOptionsView.swift:
+' installs with its own installer, which Homebrew can't adopt in place. Adopting runs the installer again, replacing 
+ with Homebrew's version.
+Are you sure you want to adopt '
+https://updatest.app/howto#adoption
+Updatest needs permission to manage apps before it can adopt one.
+Not recommended for paid App Store apps: Homebrew's version may need its own license.
+Adopting won't install 
+. Update first to get it now.
+Available once the uninstall finishes.
+xmark.octagon.fill
+Make sure this is the cask for 
+, or adopting may fail or install a second copy.
+Adopting this cask asks for your administrator password.
+This cask installs with its own installer, which Homebrew can't adopt in place. Adopting runs the installer again, replacing 
+visual-studio-code
+Optional, as user/repo
+Updatest/AdoptionProgressView.swift
+Adopt in Terminal?
+This will open Terminal and run the adoption command.
+brew install --cask --adopt
+Open in Terminal
+Updatest/AddManualSourceView.swift
+Where to Check for Updates
+Updatest will watch this source for new versions of 
+. You'll download and install them yourself.
+Remove Manual Source?
+' is the correct GitHub repository for 
+? Updatest will use this repository to check for updates.
+' is the correct Homebrew cask for 
+? Updatest will use this cask to check for updates.
+^[A-Za-z0-9._-]+$
+Confirm GitHub Source
+Confirm Cask Source
+Enter the repository as owner/repository, for example microsoft/vscode.
+Only GitHub repositories are supported.
+abcdefghijklmnopqrstuvwxyz0123456789-.@+_
+A cask's name uses only lowercase letters, numbers, and - . @ +, for example visual-studio-code.
+Casks from other taps aren't supported here. Adopt the app instead.
+Uses the repository's GitHub Releases. You can also paste its github.com address.
+Uses the cask's version without adopting the app. For a cask from another tap, adopt the app instead.
+owner/repository
+GitHub Repository
+Updatest/AppDetailButtonsView.swift
+Download Update from GitHub?
+Download Update?
+Open Releases Page
+Open Download Page
+Unable to generate uninstall command for this application.
+Uninstall in Terminal
+Updatest/AppDetailHeaderView.swift
+Updatest/AppDetailView.swift
+Updatest/NotesFieldView.swift
+Add a note (license key, reminder, etc.)
+View.task @ Updatest/PermissionsSectionView.swift:
+Detecting permissions...
+No Permissions Detected
+This app doesn't declare any special permissions, or permission information isn't available.
+Updatest/PermissionsSectionView.swift
+ may request access to these system features in order to function properly.
+Updatest/ReleaseNotesView.swift
+View.task @ Updatest/ReleaseNotesView.swift:
+No release notes available for this version.
+No Release Notes Available
+The developer did not provide release notes for this update source.
+View.task @ Updatest/SecuritySectionView.swift:
+Detecting... (this may take a moment)
+Updatest/VersionMismatchPickerView.swift
+Show Updates Like This
+Use Global Setting
+Updatest/DetailChipGroupView.swift

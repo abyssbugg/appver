@@ -1,0 +1,7 @@
+_NSWorkspaceApplicationKey
+_NSWorkspaceDidLaunchApplicationNotification
+_NSWorkspaceDidTerminateApplicationNotification
+_OBJC_CLASS_$_NSAppleScript
+_OBJC_CLASS_$_NSTask
+_OBJC_CLASS_$_NSWorkspace
+_OBJC_CLASS_$_NSWorkspaceOpenConfiguration
