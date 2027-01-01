@@ -103,7 +103,7 @@ public struct CommunityVersionSource: UpdateSource {
         let data: Data
         let response: URLResponse
         do {
-            (data, response) = try await session.data(for: request)
+            (data, response) = try await session.data(for: request, delegate: HTTPSOnlyRedirectDelegate())
         } catch {
             if let cached = cache?.load() {
                 return Self.claim(for: app, in: cached)
@@ -247,7 +247,7 @@ public struct CommunityVersionSharer: Sendable {
         let encoder = JSONEncoder()
         encoder.dateEncodingStrategy = .iso8601
         request.httpBody = try encoder.encode(payload)
-        let (_, response) = try await session.data(for: request)
+        let (_, response) = try await session.data(for: request, delegate: HTTPSOnlyRedirectDelegate())
         guard let http = response as? HTTPURLResponse else { throw CommunityVersionError.invalidResponse }
         guard http.url?.scheme?.lowercased() == "https" else { throw CommunityVersionError.insecureURL }
         guard (200..<300).contains(http.statusCode) else { throw CommunityVersionError.httpStatus(http.statusCode) }

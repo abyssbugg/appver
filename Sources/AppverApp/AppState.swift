@@ -790,15 +790,23 @@ final class AppState: ObservableObject {
         guard case .newlyPending(let newNames) = advice,
               notificationsEnabled
         else { return }
-        // Stageability mirrors the window's own Stage-button visibility
-        // (`!isMacAppStore`): the notification offers exactly what the
-        // existing consent boundary would honor. The DECISION stays pure —
-        // the planner owns every actionable-vs-passive rule.
+        // Stageability mirrors the window's own stage boundary: non-MAS
+        // AND a claim the planner would accept (the same InstallPlanner
+        // installability the notification stage path re-checks). A claim
+        // the planner refuses never offers the action. The DECISION stays
+        // pure — the planner owns every actionable-vs-passive rule.
         let candidates = pending.map { row in
-            NotificationActionPlanner.PendingCandidate(
+            let stageable: Bool
+            if !row.app.isMacAppStore, let check = row.check,
+               check.verdict == "update", let update = check.resolved {
+                stageable = InstallPlanner.installability(app: row.app, update: update) == .installable
+            } else {
+                stageable = false
+            }
+            return NotificationActionPlanner.PendingCandidate(
                 appName: row.app.name,
                 bundleID: row.app.bundleIdentifier,
-                stageable: !row.app.isMacAppStore)
+                stageable: stageable)
         }
         await postScheduledFireNotification(
             plan: NotificationActionPlanner.plan(

@@ -54,7 +54,7 @@ struct SettingsCommunityTab: View {
             SettingsDivider()
             HStack {
                 Spacer()
-                Link("Read our Privacy Policy", destination: URL(string: "https://github.com/abyssbugg/Appver/blob/main/README.md")!)
+                Link("Read our Privacy Policy", destination: SettingsURLs.readme)
                     .font(.system(size: 13, weight: .medium))
                     .foregroundStyle(UpdatestTheme.accent)
                 Spacer()
@@ -235,16 +235,16 @@ struct SettingsAboutTab: View {
             SettingsDivider()
             HStack(spacing: 10) {
                 Button("What's New") {
-                    appState.openURL(URL(string: "https://github.com/abyssbugg/appver/releases")!)
+                    appState.openURL(SettingsURLs.releases)
                 }
                 .buttonStyle(SettingsGrayButtonStyle())
                 Spacer()
                 Button("Visit Our Website") {
-                    appState.openURL(URL(string: "https://github.com/abyssbugg/appver")!)
+                    appState.openURL(SettingsURLs.repo)
                 }
                 .buttonStyle(SettingsGrayButtonStyle())
                 Button("Report an Issue") {
-                    appState.openURL(URL(string: "https://github.com/abyssbugg/Appver/issues")!)
+                    appState.openURL(SettingsURLs.issues)
                 }
                 .buttonStyle(SettingsGrayButtonStyle())
             }
@@ -263,7 +263,7 @@ struct SettingsAboutTab: View {
                     .font(.system(size: 13))
                     .foregroundStyle(UpdatestTheme.primaryText)
                     .fixedSize(horizontal: false, vertical: true)
-                Link("brew.sh", destination: URL(string: "https://brew.sh")!)
+                Link("brew.sh", destination: SettingsURLs.brew)
                     .font(.system(size: 13))
                     .foregroundStyle(UpdatestTheme.accent)
                 Text("Sparkle")
@@ -273,7 +273,7 @@ struct SettingsAboutTab: View {
                     .font(.system(size: 13))
                     .foregroundStyle(UpdatestTheme.primaryText)
                     .fixedSize(horizontal: false, vertical: true)
-                Link("sparkle-project.org", destination: URL(string: "https://sparkle-project.org")!)
+                Link("sparkle-project.org", destination: SettingsURLs.sparkle)
                     .font(.system(size: 13))
                     .foregroundStyle(UpdatestTheme.accent)
             }

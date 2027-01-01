@@ -464,40 +464,46 @@ public struct HomebrewPackageService: Sendable {
         return parts.joined(separator: " && ")
     }
 
-    public func commandPreview(for action: HomebrewAction, package: HomebrewPackage? = nil) -> String {
+    /// The argv for one action — the single source of truth for what
+    /// executes. `commandPreview` is rendered FROM this, never the other
+    /// way round: re-splitting a display string on spaces would corrupt a
+    /// package name containing a space or turn a leading-dash name into a
+    /// flag. `execute` runs this array verbatim.
+    public func arguments(for action: HomebrewAction, package: HomebrewPackage? = nil) -> [String] {
         switch action {
-        case .cleanup: return "brew cleanup --prune=all"
-        case .doctor: return "brew doctor"
-        case .updateHomebrew, .selfUpdate: return "brew update"
-        case .exportBrewfile: return "brew bundle dump --file=- --force"
+        case .cleanup: return ["cleanup", "--prune=all"]
+        case .doctor: return ["doctor"]
+        case .updateHomebrew, .selfUpdate: return ["update"]
+        case .exportBrewfile: return ["bundle", "dump", "--file=-", "--force"]
         case .update:
-            guard let package else { return "brew upgrade" }
-            return package.kind == .cask
-                ? "brew upgrade --cask " + (forceUpgrade ? "--force " : "") + package.name
-                : "brew upgrade --formula " + (forceUpgrade ? "--force " : "") + package.name
+            guard let package else { return ["upgrade"] }
+            var args = ["upgrade", package.kind == .cask ? "--cask" : "--formula"]
+            if forceUpgrade { args.append("--force") }
+            args.append(package.name)
+            return args
         case .uninstall:
-            guard let package else { return "brew uninstall" }
-            return package.kind == .cask
-                ? "brew uninstall --cask " + package.name
-                : "brew uninstall --formula " + package.name
+            guard let package else { return ["uninstall"] }
+            return ["uninstall", package.kind == .cask ? "--cask" : "--formula", package.name]
         case .reinstall, .sync, .repair:
-            guard let package else { return "brew reinstall" }
-            return package.kind == .cask
-                ? "brew reinstall --cask " + package.name
-                : "brew reinstall --formula " + package.name
+            guard let package else { return ["reinstall"] }
+            return ["reinstall", package.kind == .cask ? "--cask" : "--formula", package.name]
         case .adopt:
-            guard let package else { return "brew install --cask --adopt" }
-            return "brew install --cask --adopt " + package.name
+            guard let package else { return ["install", "--cask", "--adopt"] }
+            return ["install", "--cask", "--adopt", package.name]
         case .unadopt:
-            guard let package else { return "brew uninstall --cask" }
-            return "brew uninstall --cask " + package.name
+            guard let package else { return ["uninstall", "--cask"] }
+            return ["uninstall", "--cask", package.name]
         case .pin:
-            guard let package else { return "brew pin" }
-            return "brew pin " + package.name
+            guard let package else { return ["pin"] }
+            return ["pin", package.name]
         case .unpin:
-            guard let package else { return "brew unpin" }
-            return "brew unpin " + package.name
+            guard let package else { return ["unpin"] }
+            return ["unpin", package.name]
         }
+    }
+
+    public func commandPreview(for action: HomebrewAction, package: HomebrewPackage? = nil) -> String {
+        "brew " + arguments(for: action, package: package).joined(separator: " ")
     }
 
     // MARK: Execute
@@ -508,7 +514,7 @@ public struct HomebrewPackageService: Sendable {
         timeout: TimeInterval = 300
     ) async -> HomebrewCommandResult {
         let command = commandPreview(for: action, package: package)
-        let arguments = Self.arguments(from: command)
+        let arguments = arguments(for: action, package: package)
         var result = await run(arguments, timeout: timeout)
         result.command = command
         return result
@@ -538,11 +544,10 @@ public struct HomebrewPackageService: Sendable {
         }
     }
 
-    public static func arguments(from command: String) -> [String] {
-        var parts = command.split(separator: " ").map(String.init)
-        if parts.first == "brew" { parts.removeFirst() }
-        return parts
-    }
+    // `arguments(from:)` was removed: the display string is now rendered
+    // from argv (`arguments(for:package:)`), never parsed back. Parsing a
+    // display string on spaces corrupted names with spaces and re-flagged
+    // leading-dash names — the argv builder is the only path to execution.
 
     // MARK: Parsing
 

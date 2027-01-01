@@ -336,6 +336,59 @@ public struct MASAdoptGate: Sendable {
     }
 }
 
+// MARK: - Post-adoption mas-uninstall staging
+//
+// The second half of MAS→Homebrew adoption. `brew install --cask --adopt`
+// adopts the existing bundle but does NOT remove the Mac App Store copy or
+// its receipt; the MAS copy lingers and mas keeps offering updates for it.
+// Removing it is a separate, destructive, owner-run act — staged here only
+// after the owner has already staged (and, by their own act, run) the
+// adopt command. This module NEVER executes `mas`, never guesses an ID,
+// and never stages before an eligible adopt decision exists for the row:
+// staging `mas uninstall` eagerly would let an owner run one of two
+// commands and lose the app entirely.
+//
+// Refusals (total, decision values — never throws):
+//   R1 not-mac-app-store — only MAS installs have an App Store copy.
+//   R2 no-app-store-id    — the numeric track ID is the only addressable
+//                           target; an ID-less MAS row cannot be named.
+//   R3 mas-unavailable    — no executable mas (custom path or standard
+//                           /opt/homebrew/bin, /usr/local/bin); a bare
+//                           `mas` name would fabricate a command the owner
+//                           may not have installed.
+public enum MASUninstallStaging {
+    public enum Decision: Equatable, Sendable {
+        case stage(command: String, note: String)
+        case refuse(reason: String)
+    }
+
+    public static func decide(
+        app: InstalledApp,
+        appStoreID: Int?,
+        masPath: String?,
+        adoptWasEligible: Bool
+    ) -> Decision {
+        guard app.isMacAppStore else {
+            return .refuse(reason: "only a Mac App Store install has an App Store copy to remove")
+        }
+        guard adoptWasEligible else {
+            return .refuse(reason: "stage the adopt command first — removing the App Store copy before adoption is verified would leave the app uninstalled")
+        }
+        guard let id = appStoreID, id > 0 else {
+            return .refuse(reason: "no numeric App Store ID is known for this app — refusing to guess a target")
+        }
+        let mas = AppActionPlanner.masCLIPath(customPath: masPath)
+        guard let mas else {
+            return .refuse(reason: "the `mas` CLI is not installed — install it first (brew install mas) and retry")
+        }
+        return .stage(
+            command: "sudo \(mas) uninstall \(id)",
+            note: "Removes the Mac App Store copy and receipt through mas. "
+                + "Run it only after the adopt command has succeeded. "
+                + "Terminal asks for your administrator password.")
+    }
+}
+
 // MARK: - Decision construction helpers (refusal closure discipline)
 
 extension MASAdoptDecision {

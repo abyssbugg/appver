@@ -611,6 +611,30 @@ extension AppState {
         stageCommand(AppActionPlanner.unadoptCommand(caskToken: token).command ?? "")
     }
 
+    /// Post-adoption `mas uninstall` staging (second half of MAS→Homebrew
+    /// adoption). The gate only stages when this row already has an eligible
+    /// adopt decision in this session (the adopt command was staged); the
+    /// owner runs the adopt command, verifies the app still opens, then stages
+    /// this one. Appver never executes `mas`. A refusal is surfaced verbatim
+    /// as lastActionMessage, never a silent no-op.
+    func requestMasUninstall(row: AppRow) async {
+        let adoptWasEligible = lastAdoptDecisionBundleID == row.app.bundleIdentifier
+            && lastAdoptDecision?.stagedCommand != nil
+            && lastAdoptDecision?.refusalReason == nil
+        switch MASUninstallStaging.decide(
+            app: row.app,
+            appStoreID: appStoreID(for: row),
+            masPath: preferences.customMasPath,
+            adoptWasEligible: adoptWasEligible
+        ) {
+        case .stage(let command, let note):
+            stageCommand(command, bundleID: row.app.bundleIdentifier)
+            lastActionMessage = note
+        case .refuse(let reason):
+            lastActionMessage = "Cannot stage mas uninstall: " + reason + "."
+        }
+    }
+
     func requestSync(row: AppRow) async {
         guard let token = caskToken(for: row) else {
             lastActionMessage = "No Homebrew cask matched this app."

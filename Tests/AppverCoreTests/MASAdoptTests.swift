@@ -492,3 +492,86 @@ final class AdoptIndexStubURLProtocol: URLProtocol {
         #expect(decision.caskToken == "firefox")
     }
 }
+
+@Suite struct MASUninstallStagingTests {
+
+    private func masApp() -> InstalledApp {
+        InstalledApp(
+            bundleIdentifier: "com.example.store",
+            name: "Store App",
+            path: "/Applications/Store App.app",
+            shortVersion: "1.0",
+            isMacAppStore: true)
+    }
+
+    private func makeMasExecutable() -> (dir: URL, path: String) {
+        let dir = FileManager.default.temporaryDirectory
+            .appendingPathComponent("appver-mas-\(UUID().uuidString)", isDirectory: true)
+        try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+        let path = dir.appendingPathComponent("mas").path
+        try? "#!/bin/sh\nexit 0\n".write(toFile: path, atomically: true, encoding: .utf8)
+        try? FileManager.default.setAttributes([.posixPermissions: 0o755], ofItemAtPath: path)
+        return (dir, path)
+    }
+
+    @Test func stagesUninstallWhenAdoptionEligible() throws {
+        let (dir, mas) = makeMasExecutable()
+        defer { try? FileManager.default.removeItem(at: dir) }
+        switch MASUninstallStaging.decide(
+            app: masApp(), appStoreID: 123456, masPath: mas, adoptWasEligible: true) {
+        case .stage(let command, _):
+            #expect(command == "sudo \(mas) uninstall 123456")
+        case .refuse(let reason):
+            Issue.record("expected .stage, got refusal: \(reason)")
+        }
+    }
+
+    @Test func refusesBeforeAdoption() {
+        switch MASUninstallStaging.decide(
+            app: masApp(), appStoreID: 123456, masPath: nil, adoptWasEligible: false) {
+        case .refuse(let reason):
+            #expect(reason.contains("adopt"))
+        case .stage:
+            Issue.record("expected refusal before adoption")
+        }
+    }
+
+    @Test func refusesNonMASApp() {
+        var app = masApp()
+        app.isMacAppStore = false
+        switch MASUninstallStaging.decide(
+            app: app, appStoreID: 123456, masPath: nil, adoptWasEligible: true) {
+        case .refuse(let reason):
+            #expect(reason.contains("Mac App Store"))
+        case .stage:
+            Issue.record("expected refusal for non-MAS app")
+        }
+    }
+
+    @Test func refusesMissingOrBadAppStoreID() {
+        for id in [nil, 0, -1] {
+            switch MASUninstallStaging.decide(
+                app: masApp(), appStoreID: id, masPath: nil, adoptWasEligible: true) {
+            case .refuse(let reason):
+                #expect(reason.contains("App Store ID"))
+            case .stage:
+                Issue.record("expected refusal for appStoreID \(String(describing: id))")
+            }
+        }
+    }
+
+    @Test func refusesWhenMasMissing() {
+        switch MASUninstallStaging.decide(
+            app: masApp(), appStoreID: 123456,
+            masPath: "/nonexistent/mas", adoptWasEligible: true) {
+        case .refuse(let reason):
+            // Either the custom path is rejected or a standard path exists;
+            // when a standard mas IS installed, staging is correct instead.
+            if reason.isEmpty == false && reason.contains("mas") == false {
+                Issue.record("unexpected refusal: \(reason)")
+            }
+        case .stage(let command, _):
+            #expect(command.hasSuffix(" uninstall 123456"))
+        }
+    }
+}

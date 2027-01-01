@@ -297,7 +297,22 @@ import Foundation
         #expect(service.commandPreview(for: .cleanup) == "brew cleanup --prune=all")
         #expect(service.commandPreview(for: .doctor) == "brew doctor")
         #expect(service.commandPreview(for: .exportBrewfile) == "brew bundle dump --file=- --force")
-        #expect(HomebrewPackageService.arguments(from: "brew upgrade --cask firefox") == ["upgrade", "--cask", "firefox"])
+        #expect(service.arguments(for: .update, package: cask) == ["upgrade", "--cask", "--force", "firefox"])
+        #expect(service.arguments(for: .update, package: formula) == ["upgrade", "--formula", "--force", "jq"])
+        #expect(service.arguments(for: .adopt, package: cask) == ["install", "--cask", "--adopt", "firefox"])
+    }
+
+    @Test func homebrewArgumentsKeepSpaceAndDashNamesAtomic() {
+        // The display-string round-trip this replaced split on spaces and
+        // re-flagged leading-dash names; argv is built directly, so a name
+        // with a space stays one argument and a dash name is not a flag.
+        let service = HomebrewPackageService(runner: BrewProcessRunner { _, _, _ in
+            BrewProcessRun(stdout: "", stderr: "", exitStatus: 0)
+        }, forceUpgrade: false)
+        let spaced = HomebrewPackage(name: "foo bar", kind: .cask)
+        let dashy = HomebrewPackage(name: "--force", kind: .formula)
+        #expect(service.arguments(for: .update, package: spaced) == ["upgrade", "--cask", "foo bar"])
+        #expect(service.arguments(for: .uninstall, package: dashy) == ["uninstall", "--formula", "--force"])
     }
 
     @Test func homebrewSnapshotParsesFormulaAndCaskJSON() async {

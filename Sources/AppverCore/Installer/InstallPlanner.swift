@@ -8,10 +8,39 @@ import Foundation
 ///   downloader enforces it again at execution time (defense in depth).
 /// - An artifact with no sha256 available cannot be planned for v1 (EdDSA install
 ///   verification is the Phase-5 Sparkle-lane's job). Honest refusal, not risk-blind trust.
+/// - A claim whose `minimumSystemVersion` exceeds the running macOS is refused
+///   outright — installing it would leave a broken app, not an update.
 /// - A version DOWNGRADE (available < installed) is planned but carries an explicit
 ///   warning — real downgrades are sometimes wanted (e.g. pinned toolchains).
 public struct InstallPlanner: Sendable {
     public init() {}
+
+    /// The running macOS version, as dotted components (e.g. "26.3"). A seam so
+    /// the gate stays testable without depending on the host OS: production
+    /// reads `ProcessInfo`; tests inject a fixed value. The default is bound
+    /// once at call time, never cached, so a host upgrade never reads stale.
+    public static var runningSystemVersion: String {
+        let v = ProcessInfo.processInfo.operatingSystemVersion
+        return "\(v.majorVersion).\(v.minorVersion)"
+    }
+
+    /// Pure OS gate: true when a claim with `minimum` may install on a system
+    /// running `running`. Nil/blank/unparseable minimum = no constraint (an
+    /// unrankable string is never guessed into a refusal); an unparseable
+    /// running value also fails open only when the minimum is absent — when
+    /// both parse, the comparison is strict: equal or lower minimum passes.
+    public static func satisfiesMinimumSystemVersion(
+        minimum: String?,
+        running: String = runningSystemVersion
+    ) -> Bool {
+        guard let minimumRaw = minimum?.trimmingCharacters(in: .whitespacesAndNewlines),
+              !minimumRaw.isEmpty else { return true }
+        let required = AppVersion(minimumRaw)
+        guard required.isParseable else { return true }
+        let current = AppVersion(running)
+        guard current.isParseable else { return true }
+        return required.compare(to: current) != .greater
+    }
 
     /// UI-facing installability verdict derived from the SAME planner the
     /// executor uses. `.installable` means `plan(app:update:)` succeeds;
@@ -94,6 +123,16 @@ public struct InstallPlanner: Sendable {
             && !(update.edPublicKey ?? "").trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
         if !hasSha256 && !hasEdDSA {
             throw InstallerError.sha256Missing(what: update.source.rawValue)
+        }
+        // OS gate (F2): a claim that needs a newer macOS than this Mac runs
+        // must never reach the download. Placed before the pkg branch so
+        // staged pkg commands are gated identically — a pkg needing a newer
+        // OS is not stageable either.
+        if let minimum = update.minimumSystemVersion,
+           !Self.satisfiesMinimumSystemVersion(minimum: minimum) {
+            throw InstallerError.minimumSystemVersionNotMet(
+                required: minimum.trimmingCharacters(in: .whitespacesAndNewlines),
+                running: Self.runningSystemVersion)
         }
         if !hasSha256 && hasEdDSA {
             warnings.append(

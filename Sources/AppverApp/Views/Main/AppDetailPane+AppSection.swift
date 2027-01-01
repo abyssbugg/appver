@@ -154,6 +154,18 @@ extension AppDetailContent {
             DetailRow(label: "Minimum macOS", value: row.app.minimumSystemVersion ?? "Not specified",
                       valueColor: row.app.minimumSystemVersion == nil ? UpdatestTheme.secondaryText : UpdatestTheme.primaryText)
             Divider().overlay(UpdatestTheme.divider)
+            if let claimMinimum = row.check?.resolved?.minimumSystemVersion,
+               !claimMinimum.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
+                let unmet = !InstallPlanner.satisfiesMinimumSystemVersion(minimum: claimMinimum)
+                DetailRow(
+                    label: "Update requires macOS",
+                    value: claimMinimum + (unmet ? " — not met on this Mac" : ""),
+                    valueColor: unmet ? .orange : UpdatestTheme.primaryText,
+                    info: unmet
+                        ? "The update needs a newer macOS than this Mac runs; the install planner refuses it."
+                        : "The newest claim's minimum macOS requirement (from the update source).")
+                Divider().overlay(UpdatestTheme.divider)
+            }
             DetailRow(label: "Installed", value: installedDateText,
                       valueColor: installedDate == nil ? UpdatestTheme.secondaryText : UpdatestTheme.primaryText)
             Divider().overlay(UpdatestTheme.divider)

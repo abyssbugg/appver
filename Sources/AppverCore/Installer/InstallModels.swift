@@ -201,6 +201,9 @@ public enum InstallerError: Error, CustomStringConvertible, Sendable {
     case quitTimedOut(app: String, foundRunning: Bool)
     case swapFailed(reason: String)
     case backupFailed(reason: String)
+    /// The claim requires a newer macOS than the running system. Refused
+    /// before any download — installing it would leave a broken app.
+    case minimumSystemVersionNotMet(required: String, running: String)
 
     public var description: String {
         switch self {
@@ -215,6 +218,8 @@ public enum InstallerError: Error, CustomStringConvertible, Sendable {
         case .quitTimedOut(let app, let found): return "could not quit \(app) (running: \(found))"
         case .swapFailed(let r): return "swap failed: \(r)"
         case .backupFailed(let r): return "backup failed: \(r)"
+        case .minimumSystemVersionNotMet(let required, let running):
+            return "requires macOS \(required) but this Mac is running \(running) — refusing install"
         }
     }
 }

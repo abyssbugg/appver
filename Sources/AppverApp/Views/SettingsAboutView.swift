@@ -36,9 +36,9 @@ struct SettingsAboutView: View {
                         .font(.callout)
                         .foregroundStyle(.secondary)
                     VStack(alignment: .leading, spacing: 8) {
-                        Link("Project Repository", destination: URL(string: "https://github.com/abyssbugg/appver")!)
-                        Link("README and Documentation", destination: URL(string: "https://github.com/abyssbugg/appver/blob/main/README.md")!)
-                        Link("Report an Issue", destination: URL(string: "https://github.com/abyssbugg/appver/issues")!)
+                        Link("Project Repository", destination: SettingsURLs.repo)
+                        Link("README and Documentation", destination: SettingsURLs.readme)
+                        Link("Report an Issue", destination: SettingsURLs.issues)
                     }
                     .font(.callout)
                     Divider()
