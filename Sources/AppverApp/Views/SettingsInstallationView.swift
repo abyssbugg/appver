@@ -5,6 +5,7 @@ struct SettingsInstallationView: View {
     @EnvironmentObject private var appState: AppState
     let onClose: () -> Void
     @State private var showAppManagementPrompt = false
+    @State private var confirmDirectPAM = false
 
     var body: some View {
         VStack(spacing: 0) {
@@ -61,6 +62,23 @@ struct SettingsInstallationView: View {
                     HStack {
                         Button("Copy Enable Command") { appState.copySudoTouchIDCommand(enable: true) }
                         Button("Copy Disable Command") { appState.copySudoTouchIDCommand(enable: false) }
+                    }
+                    HStack {
+                        Button("Apply Directly…", role: .destructive) {
+                            confirmDirectPAM = true
+                        }
+                        .help("Write /etc/pam.d/sudo_local directly through sudo (a backup is kept).")
+                    }
+                    .alert(
+                        "Write Touch ID for sudo directly?",
+                        isPresented: $confirmDirectPAM
+                    ) {
+                        Button("Apply Directly", role: .destructive) {
+                            Task { await appState.applySudoTouchIDDirectly(enable: true, confirmed: true) }
+                        }
+                        Button("Cancel", role: .cancel) {}
+                    } message: {
+                        Text("Appver will run a sudo command that adds the pam_tid line system-wide (affects all sudo, not just Appver) and keeps a backup at /etc/pam.d/sudo_local.appver-bak.")
                     }
                     if let message = appState.sudoTouchIDMessage {
                         Text(message).font(.caption).foregroundStyle(.secondary).textSelection(.enabled)

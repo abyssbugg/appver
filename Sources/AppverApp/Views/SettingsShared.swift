@@ -11,6 +11,13 @@ extension AppState {
                 self.persistPreferences()
             })
     }
+
+    /// Non-UI setter for menu commands (e.g. View → Compact Rows): same
+    /// persist-on-write contract as `prefBinding`.
+    func setPreference<T>(_ keyPath: WritableKeyPath<AppPreferences, T>, to value: T) {
+        preferences[keyPath: keyPath] = value
+        persistPreferences()
+    }
 }
 
 struct SettingsPaneHeader: View {

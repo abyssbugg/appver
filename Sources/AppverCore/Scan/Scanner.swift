@@ -45,9 +45,19 @@ import Foundation
 ///   (result-stamping is the engine's responsibility).
 public struct ProductionAppScanner: AppScanner {
     private let signatureProbe: CodeSignatureProbe
+    /// Optional signature-based Mac App Store corroboration (Updatest
+    /// `0x100380880` MAS leaf-certificate predicate). OFF by default: the
+    /// receipt check stays primary and the inventory scan stays
+    /// metadata-only/fast. Callers opt in (e.g. before adopt/uninstall
+    /// staging) by passing `masLeafChecker` explicitly.
+    private let masLeafChecker: (any MASLeafGate.MASLeafChecker)?
 
-    public init(signatureProbe: CodeSignatureProbe = .metadata) {
+    public init(
+        signatureProbe: CodeSignatureProbe = .metadata,
+        masLeafChecker: (any MASLeafGate.MASLeafChecker)? = nil
+    ) {
         self.signatureProbe = signatureProbe
+        self.masLeafChecker = masLeafChecker
     }
 
     public func scan(directoryURLs: [URL]) async throws -> [InstalledApp] {
@@ -110,6 +120,10 @@ public struct ProductionAppScanner: AppScanner {
             atPath: receiptURL.path(percentEncoded: false), isDirectory: &isDirectory)
             || FileManager.default.fileExists(
                 atPath: legacyReceiptURL.path(percentEncoded: false), isDirectory: &isDirectory)
+        // Corroboration only: when a checker is supplied, a MAS leaf
+        // certificate alone also marks the app. The receipt still decides
+        // when no checker is configured (the default, fast path).
+        let masLeaf = masLeafChecker?.isMASLeaf(bundleURL: bundleURL) ?? false
 
         let displayName = FileManager.default.displayName(atPath: posixPath)
         let resolvedName = displayName.isEmpty
@@ -128,7 +142,8 @@ public struct ProductionAppScanner: AppScanner {
             signatureTeamID: signature.teamID,
             signatureRequirement: signature.designatedRequirement,
             sparklePublicEDKey: sparklePublicEDKey,
-            isMacAppStore: hasReceipt,
+            isMacAppStore: MASLeafGate.isMacAppStore(
+                receiptPresent: hasReceipt, masLeaf: masLeaf),
             sparkleFeedURL: sparkleFeed,
             suDefaultChannel: suDefaultChannel
         )

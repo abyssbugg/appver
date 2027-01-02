@@ -85,19 +85,26 @@ struct HelperStatusSheet: View {
         }
     }
 
-    /// Evaluates the built gate with the persisted switches and FAIL-CLOSED
-    /// facts that claim nothing (no probe ships while dormant). Same shape the
-    /// CLI's `helper-status` verb reports.
+    /// Same shape the CLI's `helper-status` verb reports (both probe the
+    /// real signatures through LiveSignatureProbe).
+    /// Evaluates the gate with REAL codesign-backed signature facts
+    /// (LiveSignatureProbe, read-only). A missing helper binary or a
+    /// probe failure is an `.absent` fact — the gate still refuses
+    /// fail-closed. Nothing is registered, launched, or installed here.
     private func evaluate() {
-        let dormantFacts = HelperSignatureFacts(
-            certificateKind: .unrecognized,
-            probeNote: "no signature probe is shipped (dormant by design per threat-model §6) — no signature was probed, so no certificate class is claimed")
-        let decision = HelperActivationGate.decide(
-            HelperActivationGateInput(
-                appSignatureFacts: dormantFacts,
-                helperSignatureFacts: dormantFacts,
-                settings: settings),
-            decidedAt: Date())
+        Task { await evaluateAsync() }
+    }
+
+    private func evaluateAsync() async {
+        let selfPath = Bundle.main.executablePath ?? ""
+        let helperPath = (selfPath as NSString).deletingLastPathComponent
+            + "/AppverHelper"
+        let decision = await HelperActivationGate.evaluate(
+            appPath: Bundle.main.bundleURL.path,
+            helperPath: helperPath,
+            settings: settings,
+            decidedAt: Date(),
+            using: .live())
         switch decision {
         case .allowed:
             verdict = "allowed"

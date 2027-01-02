@@ -676,6 +676,39 @@ struct GithubSourceTests {
         #expect(!GithubStubURLProtocol.recordedRequests.contains { $0.url.host == "api.github.com" })
     }
 
+    @Test func clipboardDigestParserDirect() {
+        let html = #"<li data-view-component="true" class="Box-row"><a href="/o/r/releases/download/v2.0.0/App-2.0.0-arm64.dmg">App</a>"#
+            + #"<span>sha256:"# + String(repeating: "b", count: 64) + #"</span>"#
+            + #"<button aria-label="Copy to clipboard digest for App-2.0.0-arm64.dmg" value="sha256:"# + String(repeating: "a", count: 64) + #"""></button></li>"#
+        let assets = GithubSource.assetsFromExpandedHTML(html, owner: "o", repo: "r", tag: "v2.0.0")
+        #expect(assets.count == 1)
+        #expect(assets.first?.digest == "sha256:" + String(repeating: "a", count: 64))
+    }
+
+    @Test func clipboardDigestPreferredOverBareDigestInBlock() async throws {
+        // The copy-to-clipboard button names its asset; a bare sha256: span
+        // elsewhere in the block must not win over it.
+        GithubStubURLProtocol.reset()
+        GithubStubURLProtocol.stub(
+            #"<html><a href="/o/r/releases/tag/v2.0.0">v2.0.0</a></html>"#,
+            forURL: "https://github.com/o/r/releases/latest")
+        let clipboardHex = "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        let bareHex = "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        let assetHTML = #"<li data-view-component="true" class="Box-row"><a href="/o/r/releases/download/v2.0.0/App-2.0.0-arm64.dmg">App</a>"#
+            + #"<span>sha256:"# + bareHex + #"</span>"#
+            + #"<button aria-label="Copy to clipboard digest for App-2.0.0-arm64.dmg" value="sha256:"# + clipboardHex + #"""></button></li>"#
+        GithubStubURLProtocol.stub(
+            assetHTML,
+            forURL: "https://github.com/o/r/releases/expanded_assets/v2.0.0")
+
+        let source = GithubSource(
+            pinnedOwner: "o", pinnedRepo: "r", directory: makeTempDirectory(),
+            session: makeSession(), pageFirst: true)
+        let info = try await source.fetchUpdateInfo(for: makeApp())
+
+        #expect(info?.sha256Hex == clipboardHex)
+    }
+
     @Test func rateLimitFallsBackToReleasePage() async throws {
         GithubStubURLProtocol.reset()
         GithubStubURLProtocol.stub("", status: 403, headers: ["X-RateLimit-Remaining": "0"], forURL: apiURL())

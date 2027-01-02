@@ -29,6 +29,36 @@ import Testing
         )
     }
 
+    // UNVERIFIED staging (Updatest showUnverifiedUpdates, adapted): no proof
+    // → staging-only plan, never a swap plan.
+    @Test func unverifiedPlanStagesOnlyNeverSwaps() throws {
+        let plan = try planner.planUnverified(app: app(), update: update(url: "https://example.com/Victim.dmg", sha: nil))
+        #expect(plan.kind == .dmg)
+        #expect(plan.steps == [.download, .verifyArtifactMagic, .stageOwnerCommand])
+        #expect(!plan.steps.contains(.swapBundles))
+        #expect(!plan.steps.contains(.backup))
+        #expect(plan.stagedCommand == "open \"<staged-artifact-path>\"")
+        #expect(plan.warnings.contains { $0.contains("UNVERIFIED") && $0.contains("will NOT swap") })
+    }
+
+    @Test func unverifiedPlanRefusesVerifiedClaim() {
+        #expect(throws: (any Error).self) {
+            _ = try planner.planUnverified(app: app(), update: update(url: "https://example.com/Victim.dmg"))
+        }
+    }
+
+    @Test func unverifiedPlanRefusesPkg() {
+        #expect(throws: (any Error).self) {
+            _ = try planner.planUnverified(app: app(), update: update(url: "https://example.com/Victim.pkg", sha: nil))
+        }
+    }
+
+    @Test func unverifiedPlanRefusesHTTP() {
+        #expect(throws: (any Error).self) {
+            _ = try planner.planUnverified(app: app(), update: update(url: "http://example.com/Victim.dmg", sha: nil))
+        }
+    }
+
     @Test func dmgPlanHasLockedStepOrder() throws {
         let plan = try planner.plan(app: app(), update: update(url: "https://example.com/Victim.dmg"))
         #expect(plan.kind == .dmg)

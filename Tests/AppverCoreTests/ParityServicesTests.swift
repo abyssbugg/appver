@@ -412,7 +412,6 @@ import Foundation
         #expect(result.command == "brew update")
         #expect(service.openSoftwareUpdateSettingsURL() != nil)
     }
-
     // MARK: - ManagedUpdaterDetector
 
     @Test func managedUpdaterDetectsStoreSetappAndMicrosoft() {

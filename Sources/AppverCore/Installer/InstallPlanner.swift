@@ -181,4 +181,56 @@ public struct InstallPlanner: Sendable {
         ]
         return InstallPlan(app: app, update: update, kind: kind, steps: steps, warnings: warnings)
     }
+
+    /// UNVERIFIED staging plan (Updatest `showUnverifiedUpdates` parity,
+    /// adapted to Appver's floor): a claim with NO sha256/EdDSA proof is
+    /// NEVER planned for swap. When the owner has opted in to seeing
+    /// unverified updates, the plan downloads (HTTPS only, same floor) into
+    /// PERSISTENT staging and stages an owner-run `open` command — no
+    /// backup, no swap, no relaunch, no auto-apply, ever. The warning is
+    /// verbatim on every plan so the missing proof is never hidden.
+    public func planUnverified(app: InstalledApp, update: UpdateInfo) throws -> InstallPlan {
+        guard let url = update.downloadURL else {
+            throw InstallerError.unsupportedArtifact(reason: "source '\(update.source.rawValue)' provided no download URL")
+        }
+        guard url.scheme?.lowercased() == "https" else {
+            throw InstallerError.httpsRequired(url: url.absoluteString)
+        }
+        guard let kind = Self.kind(from: url) else {
+            throw InstallerError.unsupportedArtifact(
+                reason: "artifact kind not recognized — not stageable (supported: dmg, zip)")
+        }
+        guard kind != .pkg else {
+            throw InstallerError.unsupportedArtifact(
+                reason: "unverified pkg staging is refused — pkgs always need the verified lane")
+        }
+        let hasSha256 = !(update.sha256Hex ?? "").trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
+        let hasEdDSA = !(update.edSignature ?? "").trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
+            && !(update.edPublicKey ?? "").trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
+        guard !hasSha256 && !hasEdDSA else {
+            throw InstallerError.unsupportedArtifact(
+                reason: "this claim carries verification proof — use plan(app:update:) instead")
+        }
+        if let minimum = update.minimumSystemVersion,
+           !Self.satisfiesMinimumSystemVersion(minimum: minimum) {
+            throw InstallerError.minimumSystemVersionNotMet(
+                required: minimum.trimmingCharacters(in: .whitespacesAndNewlines),
+                running: Self.runningSystemVersion)
+        }
+        var warnings = [
+            "UNVERIFIED: no SHA-256 or EdDSA proof for this \(update.source.rawValue) claim. "
+                + "Appver will download it to persistent staging and stage an owner-run "
+                + "`open` command only — it will NOT swap, back up, or auto-apply. "
+                + "Review the artifact yourself before running it.",
+        ]
+        let oracle = VersionOracle()
+        if let installed = app.shortVersion, !installed.isEmpty, !update.newestShortVersion.isEmpty,
+           oracle.compare(update.newestShortVersion, installed) == .less {
+            warnings.append("claimed version \(update.newestShortVersion) is OLDER than installed \(installed)")
+        }
+        let steps: [InstallStep] = [.download, .verifyArtifactMagic, .stageOwnerCommand]
+        return InstallPlan(
+            app: app, update: update, kind: kind, steps: steps, warnings: warnings,
+            stagedCommand: "open \"<staged-artifact-path>\"")
+    }
 }

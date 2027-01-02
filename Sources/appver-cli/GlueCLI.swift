@@ -310,13 +310,11 @@ extension CliMain {
 
     /// `helper-status`: the privileged helper's ACTIVATION-GATE state,
     /// honestly. The gate (HelperActivationGate) is evaluated with the two
-    /// persisted consent switches read from disk and FAIL-CLOSED signature
-    /// facts carrying an explicit "no probe shipped" note — the module ships
-    /// no live probe and no registrar BY DESIGN (docs/threat-model/
-    /// PRIVILEGED-HELPER-REVIEW.md §6: built dormant; the codesign-backed
-    /// probe and SMAppService registrar are post-enrollment wiring). Nothing
-    /// here probes, registers, or launches anything. Exit 0 always — this is
-    /// a status report, not an attempted action.
+    /// persisted consent switches read from disk and REAL codesign-backed
+    /// signature facts (LiveSignatureProbe, read-only). Nothing here
+    /// registers, launches, or installs anything — a probe failure is an
+    /// `.absent` fact, so the gate still refuses fail-closed. Exit 0
+    /// always — this is a status report, not an attempted action.
     static func runHelperStatus(appSupport: URL, outFile: String?) async throws {
         let settings: HelperActivationSettings
         do {
@@ -327,15 +325,22 @@ extension CliMain {
             errLine("note: activation settings load reported \(error) — continuing with defaults\n")
             settings = HelperActivationSettings()
         }
-        let dormantFacts = HelperSignatureFacts(
-            certificateKind: .unrecognized,
-            probeNote: HelperStatusReport.noProbeNote)
-        let decision = HelperActivationGate.decide(
-            HelperActivationGateInput(
-                appSignatureFacts: dormantFacts,
-                helperSignatureFacts: dormantFacts,
-                settings: settings),
-            decidedAt: Date())
+        // Probe the REAL signatures, fail-closed: app = this CLI's bundle
+        // (or the .build product when run unbundled), helper = the
+        // AppverHelper sibling expected in the same MacOS directory.
+        // A missing helper binary probes as .absent — never claimed.
+        let selfPath = ProcessInfo.processInfo.arguments.first ?? ""
+        let appPath = Bundle.main.bundleURL.path.isEmpty
+            ? selfPath
+            : Bundle.main.bundleURL.path
+        let helperPath = (selfPath as NSString).deletingLastPathComponent
+            + "/AppverHelper"
+        let decision = await HelperActivationGate.evaluate(
+            appPath: appPath,
+            helperPath: helperPath,
+            settings: settings,
+            decidedAt: Date(),
+            using: .live())
         try emit(HelperStatusReport(decision: decision), outFile)
     }
 
@@ -625,12 +630,6 @@ struct RulePackPinWire: Codable, Hashable {
 /// persisted consent switches verbatim, the dormancy note, and the exact
 /// activation checklist. Read-only end to end.
 struct HelperStatusReport: Codable {
-    /// The honest fact carried by BOTH signature-facts fields until the
-    /// post-enrollment probe ships: nothing was probed, so nothing is claimed.
-    static let noProbeNote =
-        "no signature probe is shipped (dormant by design per threat-model §6) — "
-            + "no signature was probed, so no certificate class is claimed"
-
     var mode: String
     var verdict: String
     var refusalReason: String?
@@ -667,8 +666,8 @@ struct HelperStatusReport: Codable {
                 + "development-class identities such as 'Spike0 Signing', by design)",
             "3. Flip the two consent switches (helper surface + owner activation) — the explicit, "
                 + "deliberate owner activation step §6 requires",
-            "4. Wire the live codesign probe + SMAppService registrar (post-enrollment work, "
-                + "deliberately not shipped while dormant)",
+            "4. Register the helper with SMAppService (post-enrollment work — the live "
+                + "codesign probe is wired; the registrar is deliberately not shipped while dormant)",
         ]
     }
 }

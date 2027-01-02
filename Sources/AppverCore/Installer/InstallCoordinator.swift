@@ -156,7 +156,8 @@ public struct InstallCoordinator: Sendable {
         stagingRoot: URL,
         backupsRoot: URL,
         relaunchRequested: Bool = false,
-        quitTimeout: TimeInterval = 10
+        quitTimeout: TimeInterval = 10,
+        onStage: (@Sendable (StageFractions.Event) -> Void)? = nil
     ) async -> InstallOutcome {
         var receipts: [StepReceipt] = []
         var backupReceipt: BackupReceipt?
@@ -222,7 +223,13 @@ public struct InstallCoordinator: Sendable {
         let downloaded: DownloadedUpdate
         do {
             let startedAt = Date()
-            downloaded = try await downloader.downloadAndVerify(from: plan.update, into: downloadDir)
+            onStage?(StageFractions.event(for: .download))
+            downloaded = try await downloader.downloadAndVerify(
+                from: plan.update, into: downloadDir,
+                progress: { p in
+                    onStage?(StageFractions.event(for: .download,
+                                                  downloadFraction: p.fractionCompleted))
+                })
             let bytes = (try? Checksum.byteCount(ofFile: downloaded.stagedURL)) ?? 0
             receipt(.download, startedAt: startedAt, succeeded: true,
                     detail: "staged \(downloaded.stagedURL.lastPathComponent) (\(bytes) bytes) from "
@@ -233,6 +240,18 @@ public struct InstallCoordinator: Sendable {
         }
 
         // MARK: .verifySha256 — INDEPENDENT second opinion over the staged file
+        onStage?(StageFractions.event(for: .verifySha256))
+        // UNVERIFIED staging plans (InstallPlanner.planUnverified) carry no
+        // .verifySha256 step by construction: record the missing proof
+        // honestly and terminate at staging — never fall through to backup.
+        if !plan.steps.contains(.verifySha256) {
+            receipt(.verifySha256, startedAt: Date(), succeeded: false,
+                    detail: "UNVERIFIED: no SHA-256 or EdDSA proof for this claim — staged "
+                        + "for owner-run `open` only; NOT swapped, NOT backed up. "
+                        + "Review the artifact before running it.")
+            stagedCommand = "open \"\(downloaded.stagedURL.path(percentEncoded: false))\""
+            return done()
+        }
         do {
             let startedAt = Date()
             if let postDownloadHook { try postDownloadHook(downloaded) }
@@ -257,6 +276,7 @@ public struct InstallCoordinator: Sendable {
         }
 
         // MARK: .verifyArtifactMagic — zip PK\x03\x04 re-read / pkg xar! re-read / dmg honesty
+        onStage?(StageFractions.event(for: .verifyArtifactMagic))
         do {
             let startedAt = Date()
             switch downloaded.kind {
@@ -302,6 +322,7 @@ public struct InstallCoordinator: Sendable {
         }
 
         // MARK: .backup — zip the OLD app before anything moves
+        onStage?(StageFractions.event(for: .backup))
         do {
             let startedAt = Date()
             let outcome = try await backupManager.backupWithNote(app: plan.app, into: backupsRoot)
@@ -319,6 +340,7 @@ public struct InstallCoordinator: Sendable {
         }
 
         // MARK: .quitRunningApp — escalation ladder (AppleScript → terminate → opt-in force)
+        onStage?(StageFractions.event(for: .quitRunningApp))
         do {
             let startedAt = Date()
             let outcome = try await terminator.quitWithOutcome(
@@ -333,6 +355,7 @@ public struct InstallCoordinator: Sendable {
         }
 
         // MARK: .deployArtifact — zip extract / dmg mount+copy (fresh subdir)
+        onStage?(StageFractions.event(for: .deployArtifact))
         let deployed: DeployedBundle
         do {
             let startedAt = Date()
@@ -378,6 +401,7 @@ public struct InstallCoordinator: Sendable {
         }
 
         // MARK: .swapBundles — JMSU semantics + coordinator's old-copy policy
+        onStage?(StageFractions.event(for: .swapBundles))
         do {
             let startedAt = Date()
             let result = try await AppSwapper.swap(staged: deployed, into: plan.app.path)
@@ -400,6 +424,7 @@ public struct InstallCoordinator: Sendable {
         }
 
         // MARK: .relaunch — never auto-open unless explicitly requested
+        onStage?(StageFractions.event(for: .relaunch))
         if relaunchRequested {
             do {
                 let startedAt = Date()
@@ -416,6 +441,7 @@ public struct InstallCoordinator: Sendable {
         }
 
         // MARK: .postScan — fresh Info.plist read of the swapped bundle
+        onStage?(StageFractions.event(for: .postScan))
         let postScanStarted = Date()
         let installedInfo = InfoProbe.infoDictionary(appBundleURL: URL(fileURLWithPath: plan.app.path))
         if installedInfo.isEmpty {

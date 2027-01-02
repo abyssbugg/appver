@@ -159,6 +159,27 @@ struct SparkleSourceTests {
     </rss>
     """#
 
+    /// Sparkle 2 element form (live Rex appcast): `<sparkle:version>` and
+    /// `<sparkle:shortVersionString>` as ELEMENTS, not enclosure attributes.
+    private static let elementFormAppcastXML = #"""
+    <?xml version="1.0" standalone="yes"?>
+    <rss xmlns:sparkle="http://www.sparkle-project.org/xml/sparkle/2008" version="2.0">
+      <channel>
+        <title>ElementApp Updates</title>
+        <item>
+          <title>1.0.3</title>
+          <pubDate>Sat, 02 Jan 2027 08:08:06 +0000</pubDate>
+          <sparkle:version>2544</sparkle:version>
+          <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+          <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+          <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+          <description sparkle:format="markdown"><![CDATA[Snapshot 2544]]></description>
+          <enclosure url="https://example.com/files/Element-1.0.3-2544.dmg" length="63679411" type="application/octet-stream" sparkle:edSignature="JLPU1SHyQOXFkQkitEcBfsKGkNc5K5rDuOz2Zj7h1nEv4iJtZhitltarg/nUTGohLHClL6g+HzUTKwRq6/dhAw=="/>
+        </item>
+      </channel>
+    </rss>
+    """#
+
     private static let routes: [String: (status: Int, body: String)] = [
         RoutePath.main: (200, mainAppcastXML),
         RoutePath.fallback: (200, fallbackAppcastXML),
@@ -166,6 +187,7 @@ struct SparkleSourceTests {
         RoutePath.channels: (200, channelsAppcastXML),
         "/v1/deltas.xml": (200, deltasAppcastXML),
         "/v1/attributes.xml": (200, attributesAppcastXML),
+        "/v1/element-form.xml": (200, elementFormAppcastXML),
     ]
 
     // MARK: - Hermetic transport
@@ -249,6 +271,53 @@ struct SparkleSourceTests {
         #expect(RequestCounter.read() > before)
     }
 
+
+    @Test
+    func elementFormVersionElementsYieldClaim() async throws {
+        // Regression: Sparkle 2 feeds (e.g. Rex) carry <sparkle:version> as an
+        // ELEMENT, not an enclosure attribute. Without element capture the
+        // parser dropped every item and the app never showed an update.
+        let source = makeSource()
+        let info = try await source.fetchUpdateInfo(
+            for: makeApp(path: "/v1/element-form.xml", bundleVersion: "2543")
+        )
+        let update = try #require(info)
+        #expect(update.newestBundleVersion == "2544")
+        #expect(update.newestShortVersion == "1.0.3")
+        #expect(update.source == .sparkle)
+        #expect(update.minimumSystemVersion == "15.0")
+        #expect(update.downloadURL?.absoluteString == "https://example.com/files/Element-1.0.3-2544.dmg")
+    }
+
+    @Test
+    func legacyNamespaceElementFormParses() throws {
+        // Live Rex appcast shape: legacy `xml-namespaces/sparkle` URI,
+        // element-form versions, hardwareRequirements, CDATA description.
+        let xml = #"""
+        <?xml version="1.0" standalone="yes"?>
+        <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+          <channel>
+            <title>Rex Beta</title>
+            <item>
+              <title>1.0.3</title>
+              <pubDate>Sat, 02 Jan 2027 08:08:06 +0000</pubDate>
+              <sparkle:version>2544</sparkle:version>
+              <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+              <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+              <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+              <description sparkle:format="markdown"><![CDATA[Snapshot 2544]]></description>
+              <enclosure url="https://example.com/Rex-1.0.3-2544.dmg" length="63679411" type="application/octet-stream" sparkle:edSignature="JLPU1SHyQOXFkQkitEcBfsKGkNc5K5rDuOz2Zj7h1nEv4iJtZhitltarg/nUTGohLHClL6g+HzUTKwRq6/dhAw=="/>
+            </item>
+          </channel>
+        </rss>
+        """#
+        let (items, err) = AppcastParser.parse(data: Data(xml.utf8))
+        #expect(err == nil)
+        #expect(items.count == 1)
+        #expect(items.first?.sparkleVersion == "2544")
+        #expect(items.first?.shortVersionString == "1.0.3")
+        #expect(items.first?.minimumSystemVersion == "15.0")
+    }
 
     @Test
     func newestItemChosenVersusInstalledOneTwoThree() async throws {

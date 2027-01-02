@@ -24,6 +24,8 @@ enum UpdatestTheme {
     static let actionsPill = Color(red: 71 / 255, green: 78 / 255, blue: 89 / 255)
     static let searchFieldBackground = Color(red: 44 / 255, green: 44 / 255, blue: 45 / 255)
     static let rowHeight: CGFloat = 60
+    /// Compact Rows mode (Updatest View → Compact Rows): single-line rows.
+    static let compactRowHeight: CGFloat = 36
     static let sidebarWidth: CGFloat = 94
     static let detailWidth: CGFloat = 380
 }

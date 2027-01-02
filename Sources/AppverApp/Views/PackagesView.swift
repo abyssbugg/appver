@@ -546,6 +546,26 @@ struct PackageTableRow: View {
                 .foregroundStyle(secondary)
                 .lineLimit(1)
                 .frame(width: 170, alignment: .leading)
+            if package.isOutdated, !package.hasManualInstaller {
+                Button {
+                    Task { await appState.runHomebrewAction(.update, package: package) }
+                } label: {
+                    Text("Update")
+                        .font(.system(size: 12.5, weight: .semibold))
+                        .foregroundStyle(.white)
+                        .padding(.horizontal, 11.5)
+                        .padding(.vertical, 5)
+                        .background(Capsule().fill(UpdatestTheme.updateAllBlue))
+                }
+                .buttonStyle(.plain)
+                .disabled(appState.homebrewActionInFlight != nil)
+                .help(package.requiresSudo
+                      ? "Update through Homebrew — needs your administrator password (command staged)"
+                      : "Update through Homebrew")
+                .frame(width: 84, alignment: .trailing)
+            } else {
+                Color.clear.frame(width: 84)
+            }
             Color.clear.frame(width: 22, height: 1)
         }
         .frame(height: UpdatestTheme.rowHeight)

@@ -45,9 +45,15 @@ extension GithubSource {
             let name = url.lastPathComponent.removingPercentEncoding ?? url.lastPathComponent
             guard !name.isEmpty else { continue }
             var digest: String?
-            if let digestRegex,
-               let digestMatch = digestRegex.firstMatch(in: block, range: NSRange(block.startIndex..., in: block)),
-               let digestRange = Range(digestMatch.range, in: block) {
+            // Updatest's pattern: the copy-to-clipboard digest button carries
+            // `aria-label="Copy to clipboard digest for <name>" ... value="sha256:<hex>"`.
+            // Prefer that explicit attribute — it names the asset the digest
+            // belongs to, so it cannot be picked up from a neighbouring asset.
+            if let clipboardDigest = Self.clipboardDigest(in: block) {
+                digest = clipboardDigest
+            } else if let digestRegex,
+                      let digestMatch = digestRegex.firstMatch(in: block, range: NSRange(block.startIndex..., in: block)),
+                      let digestRange = Range(digestMatch.range, in: block) {
                 digest = String(block[digestRange])
             }
             assets.append(GithubAssetRecord(
@@ -56,6 +62,19 @@ extension GithubSource {
                 digest: digest))
         }
         return assets
+    }
+
+    /// The `value="sha256:<hex>"` of a `aria-label="Copy to clipboard digest
+    /// for …"` button inside one asset block, validated to exactly 64 hex
+    /// digits. Nil when the block carries no such button.
+    static func clipboardDigest(in block: String) -> String? {
+        guard let regex = try? NSRegularExpression(
+            pattern: #"aria-label="Copy to clipboard digest for[^"]*"[^>]*?value="sha256:([0-9a-fA-F]{64})""#,
+            options: [.caseInsensitive]),
+              let match = regex.firstMatch(in: block, range: NSRange(block.startIndex..., in: block)),
+              match.numberOfRanges >= 2,
+              let range = Range(match.range(at: 1), in: block) else { return nil }
+        return "sha256:" + String(block[range])
     }
 
     static func releaseDateStringFromHTML(_ html: String) -> String? {

@@ -245,6 +245,67 @@ extension AppState {
             : "Disable command copied. Run it in Terminal; macOS will ask for your administrator password."
     }
 
+    /// Direct (superseded) PAM apply: the owner confirmed explicitly, so
+    /// Appver runs the backed-up, reversible edit through `sudo` itself
+    /// instead of staging a command. The staged path above remains the
+    /// fallback; the result is surfaced verbatim either way. The process
+    /// runs as the owner via `sudo sh -c` — macOS prompts for the admin
+    /// password; Appver never sees it.
+    func applySudoTouchIDDirectly(enable: Bool, confirmed: Bool) async {
+        guard confirmed else {
+            sudoTouchIDMessage = "Not applied — confirmation is required for a direct PAM edit."
+            return
+        }
+        let result = await sudoTouchIDService.applyDirect(
+            enable: enable, confirmed: true) { command in
+            // Real runner: execute the `sudo sh -c …` command through
+            // /bin/sh and return stderr on a non-zero exit.
+            await Self.runShell(command: command)
+        }
+        switch result {
+        case .applied:
+            sudoTouchIDMessage = enable
+                ? "Touch ID for sudo enabled. A backup of the previous file is at /etc/pam.d/sudo_local.appver-bak."
+                : "Touch ID for sudo disabled (line commented, not deleted)."
+            await refreshSudoTouchIDStatus()
+        case .alreadyInDesiredState:
+            sudoTouchIDMessage = enable
+                ? "Touch ID for sudo is already on."
+                : "Touch ID for sudo is already off."
+        case .failed(let reason):
+            sudoTouchIDMessage = "Direct apply failed: " + reason + " The staged command is still available."
+        }
+    }
+
+    private static func runShell(command: String) async -> String? {
+        await withCheckedContinuation { continuation in
+            DispatchQueue.global(qos: .userInitiated).async {
+                let process = Process()
+                process.executableURL = URL(fileURLWithPath: "/bin/sh")
+                process.arguments = ["-c", command]
+                let errPipe = Pipe()
+                process.standardError = errPipe
+                process.standardOutput = Pipe()
+                do {
+                    try process.run()
+                    process.waitUntilExit()
+                    let stderr = String(
+                        data: errPipe.fileHandleForReading.readDataToEndOfFile(),
+                        encoding: .utf8) ?? ""
+                    if process.terminationStatus == 0 {
+                        continuation.resume(returning: nil)
+                    } else {
+                        continuation.resume(returning: stderr.isEmpty
+                            ? "exit \(process.terminationStatus)"
+                            : stderr.trimmingCharacters(in: .whitespacesAndNewlines))
+                    }
+                } catch {
+                    continuation.resume(returning: String(describing: error))
+                }
+            }
+        }
+    }
+
     // MARK: Homebrew packages
 
     func loadHomebrewPackages() async {
@@ -574,8 +635,17 @@ extension AppState {
         lastActionMessage = "Debug info copied to clipboard."
     }
 
+    /// True when the receipt says MAS, or — on demand only — the bundle's
+    /// leaf certificate carries the MAS entitlement OID. The leaf probe is
+    /// one read-only Security call per click, never on the scan path.
+    private func isMacAppStore(row: AppRow) -> Bool {
+        if row.app.isMacAppStore { return true }
+        return LiveMASLeafChecker().isMASLeaf(
+            bundleURL: URL(fileURLWithPath: row.app.path))
+    }
+
     func requestAdoptAny(row: AppRow, force: Bool = false) async {
-        if row.app.isMacAppStore {
+        if isMacAppStore(row: row) {
             await requestAdopt(bundleID: row.app.bundleIdentifier, force: force)
             return
         }
@@ -621,8 +691,17 @@ extension AppState {
         let adoptWasEligible = lastAdoptDecisionBundleID == row.app.bundleIdentifier
             && lastAdoptDecision?.stagedCommand != nil
             && lastAdoptDecision?.refusalReason == nil
+        // Leaf-cert corroboration: a receipt-less MAS-signed bundle can
+        // still stage its uninstall (the App Store ID gate still applies).
+        let effectiveApp = row.app.isMacAppStore ? row.app : {
+            var copy = row.app
+            if LiveMASLeafChecker().isMASLeaf(bundleURL: URL(fileURLWithPath: row.app.path)) {
+                copy.isMacAppStore = true
+            }
+            return copy
+        }()
         switch MASUninstallStaging.decide(
-            app: row.app,
+            app: effectiveApp,
             appStoreID: appStoreID(for: row),
             masPath: preferences.customMasPath,
             adoptWasEligible: adoptWasEligible

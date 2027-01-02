@@ -35,6 +35,30 @@ extension AppState {
         return false
     }
 
+    /// Enqueues every app that can update in place (Updatest File → Update
+    /// All). Uses the same `canUpdate` predicate as the toolbar button, so
+    /// menu and toolbar can never diverge. Returns the count enqueued.
+    @discardableResult
+    func updateAllUpdatableApps() -> Int {
+        let rows = list.rows.filter { !$0.app.isSystemApp && canUpdate($0) }
+        for row in rows {
+            if isHomebrewManagedUpdate(row) {
+                enqueueHomebrewUpdate(row: row)
+            } else {
+                enqueueInstall(bundleID: row.app.bundleIdentifier)
+            }
+        }
+        return rows.count
+    }
+
+    /// Whether Update All has anything to do (menu enablement mirrors the
+    /// toolbar: not checking, no brew action in flight, permission granted).
+    var hasUpdatableApps: Bool {
+        !isChecking && homebrewActionInFlight == nil
+            && preferences.hasAppManagementPermission
+            && list.rows.contains { !$0.app.isSystemApp && canUpdate($0) }
+    }
+
     /// True when the row is a Homebrew-managed app whose installed cask is
     /// outdated (the Update action should run Homebrew, not the direct chain).
     func isHomebrewManagedUpdate(_ row: AppRow) -> Bool {

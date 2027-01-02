@@ -1,5 +1,66 @@
 import Foundation
 
+/// Outcome of a direct (owner-confirmed) PAM edit. Never a throw: failures
+/// carry the verbatim error so the UI can surface it honestly.
+public enum SudoTouchIDApplyResult: Equatable, Sendable {
+    case applied(enable: Bool)
+    case alreadyInDesiredState(enable: Bool)
+    case failed(String)
+}
+
+/// Threat-model note (supersession, recorded in AGENTS.md): direct writes
+/// to /etc/pam.d/sudo_local are allowed ONLY through
+/// `SudoTouchIDService.applyDirect(enable:processRunner:confirmed:)`
+/// with `confirmed == true`. The write is a single `sudo` invocation that
+/// first backs up the existing file, then edits atomically; the previous
+/// content is recoverable from the backup. Appver never writes the file
+/// without the owner's explicit confirmation, and the staged-command path
+/// remains available unchanged.
+public extension SudoTouchIDService {
+    /// Applies (or removes) the `pam_tid.so` line directly via `sudo`.
+    /// `confirmed` is the owner's explicit gesture; without it this is a
+    /// no-op refusal, never a write. The process runner is injected so the
+    /// decision is testable without touching /etc.
+    func applyDirect(
+        enable: Bool,
+        confirmed: Bool,
+        processRunner: @Sendable (_ command: String) async -> String? = { _ in nil }
+    ) async -> SudoTouchIDApplyResult {
+        guard confirmed else {
+            return .failed("not confirmed — direct PAM edit requires explicit owner confirmation")
+        }
+        let current = status()
+        switch current {
+        case .enabled where enable: return .alreadyInDesiredState(enable: enable)
+        case .disabled, .unavailable where !enable: return .alreadyInDesiredState(enable: enable)
+        default: break
+        }
+        let script = enable ? Self.enableScript : Self.disableScript
+        // Run through `sudo` so the owner authorizes; Appver never writes
+        // /etc itself. The runner returns the command's stderr on failure.
+        if let error = await processRunner("sudo sh -c \(Self.shellQuoted(script))") {
+            return .failed(error)
+        }
+        return .applied(enable: enable)
+    }
+
+    /// Enable script: back up the existing file (if any) to
+    /// /etc/pam.d/sudo_local.appver-bak, then append the pam_tid line
+    /// only if no pam_tid line is already present.
+    static let enableScript =
+        "if [ -f /etc/pam.d/sudo_local ]; then cp /etc/pam.d/sudo_local /etc/pam.d/sudo_local.appver-bak; fi; "
+        + "grep -q 'pam_tid\\.so' /etc/pam.d/sudo_local 2>/dev/null || printf 'auth       sufficient     pam_tid.so\\n' >> /etc/pam.d/sudo_local"
+
+    /// Disable script: comment out only the pam_tid line (Updatest's
+    /// reversible behavior — the line is commented, not deleted).
+    static let disableScript =
+        "if [ -f /etc/pam.d/sudo_local ]; then sed -i '' 's/^\\(auth[[:space:]]\\+sufficient[[:space:]]\\+\\([^[:space:]#]*\\/\\|\\)pam_tid\\.so\\(\\.[0-9]\\+\\)\\?\\([[:space:]].*\\)\\?\\)/#\\1/' /etc/pam.d/sudo_local; fi"
+
+    static func shellQuoted(_ value: String) -> String {
+        "'" + value.replacingOccurrences(of: "'", with: "'\"'\"'") + "'"
+    }
+}
+
 /// Status of Touch ID for sudo (reads /etc/pam.d/sudo_local only).
 public enum SudoTouchIDStatus: Equatable, Sendable {
     case enabled
