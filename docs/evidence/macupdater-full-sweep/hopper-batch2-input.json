@@ -1,0 +1,24 @@
+{
+ "addresses": [
+  "+[InfoPlistHelper getCodesignSignature:infoDictionary:]",
+  "+[InfoPlistHelper getCodesignSignatureViaSecStaticCode:infoDictionary:]",
+  "+[InfoPlistHelper getCodesignSignatureViaBinarySearch:infoDictionary:]",
+  "+[InfoPlistHelper getCodesignDate:infoDictionary:]",
+  "+[InfoPlistHelper getCodesignKind:infoDictionary:]",
+  "+[InfoPlistHelper getCodesignValidity:resultString:]",
+  "+[AppUpdateHelper updateApp:newPath:shouldReinstall:progress:didUseAdminTool:didChangePath:didInstallPKG:]",
+  "+[AppUpdateHelper updateApp:sparkleDownloadURL:useSparkleURL:newPath:shouldReinstall:progress:didUseAdminTool:didChangePath:didInstallPKG:]",
+  "+[AppUpdateHelper installPKGViaApplesInstaller:newPath:progress:unquarantine:bundleIdentifier:caskNameOrDownloadURL:downloadURL:downloadedFilePath:progressBlock:extractedAppPKG:]",
+  "+[AppUpdateHelper checkIfPlist:isSameAsOldPlist:forAppInfo:fullPath:weAreDoingCaskRetry:useSparkleURL:caskNameOrDownloadURL:downloadURL:]",
+  "+[AppUpdateHelper SHA256ChecksumForFileAtPath:]",
+  "+[AppScanHelper getSparkleUpdateinfo:]",
+  "+[AppScanHelper sendAppReports:appPath:bundleIdentifier:infoPlist:]",
+  "+[ConfigFile uncompressConfigFile:error:]",
+  "-[ConfigFile entryForBundleIdentifier:]",
+  "-[MacUpdater loadConfigFile]",
+  "-[JMApplicationDelegate purchaseActivateClicked:]",
+  "-[JMApplicationDelegate welcomeOrExpireDemo:welcomeText:expiryText:]",
+  "-[JMApplicationDelegate checkAndReportCrashesContaining:blacklistedStrings:to:]",
+  "-[AppUpdateOperation checkForMASOverwrite]"
+ ]
+}

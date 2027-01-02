@@ -1,0 +1,2 @@
+nm-all.txt:                 (undefined) weak external _OBJC_CLASS_$_SMAppService (from ServiceManagement)
+nm-undefined.txt:_OBJC_CLASS_$_SMAppService

@@ -1,0 +1,59 @@
+"http://crl.apple.com/timestamp.crl0
+$http://ocsp.apple.com/ocsp03-devid060
+*http://www.apple.com/certificateauthority/0
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<font class='blue'>MacUpdater Update Info: according to our information updates for this app are rolled out in a 'staging' manner so the update may not be available for you yet. If you cannot find the update please check back later. More information about 'staged updates' is available <a href='https://www.corecode.io/macupdater/faq.html#TOOSOON'>here</a>.</font><br><br>
+<font class='blue'>MacUpdater Upgrade Info: the 'Bundle Identifier' of this app has changed from '%@' to '%@', which often signifies a major upgrade. Please read our policy on what MacUpdater will display as the latest version <a href='https://www.corecode.io/macupdater/faq.html#LATESTVERSION'>here</a></font><br><br>
+<font class='blue'>MacUpdater Upgrade Info: the Name of this app has changed from '%@' to '%@', which could signify a major upgrade or that the app has been replaced by a new app with another name. Please read our policy on what MacUpdater will display as the latest version <a href='https://www.corecode.io/macupdater/faq.html#LATESTVERSION'>here</a></font><br><br>
+MacUpdater is affected by a macOS security feature called 'quarantining', which means that MacUpdater will not be able to update itself. The most likely cause of this is that you are launching MacUpdater from your 'Downloads' folder. You can remove this 'quarantine' by moving MacUpdater using the Finder into your '/Applications' folder. If you are still seeing this when MacUpdater already is in your Applications folder, please visit: https://www.corecode.io/macupdater/faq.html#QUARANTINE
+Note that the Microsoft Autoupdater does a 'staged rollout' and may not offer you the update yet if it has just been released, see here: https://www.corecode.io/macupdater/faq.html#TOOSOON
+Sorry but too frequent scanning overloads our servers. This version of MacUpdater restricts manually started scans to no more than %i in 24 hours. Please have a look here for alternatives to performing manual scans: https://www.corecode.io/macupdater/faq.html#RESCAN
+The free version of MacUpdater restricts manually started scans to no more than 2 per day. The limit is higher for the paid version of MacUpdater. Please have a look here ( https://www.corecode.io/macupdater/faq.html#RESCAN ) to learn why manually re-scanning that often should never be necessary and for alternatives to performing full manual scans.
+http://crax.soft4u2.com/php/profileInfo
+http://crl.apple.com/root.crl0
+http://www.apple.com/appleca0
+https://api.appcenter.ms/v0.1/public/sparkle/apps/%@
+https://api.github.com/repos/
+https://appsmanager.athentech.com/products/1.4.1.1580/macosx/uid
+https://aus5.mozilla.org/update/6/Firefox/66.0/20190218131312/Darwin_x86_64-gcc3/en-US/
+https://bawkbox.com/data/star-rating.json?filter=%%7B%%22wid%%22%%3A%%225e71443fb684dd0011bb0644%%22%%2C%%22key%%22%%3A%%22https%%3A%%2F%%2Fmacupdater.net%%2Fapp_updates%%2Fappinfo%%2F%@%%2Findex.html%%22%%7D&pagenum=0
+https://bawkbox.com/data/star-rating/save.json
+https://docs.microsoft.com/en-us/officeupdates/update-history-office-for-mac
+https://download.scdn.co/Spotify.dmg
+https://github.com/
+https://github.com/%@/%@/releases.atom
+https://itunes.apple.com/lookup?bundleId=%@%@%@
+https://macupdater-backend.com/files/casks_automatic%@/%@.rb
+https://macupdater-backend.com/files/casks_manual%@/%@.rb
+https://macupdater.net/
+https://macupdater.net/app_updates/appinfo/%@/index.html
+https://sourceforge.net
+https://sourceforge.net/projects/%@/files/%@/%@/
+https://updates.devmate.com/%@.xml
+https://www.apple.com/appleca/0
+https://www.blackmagicdesign.com/api/support/latest-stable-version/davinci-resolve/mac
+https://www.blizztrack.com/view/agent?type=versions
+https://www.blizztrack.com/view/d3?type=versions
+https://www.blizztrack.com/view/hsb?type=versions
+https://www.blizztrack.com/view/wow?type=versions
+https://www.blizztrack.com/view/wow_classic?type=versions
+https://www.blizztrack.com/view/wow_classic_era?type=versions
+https://www.bresink.com/osx/0SoftwareUpdater/download.php
+https://www.cisco.com/c/en/us/support/unified-communications/jabber-mac/products-release-notes-list.html
+https://www.corecode.io/
+https://www.corecode.io/macupdater/
+https://www.corecode.io/macupdater/faq.html#COMPANYINTERNAL
+https://www.corecode.io/macupdater/faq.html#FULLDISKACCESS
+https://www.corecode.io/macupdater/faq.html#TERMSOFSERVICE
+https://www.corecode.io/macupdater/list_of_apps_with_multiple_supported_branches.html
+https://www.corecode.io/macupdater/video-explanation-fulldiskaccess-ventura.mp4
+https://www.corecode.io/privacy_policy.html
+https://www.macupdater.net
+https://www.macupdater.net/app_updates/search.html?q=%@
+https://www.macupdater.net/app_updates/top-250-mac-apps.html
+https://www.propellerheads.com/en/reason/updates/release-notes
+https://www.silhouetteamerica.com/ajax/?action=software/get_download_data&software=ss
+origin: https://macupdater.net
+referer: https://macupdater.net/
+ws-location: https://macupdater.net/app_updates/appinfo/%@/index.html'
+{"reviewer":"%@","email":"%@","title":"%@","rating":%@,"description":"%@","wid":"5e71443fb684dd0011bb0644","page":"https://macupdater.net/app_updates/appinfo/%@/index.html","pending":false,"type":"rating"}

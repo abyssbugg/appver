@@ -1,0 +1,31 @@
+Executable=/Applications/MacUpdater.app/Contents/MacOS/MacUpdater
+Identifier=com.corecode.MacUpdater
+Format=app bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=22947 flags=0x10000(runtime) hashes=706+7 location=embedded
+VersionPlatform=1
+VersionMin=787456
+VersionSDK=983552
+Hash type=sha256 size=32
+CandidateCDHash sha256=edfe384ca18ea6528a805e6ab3ae4f0284407070
+CandidateCDHashFull sha256=edfe384ca18ea6528a805e6ab3ae4f0284407070954293a465a80e8f021d7a12
+Hash choices=sha256
+CMSDigest=edfe384ca18ea6528a805e6ab3ae4f0284407070954293a465a80e8f021d7a12
+CMSDigestType=2
+Executable Segment base=0
+Executable Segment limit=1458176
+Executable Segment flags=0x1
+Page size=4096
+CDHash=edfe384ca18ea6528a805e6ab3ae4f0284407070
+Signature size=8982
+Authority=Developer ID Application: CoreCode Limited (9D78DG5ACV)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=Jan 7, 2026 at 11:18:34 AM
+Notarization Ticket=stapled
+Info.plist entries=40
+TeamIdentifier=9D78DG5ACV
+Runtime Version=15.2.0
+Sealed Resources version=2 rules=13 files=220
+Internal requirements count=1 size=216
+Total signatures=1
+Chosen signature=1

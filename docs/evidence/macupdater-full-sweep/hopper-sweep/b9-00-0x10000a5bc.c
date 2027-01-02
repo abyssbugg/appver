@@ -1,0 +1,5 @@
+// input: 0x10000a5bc
+// procedure: {"status": "unknown", "error": {"code": "provider_unavailable", "category": "unavailable", "message": "Hopper became unreachable during procedure_address; its process exit was not observed. Request id 449. Restart the owned provider by calling close_binary, then open the target again and retry. close_binary preserves retained Evidence and Unknown history on this connection; export_evidence_bundle before ending the REA process if you need to resume later.", "retryable": false, "retry_class": "change_first", "remediation": {"action": "Restart the owned provider by calling close_binary, then open the target again and retry. close_binary preserves retained Evidence and Unknown history on this connection; export_evidence_bundle before ending the REA process if you need to resume later."}, "details": {"exit_code": null, "stage": "analysis", "provider_state": "unreachable", "retry_action": "restart_provider", "operation": "procedure_address", "request_id": 449}}}
+// evidence: ev_b5fc8a25398f4ff23d4bd9460802c9b1e349fce2b1d1ad24bc9691ea1a4fec17
+
+

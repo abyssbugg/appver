@@ -1,0 +1,21 @@
+{
+ "addresses": [
+  "-[PrivilegedInstallHelper updateAppAtURL:destinationAppURL:updateURL:unquarantine:progressBlock:error:]",
+  "-[PrivilegedInstallHelper installPKGViaApplesInstaller:extractedAppPKG:unquarantine:downloadedFilePath:progressBlock:error:]",
+  "-[PrivilegedInstallHelper init]",
+  "-[PrivilegedInstallHelper makeBackupOfApp:to:useZipCompression:]",
+  "-[AppUpdateOperation updateWithConfigFile:error:]",
+  "-[AppUpdateOperation runPreUpdateChecks]",
+  "-[AppInfo getCodesignSignatureViaSecStaticCode:infoDictionary:]",
+  "-[AppInfo getCodesignSignatureViaBinarySearch:infoDictionary:]",
+  "-[AppInfo getCodesignSignature:infoDictionary:]",
+  "-[AppInfo ensureCachedCodesignSignature:versionToken:]",
+  "-[HTTPSecurePOST downloadURLWithSecurePOST:timeout:completionBlock:]",
+  "-[HTTPSecurePOST URLSession:didReceiveChallenge:completionHandler:]",
+  "-[SparkleFeedParser parseItems:]",
+  "-[JMApplicationDelegate initUpdateCheck]",
+  "-[JMApplicationDelegate checkForUpdatesAction:]",
+  "-[MacUpdater updateApp:interactively:delegate:appsToRelaunch:]",
+  "-[MacUpdater updateAppsBackgroundThread]"
+ ]
+}

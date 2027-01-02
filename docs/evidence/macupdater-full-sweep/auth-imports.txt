@@ -1,0 +1,4 @@
+_AuthorizationCopyRights
+_AuthorizationCreate
+_AuthorizationExecuteWithPrivileges
+_AuthorizationFree

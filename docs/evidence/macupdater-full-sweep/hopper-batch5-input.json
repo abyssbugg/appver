@@ -1,0 +1,14 @@
+{"addresses":[
+"+[PrivilegedInstallHelper registerHelper]",
+"+[PrivilegedInstallHelper recheckHelperRegistration]",
+"+[PrivilegedInstallHelper isRegistered]",
+"+[PrivilegedInstallHelper isResponding]",
+"+[PrivilegedInstallHelper isApproved]",
+"+[PrivilegedInstallHelper isInstalled]",
+"+[PrivilegedInstallHelper isNeedingFDA]",
+"-[MainWindow updateHelperStatus:]",
+"+[AppDelegate checksumAppBinary]",
+"+[AppDelegate checksumSparkleFramework]",
+"+[AppDelegate checksumCodeResources]",
+"0x10002000"
+]}

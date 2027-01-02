@@ -1,0 +1,66 @@
+// selector: item10
+// outcome: None
+// evidence: ev_0f8de9b0bc093369006ddbe19edca10b61d08f08a3a135546e8e750c72301ede
+
+    r22 = [arg2 retain];
+    [self setCompletionBlock:arg4];
+    r21 = [[r22 host] retain];
+    r23 = [[r22 path] retain];
+    r24 = [[r22 user] retain];
+    r25 = [[r22 password] retain];
+    r26 = [[r22 fragment] retain];
+    r27 = [[r22 scheme] retain];
+    r0 = [r22 port];
+    r0 = [r0 retain];
+    r28 = r0;
+    r20 = [[NSURL URLWithHost:r21 path:r23 query:0x0 user:r24 password:r25 fragment:r26 scheme:r27 port:r0] retain];
+    [r28 release];
+    [r27 release];
+    [r26 release];
+    [r25 release];
+    [r24 release];
+    [r23 release];
+    [r21 release];
+    r0 = [r20 request];
+    r0 = [r0 retain];
+    r23 = r0;
+    r21 = [r0 mutableCopy];
+    [r23 release];
+    [r21 setCachePolicy:0x1];
+    r23 = [[r22 query] retain];
+    [r22 release];
+    r22 = [[r23 data] retain];
+    [r21 setHTTPBody:r22];
+    [r22 release];
+    [r23 release];
+    [r21 setHTTPMethod:@"POST"];
+    [r21 setTimeoutInterval:r2];
+    [r21 addValue:@"application/x-www-form-urlencoded" forHTTPHeaderField:@"Content-Type"];
+    r0 = [NSMutableData alloc];
+    r0 = [r0 initWithCapacity:0x19000];
+    r8 = self[0x2];
+    self[0x2] = r0;
+    [r8 release];
+    r0 = objc_opt_new();
+    r22 = r0;
+    [r0 setMaxConcurrentOperationCount:0x1];
+    r0 = [NSURLSessionConfiguration defaultSessionConfiguration];
+    r0 = [r0 retain];
+    r23 = r0;
+    [r0 setRequestCachePolicy:0x1];
+    [r23 setURLCache:0x0];
+    r0 = [NSURLSession sessionWithConfiguration:r23 delegate:self delegateQueue:r22];
+    r0 = [r0 retain];
+    r19 = r0;
+    r0 = [r0 dataTaskWithRequest:r21];
+    r0 = [r0 retain];
+    r24 = r0;
+    [r0 resume];
+    [r24 release];
+    [r19 release];
+    [r23 release];
+    [r22 release];
+    [r21 release];
+    [r20 release];
+    return;
+

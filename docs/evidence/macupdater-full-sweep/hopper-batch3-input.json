@@ -1,0 +1,14 @@
+{"addresses":[
+"-[AppDelegate openURL:]",
+"-[AppDelegate handleURLEvent:withReplyEvent:]",
+"+[JMApplicationDelegate checkBetaExpiryForDate:days:]",
+"-[JMApplicationDelegate checkMASReceipt]",
+"-[MacUpdater isPurchaseEligibleToUpdate]",
+"-[AppDelegate customSupportRequestLicense]",
+"+[CGIInfoHelper _sendErrorReports]",
+"+[InfoPlistHelper getCodesignSignatureViaBinarySearch:infoDictionary:]",
+"-[MainWindow installHelperTool:]",
+"+[AppScanHelper scanAppAtPath:allowSendingOrCaching:configFile:error:]",
+"+[InfoPlistHelper getCodesignDate:infoDictionary:]",
+"+[AppUpdateHelper checkIfPlist:isSameAsOldPlist:forAppInfo:fullPath:weAreDoingCaskRetry:useSparkleURL:caskNameOrDownloadURL:downloadURL:]"
+]}

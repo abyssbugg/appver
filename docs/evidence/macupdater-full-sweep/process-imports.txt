@@ -1,0 +1,11 @@
+_AuthorizationExecuteWithPrivileges
+_CFURLCopyResourcePropertyForKey
+_NSFileSystemFreeSize
+_NSWorkspaceLaunchConfigurationArchitecture
+_OBJC_CLASS_$_NSProcessInfo
+_OBJC_CLASS_$_NSTask
+_TransformProcessType
+_compression_stream_process
+_kCFAllocatorSystemDefault
+_sysctl
+_sysctlbyname

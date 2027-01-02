@@ -14,3 +14,7 @@ The Hopper lane's xref sweep was tasked with the same 21 imports; the three
 `SecStatic*`/`SecRequirement` imports were added to the consolidated import
 table only if the Hopper lane also found them. Until both lanes confirm,
 treat `_SecStaticCodeCheckValidityWithErrors` as an open caller-resolution item.
+
+## Resolution update (later 2027-01-01)
+
+Resolved in `SEC-GATES-CROSSCHECK.md`. Both engines were run on the target in the same session and agree on all real callers: `0x1003aa54c` → `FUN_1003aa228`, and the additional gate `FUN_100380880` (Hopper `sub_100380880`) was found calling `SecStaticCodeCreateWithPath` / `SecRequirementCreateWithString` / `SecStaticCodeCheckValidity` with the requirement `anchor apple generic and certificate leaf[field.1.2.840.113635.100.6.1.9] exists` (flags `0x20000006`). Flag decodes corrected: `0x19` = `kSecCSCheckAllArchitectures | kSecCSCheckNestedCode | kSecCSStrictValidate`; `0x20000006` = `kSecCSBasicValidateOnly | kSecCSNoNetworkAccess`. The open caller-resolution item above is closed.

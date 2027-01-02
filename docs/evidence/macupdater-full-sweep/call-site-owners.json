@@ -1,0 +1,127 @@
+{
+ "0x10001d8d4": {
+  "found": true,
+  "addr": "0x10001d8a4",
+  "name": "InfoPlistHelper::getCodesignSignatureViaSecStaticCode:infoDictionary:"
+ },
+ "0x10001d8f0": {
+  "found": true,
+  "addr": "0x10001d8a4",
+  "name": "InfoPlistHelper::getCodesignSignatureViaSecStaticCode:infoDictionary:"
+ },
+ "0x10001ddfc": {
+  "found": true,
+  "addr": "0x10001daa8",
+  "name": "InfoPlistHelper::getCodesignDate:infoDictionary:"
+ },
+ "0x10001de18": {
+  "found": true,
+  "addr": "0x10001daa8",
+  "name": "InfoPlistHelper::getCodesignDate:infoDictionary:"
+ },
+ "0x10001e640": {
+  "found": true,
+  "addr": "0x10001e5e8",
+  "name": "InfoPlistHelper::getCodesignValidity:resultString:"
+ },
+ "0x10001e694": {
+  "found": true,
+  "addr": "0x10001e5e8",
+  "name": "InfoPlistHelper::getCodesignValidity:resultString:"
+ },
+ "0x10001e6b0": {
+  "found": true,
+  "addr": "0x10001e5e8",
+  "name": "InfoPlistHelper::getCodesignValidity:resultString:"
+ },
+ "0x10003bee0": {
+  "found": true,
+  "addr": "0x10003be80",
+  "name": "PrivilegedInstallHelper::recheckHelperConnection"
+ },
+ "0x10003c810": {
+  "found": true,
+  "addr": "0x10003c7c8",
+  "name": "PrivilegedInstallHelper::init"
+ },
+ "0x1000583fc": {
+  "found": true,
+  "addr": "0x100058098",
+  "name": "ConfigFile::uncompressConfigFile:error:"
+ },
+ "0x100058434": {
+  "found": true,
+  "addr": "0x100058098",
+  "name": "ConfigFile::uncompressConfigFile:error:"
+ },
+ "0x10005d0b8": {
+  "found": true,
+  "addr": "0x10005d034",
+  "name": "HTTPSecurePOST::URLSession:didReceiveChallenge:completionHandler:"
+ },
+ "0x10005d11c": {
+  "found": true,
+  "addr": "0x10005d034",
+  "name": "HTTPSecurePOST::URLSession:didReceiveChallenge:completionHandler:"
+ },
+ "0x10005d164": {
+  "found": true,
+  "addr": "0x10005d034",
+  "name": "HTTPSecurePOST::URLSession:didReceiveChallenge:completionHandler:"
+ },
+ "0x10005d1a8": {
+  "found": true,
+  "addr": "0x10005d034",
+  "name": "HTTPSecurePOST::URLSession:didReceiveChallenge:completionHandler:"
+ },
+ "0x10007931c": {
+  "found": true,
+  "addr": "0x100071c4c",
+  "name": "AppUpdateHelper::updateApp:sparkleDownloadURL:useSparkleURL:newPath:shouldReinstall:progress:didUseAdminTool:didChangePath:didInstallPKG:"
+ },
+ "0x10007b6d4": {
+  "found": true,
+  "addr": "0x10007b368",
+  "name": "AppUpdateHelper::installPKGViaApplesInstaller:newPath:progress:unquarantine:bundleIdentifier:caskNameOrDownloadURL:downloadURL:downloadedFilePath:progressBlock:extractedAppPKG:"
+ },
+ "0x100164020": {
+  "found": false,
+  "addr": null,
+  "name": null
+ },
+ "0x100164570": {
+  "found": false,
+  "addr": null,
+  "name": null
+ },
+ "0x100164578": {
+  "found": false,
+  "addr": null,
+  "name": null
+ },
+ "0x100164580": {
+  "found": false,
+  "addr": null,
+  "name": null
+ },
+ "0x100164588": {
+  "found": false,
+  "addr": null,
+  "name": null
+ },
+ "0x100164598": {
+  "found": false,
+  "addr": null,
+  "name": null
+ },
+ "0x1001645a0": {
+  "found": false,
+  "addr": null,
+  "name": null
+ },
+ "0x1001645a8": {
+  "found": false,
+  "addr": null,
+  "name": null
+ }
+}
