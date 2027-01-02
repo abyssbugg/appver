@@ -541,3 +541,17 @@ Implementation, all in Appver patterns (pure decisions, injected seams, verbatim
 - Also landed this session: Apple catalog enrichment enabled in AppState, MAS leaf gate wired on adopt/uninstall clicks, unverified GitHub staging-only plan (`planUnverified`, preference-gated), Sparkle self-checks default ON (SUEnableAutomaticChecks=true verified in built plist).
 - Gate: swift test 1165 tests / 113 suites green, swiftlint 0 errors, bundle assembled + strict-signed + plutil OK, `helper-status` live refusal `helperConsentOff` (honest dormant state).
 - STILL BLOCKED (not superseded): helper ACTIVATION — Developer ID enrollment required; the gate refuses development-class signatures by design. License/server: excluded by owner.
+
+## 2027-01-01 — Owner supersessions: PAM, Askpass, root staging (license excluded)
+Owner confirmed three lock supersessions (form answers recorded verbatim in session):
+- (a) Write /etc/pam.d/sudo_local directly (Touch ID for sudo) — Do.
+- (b) Add Askpass password batching/caching — Do.
+- (c) Use root-owned staging via privileged helper — Do.
+
+Implementation, all in Appver patterns (pure decisions, injected seams, verbatim receipts):
+- PAM: `SudoTouchIDService.applyDirect(enable:confirmed:processRunner:)` — confirmation-gated, idempotent short-circuit, enable backs up to `sudo_local.appver-bak` then appends `pam_tid.so`; disable comments the line (reversible). UI: destructive confirmation alert in SettingsInstallationView; staged-command path unchanged. Tests: `SudoTouchIDDirectApplyTests` (4).
+- Askpass: `AskpassService` actor — in-memory, generation-tagged, batch-scoped password cache; `beginBatch`/`endBatch` invalidate; never persisted; `SUDO_ASKPASS` env only inside an active batch; askpass script never contains the password. Tests: `AskpassServiceTests` (6).
+- Root staging: `LiveSignatureProbe` (codesign -dv, fail-closed classification) now wired into CLI `helper-status` and `HelperStatusSheet` via `HelperActivationGate.evaluate` — real signatures, still refuses on consent switches. `RootStagingPlanner` builds Updatest-shaped root:wheel go-w steps ONLY on an `.allowed` gate decision; `planDefault` refuses fail-closed. Tests: `RootStagingPlannerTests` + `LiveSignatureProbeTests` (7).
+- Also landed this session: Apple catalog enrichment enabled in AppState, MAS leaf gate wired on adopt/uninstall clicks, unverified GitHub staging-only plan (`planUnverified`, preference-gated), Sparkle self-checks default ON (SUEnableAutomaticChecks=true verified in built plist).
+- Gate: swift test 1165 tests / 113 suites green, swiftlint 0 errors, bundle assembled + strict-signed + plutil OK, `helper-status` live refusal `helperConsentOff` (honest dormant state).
+- STILL BLOCKED (not superseded): helper ACTIVATION — Developer ID enrollment required; the gate refuses development-class signatures by design. License/server: excluded by owner.

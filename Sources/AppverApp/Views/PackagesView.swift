@@ -209,6 +209,7 @@ struct PackagesView: View {
                 if let command = appState.lastInstallCommand, appState.lastInstallPackageID == nil {
                     stagedBatchCard(command)
                 }
+                UpdateQueuePanel()
                 UpdatestFooter(
                     isRefreshing: appState.homebrewLoading,
                     lastWindowCheckAt: nil,
@@ -568,6 +569,13 @@ struct PackageTableRow: View {
             }
             Color.clear.frame(width: 22, height: 1)
         }
+        .overlay(alignment: .trailing) {
+            if isQueuedOrRunning {
+                ProgressView().controlSize(.small)
+                    .padding(.trailing, 6)
+                    .frame(width: 22)
+            }
+        }
         .frame(height: UpdatestTheme.rowHeight)
         .background(selected ? UpdatestTheme.selectedRow : (alternate ? UpdatestTheme.rowAlternate : UpdatestTheme.listBackground))
         .contentShape(Rectangle())
@@ -633,6 +641,11 @@ struct PackageTableRow: View {
             let name = row.app.name.lowercased().filter { $0.isLetter || $0.isNumber }
             return name == normalized && fm.fileExists(atPath: row.app.path)
         }?.app.path
+    }
+
+    private var isQueuedOrRunning: Bool {
+        appState.isPackageQueuedOrRunning(package)
+            || appState.homebrewActionInFlight == package.id
     }
 
     private var isRunning: Bool {
