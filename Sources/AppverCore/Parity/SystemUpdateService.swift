@@ -79,19 +79,30 @@ public struct SystemUpdateService: Sendable {
     public let session: URLSession
     public let notesService: SoftwareUpdateNotesService?
     public let now: @Sendable () -> Date
+    /// Optional Apple software-update catalog enrichment (Updatest parity,
+    /// swscan.apple.com). OFF by default: `check()` keeps using
+    /// `softwareupdate --list` alone. When set, catalog products are merged
+    /// in as staged entries — never executed in-app.
+    public let catalogURL: URL?
+    public let catalogFetch: (@Sendable (URL) async -> Data?)?
 
     public init(
         probe: SystemUpdateProbe = SystemUpdateProbe(),
         runner: BrewProcessRunner = .live(timeout: 120),
         session: URLSession = .shared,
         notesService: SoftwareUpdateNotesService? = nil,
-        now: @escaping @Sendable () -> Date = { Date() }
+        now: @escaping @Sendable () -> Date = { Date() },
+        catalogURL: URL? = nil,
+        catalogFetch: (@Sendable (URL) async -> Data?)?
+            = { _ in nil }
     ) {
         self.probe = probe
         self.runner = runner
         self.session = session
         self.notesService = notesService
         self.now = now
+        self.catalogURL = catalogURL
+        self.catalogFetch = catalogFetch
     }
 
     public func check() async -> SystemUpdateSnapshot {
@@ -161,6 +172,18 @@ public struct SystemUpdateService: Sendable {
         if let homebrew = await homebrewSelfUpdateEntry() {
             entries.append(homebrew)
         }
+        if let catalogURL, let catalogFetch {
+            if let catalogData = await catalogFetch(catalogURL) {
+                for product in SoftwareUpdateCatalog.parse(catalogData) {
+                    let entry = SoftwareUpdateCatalog.toSystemUpdateEntry(
+                        product, currentMacOS: currentMacOS)
+                    // De-duplicate against the softwareupdate --list rows.
+                    if !entries.contains(where: { $0.id == entry.id }) {
+                        entries.append(entry)
+                    }
+                }
+            }
+        }
         if let notesService {
             let notes = await notesService.notes(for: entries)
             for index in entries.indices {
@@ -171,6 +194,26 @@ public struct SystemUpdateService: Sendable {
         }
 
         return SystemUpdateSnapshot(entries: entries, errors: errors, checkedAt: now())
+    }
+
+    /// Live catalog fetcher for `catalogFetch`: HTTPS-only, redirect
+    /// delegate refuses downgrades, non-200 or non-https final URL is nil.
+    public static func fetchCatalog(session: URLSession) -> @Sendable (URL) async -> Data? {
+        { url in
+            var request = URLRequest(url: url)
+            request.cachePolicy = .reloadIgnoringLocalCacheData
+            request.setValue("Appver/0.1 (macOS)", forHTTPHeaderField: "User-Agent")
+            do {
+                let (data, response) = try await session.data(
+                    for: request, delegate: HTTPSOnlyRedirectDelegate())
+                guard let http = response as? HTTPURLResponse,
+                      http.statusCode == 200,
+                      http.url?.scheme?.lowercased() == "https" else { return nil }
+                return data
+            } catch {
+                return nil
+            }
+        }
     }
 
     private static func macOSMarketingName(_ version: String) -> String {
@@ -233,7 +276,7 @@ public struct SystemUpdateService: Sendable {
         request.setValue("application/vnd.github+json", forHTTPHeaderField: "Accept")
         request.setValue("Appver/0.1 (macOS)", forHTTPHeaderField: "User-Agent")
         do {
-            let (data, response) = try await session.data(for: request)
+            let (data, response) = try await session.data(for: request, delegate: HTTPSOnlyRedirectDelegate())
             guard let http = response as? HTTPURLResponse, http.statusCode == 200,
                   http.url?.scheme?.lowercased() == "https" else { return nil }
             let object = try JSONSerialization.jsonObject(with: data) as? [String: Any]

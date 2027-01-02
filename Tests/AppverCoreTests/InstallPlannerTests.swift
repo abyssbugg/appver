@@ -29,6 +29,36 @@ import Testing
         )
     }
 
+    // UNVERIFIED staging (Updatest showUnverifiedUpdates, adapted): no proof
+    // → staging-only plan, never a swap plan.
+    @Test func unverifiedPlanStagesOnlyNeverSwaps() throws {
+        let plan = try planner.planUnverified(app: app(), update: update(url: "https://example.com/Victim.dmg", sha: nil))
+        #expect(plan.kind == .dmg)
+        #expect(plan.steps == [.download, .verifyArtifactMagic, .stageOwnerCommand])
+        #expect(!plan.steps.contains(.swapBundles))
+        #expect(!plan.steps.contains(.backup))
+        #expect(plan.stagedCommand == "open \"<staged-artifact-path>\"")
+        #expect(plan.warnings.contains { $0.contains("UNVERIFIED") && $0.contains("will NOT swap") })
+    }
+
+    @Test func unverifiedPlanRefusesVerifiedClaim() {
+        #expect(throws: (any Error).self) {
+            _ = try planner.planUnverified(app: app(), update: update(url: "https://example.com/Victim.dmg"))
+        }
+    }
+
+    @Test func unverifiedPlanRefusesPkg() {
+        #expect(throws: (any Error).self) {
+            _ = try planner.planUnverified(app: app(), update: update(url: "https://example.com/Victim.pkg", sha: nil))
+        }
+    }
+
+    @Test func unverifiedPlanRefusesHTTP() {
+        #expect(throws: (any Error).self) {
+            _ = try planner.planUnverified(app: app(), update: update(url: "http://example.com/Victim.dmg", sha: nil))
+        }
+    }
+
     @Test func dmgPlanHasLockedStepOrder() throws {
         let plan = try planner.plan(app: app(), update: update(url: "https://example.com/Victim.dmg"))
         #expect(plan.kind == .dmg)
@@ -148,6 +178,53 @@ import Testing
             edSignature: String(repeating: "A", count: 88),
             edPublicKey: String(repeating: "B", count: 44))
         #expect(InstallPlanner.installability(app: app(), update: edOnly) == .installable)
+    }
+
+    // MARK: - minimumSystemVersion OS gate (F2)
+
+    @Test func minimumSystemVersionGatePure() {
+        // Lower or equal minimum passes; higher refuses. Unparseable/blank
+        // minimum is no constraint (never guessed into a refusal).
+        #expect(InstallPlanner.satisfiesMinimumSystemVersion(minimum: "15.0", running: "15.0"))
+        #expect(InstallPlanner.satisfiesMinimumSystemVersion(minimum: "14.6", running: "15.0"))
+        #expect(!InstallPlanner.satisfiesMinimumSystemVersion(minimum: "26.0", running: "15.0"))
+        #expect(!InstallPlanner.satisfiesMinimumSystemVersion(minimum: "15.1", running: "15.0"))
+        #expect(InstallPlanner.satisfiesMinimumSystemVersion(minimum: nil, running: "15.0"))
+        #expect(InstallPlanner.satisfiesMinimumSystemVersion(minimum: "  ", running: "15.0"))
+        #expect(InstallPlanner.satisfiesMinimumSystemVersion(minimum: "garbage", running: "15.0"))
+        #expect(InstallPlanner.satisfiesMinimumSystemVersion(minimum: "26.0", running: "26.3"))
+    }
+
+    @Test func minimumSystemVersionAboveRunningRefused() {
+        // A future macOS requirement can never be met by the running system
+        // on any host this package supports (deployment floor 15.0; no
+        // real macOS is 99.0), so the refusal is host-independent.
+        let update = UpdateInfo(
+            source: .cask, newestShortVersion: "2.0",
+            downloadURL: URL(string: "https://example.com/Victim.dmg"),
+            sha256Hex: "9f8f1c0f7b3a4d5e6f7089f2a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0",
+            minimumSystemVersion: "99.0")
+        #expect(throws: InstallerError.self) {
+            try planner.plan(app: app(), update: update)
+        }
+        guard case .refused(let reason) = InstallPlanner.installability(app: app(), update: update) else {
+            Issue.record("expected refused")
+            return
+        }
+        #expect(reason.contains("requires macOS 99.0"))
+    }
+
+    @Test func minimumSystemVersionAtOrBelowRunningPlans() throws {
+        // A minimum at or below the deployment floor plans on every
+        // supported host (macOS 15.0+).
+        let update = UpdateInfo(
+            source: .cask, newestShortVersion: "2.0",
+            downloadURL: URL(string: "https://example.com/Victim.dmg"),
+            sha256Hex: "9f8f1c0f7b3a4d5e6f7089f2a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0",
+            minimumSystemVersion: "15.0")
+        let plan = try planner.plan(app: app(), update: update)
+        #expect(plan.kind == .dmg)
+        #expect(InstallPlanner.installability(app: app(), update: update) == .installable)
     }
 
     @Test func lowConfidenceGetWarningHighGetNone() throws {

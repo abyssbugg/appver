@@ -346,20 +346,29 @@ struct PackageDetailContent: View {
         }
     }
 
+    private var isUpdating: Bool {
+        appState.homebrewActionInFlight == package.id
+            || appState.isPackageQueuedOrRunning(package)
+    }
+
     private var updatePill: some View {
         Button {
             appState.enqueueHomebrewPackageUpdate(package)
         } label: {
-            Text(appState.homebrewActionInFlight == package.id
-                || appState.isPackageQueuedOrRunning(package) ? "Updating…" : "Update")
-                .font(.system(size: 13, weight: .semibold))
-                .foregroundStyle(.white)
-                .frame(minWidth: 84, minHeight: 28)
-                .padding(.horizontal, 8)
-                .background(Capsule().fill(UpdatestTheme.accent))
+            HStack(spacing: 6) {
+                if isUpdating {
+                    ProgressView().controlSize(.small)
+                }
+                Text(isUpdating ? "Updating…" : "Update")
+                    .font(.system(size: 13, weight: .semibold))
+            }
+            .foregroundStyle(.white)
+            .frame(minWidth: 84, minHeight: 28)
+            .padding(.horizontal, 8)
+            .background(Capsule().fill(UpdatestTheme.accent))
         }
         .buttonStyle(.plain)
-        .disabled(appState.homebrewActionInFlight != nil)
+        .disabled(appState.homebrewActionInFlight != nil || isUpdating)
         .help("Run brew upgrade for this package")
     }
 

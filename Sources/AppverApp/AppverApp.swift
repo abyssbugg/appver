@@ -118,6 +118,48 @@ struct AppverApp: App {
                     selfUpdate.checkForUpdates()
                 }
             }
+            // Updatest File menu parity: the same actions the toolbar offers,
+            // reachable from the app menu (keyboard-first).
+            CommandGroup(after: .saveItem) {
+                Button("Update All") {
+                    appState.updateAllUpdatableApps()
+                }
+                .disabled(!appState.hasUpdatableApps)
+
+                Divider()
+
+                Button("Export Brewfile…") {
+                    Task { await appState.exportBrewfile() }
+                }
+
+                Divider()
+
+                Button("Refresh") {
+                    Task { await appState.list.refresh() }
+                }
+                .keyboardShortcut("r", modifiers: [.command])
+            }
+            // Updatest View menu parity: row density, inspector visibility,
+            // and the welcome tour.
+            CommandGroup(after: .textEditing) {
+                Button("Compact Rows") {
+                    appState.setPreference(\.compactListMode, to: !appState.preferences.compactListMode)
+                }
+                .keyboardShortcut("r", modifiers: [.command, .option, .shift])
+
+                Button("Hide Inspector") {
+                    appState.updateNavigation { $0.showDetail = false }
+                }
+                Button("Show Inspector") {
+                    appState.updateNavigation { $0.showDetail = true }
+                }
+
+                Divider()
+
+                Button("Show Welcome Tour") {
+                    appState.showWelcomeTourNow()
+                }
+            }
         }
     }
 }

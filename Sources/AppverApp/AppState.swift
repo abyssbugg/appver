@@ -111,6 +111,9 @@ final class AppState: ObservableObject {
     /// Serialization guard: one install at a time; buttons disable and show
     /// progress off this.
     @Published private(set) var installInFlightBundleID: String?
+    /// Live stage progress for the in-flight install (nil = idle). Driven by
+    /// InstallCoordinator.onStage, mapped through StageFractions.
+    @Published var installProgress: StageFractions.Event?
 
     /// Serialized update queue (Updatest parity): queued/running/completed
     /// app and Homebrew updates with visible progress.
@@ -452,7 +455,12 @@ final class AppState: ObservableObject {
         self.systemUpdateService = SystemUpdateService(
             runner: .live(timeout: 120),
             session: proxySession.session,
-            notesService: SoftwareUpdateNotesService(session: proxySession.session))
+            notesService: SoftwareUpdateNotesService(session: proxySession.session),
+            // Apple software-update catalog enrichment (Updatest parity):
+            // HTTPS-only, redirect-delegated fetch; entries stay staged
+            // owner-run `sudo softwareupdate` commands, never executed here.
+            catalogURL: URL(string: "https://swscan.apple.com/content/catalogs/other/catalog.plist"),
+            catalogFetch: SystemUpdateService.fetchCatalog(session: proxySession.session))
         self.rules = RuleStore(directory: rulesDirectory)
         self.tagStore = TagStore(directory: support)
         self.channelOverrideStore = ChannelOverrideStore(directory: support)
@@ -790,15 +798,23 @@ final class AppState: ObservableObject {
         guard case .newlyPending(let newNames) = advice,
               notificationsEnabled
         else { return }
-        // Stageability mirrors the window's own Stage-button visibility
-        // (`!isMacAppStore`): the notification offers exactly what the
-        // existing consent boundary would honor. The DECISION stays pure —
-        // the planner owns every actionable-vs-passive rule.
+        // Stageability mirrors the window's own stage boundary: non-MAS
+        // AND a claim the planner would accept (the same InstallPlanner
+        // installability the notification stage path re-checks). A claim
+        // the planner refuses never offers the action. The DECISION stays
+        // pure — the planner owns every actionable-vs-passive rule.
         let candidates = pending.map { row in
-            NotificationActionPlanner.PendingCandidate(
+            let stageable: Bool
+            if !row.app.isMacAppStore, let check = row.check,
+               check.verdict == "update", let update = check.resolved {
+                stageable = InstallPlanner.installability(app: row.app, update: update) == .installable
+            } else {
+                stageable = false
+            }
+            return NotificationActionPlanner.PendingCandidate(
                 appName: row.app.name,
                 bundleID: row.app.bundleIdentifier,
-                stageable: !row.app.isMacAppStore)
+                stageable: stageable)
         }
         await postScheduledFireNotification(
             plan: NotificationActionPlanner.plan(
@@ -945,7 +961,11 @@ final class AppState: ObservableObject {
             return
         }
         installInFlightBundleID = bundleID
-        defer { installInFlightBundleID = nil }
+        defer {
+            installInFlightBundleID = nil
+            installProgress = nil
+        }
+        installProgress = StageFractions.queued
         lastInstallError = nil
         lastInstallErrorBundleID = nil
         lastInstallOutcome = nil

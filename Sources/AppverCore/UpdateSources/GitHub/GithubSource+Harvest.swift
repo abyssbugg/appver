@@ -39,13 +39,15 @@ extension GithubSource {
     /// Scans Info.plist + the main executable up to 512 MB using a byte-level
     /// search (large Go/Rust binaries embed release URLs far past 64 MB).
     /// Scores candidates by vendor/app-name affinity and caps the result at 2.
+    ///
+    /// Results are memoized by (resolved executable path, size, modification
+    /// date) — a re-scan of an unchanged binary returns the cached refs
+    /// without touching disk. Any replacement of the binary (new size or
+    /// mtime) invalidates the entry; an unreadable attribute set bypasses
+    /// the cache entirely rather than guessing.
     static func repoRefs(fromBundlePath path: String, appName: String, bundleIdentifier: String) -> [RepoRef] {
         let bundleURL = URL(fileURLWithPath: path, isDirectory: true)
-        var datas: [(data: Data, truncated: Bool)] = []
         let plistURL = bundleURL.appendingPathComponent("Contents/Info.plist")
-        if let data = try? Data(contentsOf: plistURL) {
-            datas.append((data, false))
-        }
         let executableName = (InfoProbe.infoDictionary(appBundleURL: bundleURL)["CFBundleExecutable"] as? String)
             ?? bundleURL.deletingPathExtension().lastPathComponent
         let executableURL = bundleURL
@@ -53,31 +55,81 @@ extension GithubSource {
             .appendingPathComponent(executableName)
         let resolvedBundle = bundleURL.resolvingSymlinksInPath().path
         let resolvedExecutable = executableURL.resolvingSymlinksInPath().path
+        // The cache key covers BOTH scanned inputs: the executable and the
+        // Info.plist (its bytes feed githubRefs too). A plist-only edit
+        // must invalidate, or the cached result would serve stale refs.
+        let cacheKey = Self.harvestCacheKey(
+            executableURL: executableURL, resolved: resolvedExecutable,
+            plistURL: plistURL)
+        if let cacheKey, let cached = Self.harvestCache.lookup(key: cacheKey) {
+            return cached
+        }
+        var candidateRefs: [RepoRef] = []
+        if let data = try? Data(contentsOf: plistURL) {
+            candidateRefs.append(contentsOf: githubRefs(in: data))
+        }
+        // Windowed scan, never a whole-binary load: executables can reach
+        // hundreds of MB and the previous Data(contentsOf:) pulled all of
+        // it into memory before capping. Each window is read once, and the
+        // next window re-reads the previous window's tail so a
+        // `github.com/<owner>/<repo>` straddling a boundary is still
+        // found; refs from the overlap are deduped by `seen` below.
         if resolvedExecutable.hasPrefix(resolvedBundle + "/"),
-           let data = try? Data(contentsOf: executableURL, options: .mappedIfSafe) {
-            let cap = 512 * 1024 * 1024
-            let truncated = data.count > cap
-            datas.append((truncated ? Data(data.prefix(cap)) : data, truncated))
+           let file = FileHandle(forReadingAtPath: executableURL.path) {
+            defer { try? file.close() }
+            let size: Int64 = Int64((try? file.seekToEnd()) ?? 0)
+            let cap: Int64 = 512 * 1024 * 1024
+            let truncated = size > cap
+            let limit = min(size, cap)
+            let needleLength = Data("github.com/".utf8).count
+            var offset: Int64 = 0
+            while offset < limit {
+                let readCount = min(1 * 1024 * 1024, limit - offset)
+                guard (try? file.seek(toOffset: UInt64(offset))) != nil,
+                      let chunk = try? file.read(upToCount: Int(readCount)),
+                      !chunk.isEmpty else { break }
+                let isLastWindow = offset + Int64(chunk.count) >= limit
+                // The 256-byte tail read in githubRefs(in:) can reach past
+                // a window edge; keep the tail bytes in the window so a
+                // needle near the end is not cut. The next window starts
+                // `needleLength` bytes back so a straddling needle is
+                // re-seen (deduped later).
+                let window: Data
+                if offset > 0 {
+                    var head = Data()
+                    if (try? file.seek(toOffset: UInt64(offset - Int64(needleLength)))) != nil,
+                       let headData = try? file.read(upToCount: needleLength) {
+                        head = headData
+                    }
+                    var combined = head
+                    combined.append(chunk)
+                    window = combined
+                } else {
+                    window = chunk
+                }
+                candidateRefs.append(contentsOf: githubRefs(in: window, truncated: isLastWindow && truncated))
+                offset += Int64(chunk.count)
+                if isLastWindow { break }
+                offset -= Int64(needleLength)
+            }
         }
         let vendorTokens = CaskMatching.tokens(from: bundleIdentifier)
         let appTokens = CaskMatching.tokens(from: appName)
         var scored: [(ref: RepoRef, score: Int)] = []
         var seen = Set<RepoRef>()
-        for (data, truncated) in datas {
-            for ref in githubRefs(in: data, truncated: truncated) where seen.insert(ref).inserted {
-                let ownerTokens = CaskMatching.tokens(from: ref.owner)
-                let repoTokens = CaskMatching.tokens(from: ref.repo)
-                var score = 0
-                if CaskMatching.tokenMatch(ownerTokens, vendorTokens) { score += 3 }
-                if CaskMatching.tokenMatch(ownerTokens, appTokens) || CaskMatching.tokenMatch(repoTokens, appTokens) {
-                    score += 2
-                }
-                if repoTokens.contains(where: { appTokens.contains($0) }) { score += 2 }
-                if ref.repo.lowercased().hasSuffix("-releases") { score += 2 }
-                scored.append((ref, score))
+        for ref in candidateRefs where seen.insert(ref).inserted {
+            let ownerTokens = CaskMatching.tokens(from: ref.owner)
+            let repoTokens = CaskMatching.tokens(from: ref.repo)
+            var score = 0
+            if CaskMatching.tokenMatch(ownerTokens, vendorTokens) { score += 3 }
+            if CaskMatching.tokenMatch(ownerTokens, appTokens) || CaskMatching.tokenMatch(repoTokens, appTokens) {
+                score += 2
             }
+            if repoTokens.contains(where: { appTokens.contains($0) }) { score += 2 }
+            if ref.repo.lowercased().hasSuffix("-releases") { score += 2 }
+            scored.append((ref, score))
         }
-        return scored
+        let result: [RepoRef] = scored
             .filter { $0.score > 0 }
             .sorted { lhs, rhs in
                 if lhs.score != rhs.score { return lhs.score > rhs.score }
@@ -88,7 +140,64 @@ extension GithubSource {
             }
             .prefix(2)
             .map(\.ref)
+        if let cacheKey {
+            Self.harvestCache.store(key: cacheKey, refs: result)
+        }
+        return result
     }
+
+    /// Cache key for one bundle: resolved executable path + size + mtime,
+    /// plus the Info.plist's size + mtime (plist bytes are also scanned).
+    /// nil when either attribute set cannot be read — scan uncached rather
+    /// than keyed on a guess.
+    private static func harvestCacheKey(
+        executableURL: URL, resolved: String, plistURL: URL
+    ) -> HarvestCacheKey? {
+        guard let attrs = try? FileManager.default.attributesOfItem(atPath: executableURL.path),
+              let size = attrs[.size] as? NSNumber,
+              let mtime = attrs[.modificationDate] as? Date,
+              let plistAttrs = try? FileManager.default.attributesOfItem(atPath: plistURL.path),
+              let plistSize = plistAttrs[.size] as? NSNumber,
+              let plistMtime = plistAttrs[.modificationDate] as? Date else { return nil }
+        return HarvestCacheKey(
+            path: resolved, size: size.int64Value, modificationDate: mtime,
+            plistSize: plistSize.int64Value, plistModificationDate: plistMtime)
+    }
+
+    /// Process-lifetime memo for ``repoRefs`` final results. Bounded (256
+    /// entries, oldest-first eviction) so a long-running app checking many
+    /// apps cannot grow it unboundedly.
+    private struct HarvestCacheKey: Hashable {
+        let path: String
+        let size: Int64
+        let modificationDate: Date
+        let plistSize: Int64
+        let plistModificationDate: Date
+    }
+
+    private final class HarvestCache: @unchecked Sendable {
+        private let lock = NSLock()
+        private var entries: [HarvestCacheKey: [RepoRef]] = [:]
+        private var order: [HarvestCacheKey] = []
+        private let capacity = 256
+
+        func lookup(key: HarvestCacheKey) -> [RepoRef]? {
+            lock.lock(); defer { lock.unlock() }
+            return entries[key]
+        }
+
+        func store(key: HarvestCacheKey, refs: [RepoRef]) {
+            lock.lock(); defer { lock.unlock() }
+            if entries[key] == nil { order.append(key) }
+            entries[key] = refs
+            while entries.count > capacity, let oldest = order.first {
+                order.removeFirst()
+                entries.removeValue(forKey: oldest)
+            }
+        }
+    }
+
+    private static let harvestCache = HarvestCache()
 
     /// Extracts `github.com/<owner>/<repo>` references from raw bytes. A
     /// byte-level search avoids decoding multi-hundred-MB binaries to String.

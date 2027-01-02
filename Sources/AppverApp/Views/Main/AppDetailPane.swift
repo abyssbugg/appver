@@ -387,6 +387,9 @@ struct AppDetailContent: View {
                 ForEach(Array(secondaryEntries.enumerated()), id: \.offset) { pair in
                     secondarySourceCard(pair.element)
                 }
+                ForEach(unavailableSourceRows) { unavailableRow in
+                    unavailableSourceCard(unavailableRow)
+                }
                 if !row.categorySources.contains(.community) {
                     communityStatusCard
                 }

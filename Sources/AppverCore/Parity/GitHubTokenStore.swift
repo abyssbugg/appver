@@ -46,7 +46,7 @@ public struct GitHubTokenStore: Sendable {
         request.setValue("application/vnd.github+json", forHTTPHeaderField: "Accept")
         request.setValue("Appver/0.1 (macOS)", forHTTPHeaderField: "User-Agent")
         do {
-            let (data, response) = try await session.data(for: request)
+            let (data, response) = try await session.data(for: request, delegate: HTTPSOnlyRedirectDelegate())
             guard let http = response as? HTTPURLResponse else {
                 return .unreachable("GitHub returned a non-HTTP response")
             }

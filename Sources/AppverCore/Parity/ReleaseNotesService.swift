@@ -41,7 +41,7 @@ public struct ReleaseNotesResolver: Sendable {
         request.cachePolicy = .reloadIgnoringLocalCacheData
         request.setValue("Appver/0.1 (macOS)", forHTTPHeaderField: "User-Agent")
         do {
-            let (data, response) = try await session.data(for: request)
+            let (data, response) = try await session.data(for: request, delegate: HTTPSOnlyRedirectDelegate())
             guard let http = response as? HTTPURLResponse else {
                 return .none(reason: "release notes response was not HTTP")
             }

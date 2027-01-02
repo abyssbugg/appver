@@ -1,0 +1,14 @@
+Jan 01 1:04 PM  MacUpdater[837] <Error>: Info: MacUpdater launching [3.5.0|17599] {ba18dcfc87 deadbeefde 4ae1b3e74c hasFDA:0 unsFDA:0 unsERR:0} 
+Jan 01 1:04 PM  MacUpdater[837] <Error>: Info: this is the first launch with MacUpdater 3.x, performing upgrades
+Jan 01 1:04 PM  MacUpdater[837] <Error>: Notification: Scan Started - MacUpdater has launched its scheduled scan and is searching for updates
+Jan 01 1:04 PM  MacUpdater[837] <Error>: Info: OpenMainWindow
+Jan 01 1:04 PM  MacUpdater[837] <Error>: testConnection: exiting with ERROR  0x1f460c170 <dictionary: 0x1f5c76080> { count = 1, transaction: 0, voucher = 0x0, contents =	"XPCErrorDescription" => <string: 0x1f5c761c0> { string cache = 0x0, length = 18, contents = "Connection invalid" }}
+Jan 01 1:04 PM  MacUpdater[837] <Error>: Notification: Scan Finished - MacUpdater has finished its scan and has found 0 new updates.
+Jan 01 1:04 PM  MacUpdater[837] <Error>: Info: finished scanning 4 apps in 1 seconds
+Jan 01 1:07 PM  MacUpdater[882] <Error>: Info: MacUpdater launching [3.5.0|17599] {ba18dcfc87 deadbeefde 4ae1b3e74c hasFDA:0 unsFDA:0 unsERR:0} 
+Jan 01 1:07 PM  MacUpdater[882] <Error>: Info: OpenMainWindow
+Jan 01 1:07 PM  MacUpdater[882] <Error>: testConnection: exiting with ERROR  0x1f460c170 <dictionary: 0x1f5c76080> { count = 1, transaction: 0, voucher = 0x0, contents =	"XPCErrorDescription" => <string: 0x1f5c761c0> { string cache = 0x0, length = 18, contents = "Connection invalid" }}
+Jan 01 1:08 PM  MacUpdater[882] <Error>: Info: MacUpdater will terminate
+Jan 01 1:08 PM  MacUpdater[882] <Error>: Info: windowWillClose:mainWindow
+Jan 01 1:09 PM  MacUpdater[985] <Error>: Info: MacUpdater launching [3.5.0|17599] {ba18dcfc87 deadbeefde 4ae1b3e74c hasFDA:0 unsFDA:0 unsERR:0} 
+Jan 01 1:09 PM  MacUpdater[985] <Error>: Info: OpenMainWindow

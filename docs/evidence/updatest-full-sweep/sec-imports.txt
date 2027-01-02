@@ -1,0 +1,14 @@
+_SecCertificateCopyValues
+_SecCodeCheckValidity
+_SecCodeCopyDesignatedRequirement
+_SecCodeCopyGuestWithAttributes
+_SecCodeCopySelf
+_SecCodeCopySigningInformation
+_SecCodeCopyStaticCode
+_SecItemAdd
+_SecItemCopyMatching
+_SecItemDelete
+_SecItemUpdate
+_SecTrustEvaluateWithError
+_kSecCodeInfoCertificates
+_kSecCodeInfoTeamIdentifier

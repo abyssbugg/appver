@@ -535,6 +535,55 @@ struct HTTPSRedirectFloorTests {
     releaseDate: '2026-10-27T20:29:20.738Z'
     """
 
+    // MARK: - F3 sites (added 2026-12-31): a downgraded hop delivered as a
+    // plain 3xx final response must end in the honest-nil/throw path WITHOUT
+    // ever requesting the http URL.
+
+    @Test func releaseNotesDowngradedHopEndsHonestNone() async throws {
+        RedirectStubURLProtocol.reset()
+        RedirectStubURLProtocol.stub("", status: 302, forURL: "https://notes.example/rel")
+        let resolver = ReleaseNotesResolver(session: makeSession())
+        let content = await resolver.resolve(
+            notes: nil, releaseNotesURL: URL(string: "https://notes.example/rel")!)
+        guard case .none = content else {
+            Issue.record("expected .none for a downgraded hop, got \(content)")
+            return
+        }
+        #expect(RedirectStubURLProtocol.fetchedURLs == ["https://notes.example/rel"])
+    }
+
+    @Test func githubTokenValidateDowngradedHopIsUnreachable() async throws {
+        RedirectStubURLProtocol.reset()
+        RedirectStubURLProtocol.stub("", status: 302, forURL: "https://api.github.com/user")
+        let result = await GitHubTokenStore().validate("token", session: makeSession())
+        guard case .unreachable = result else {
+            Issue.record("expected .unreachable for a downgraded hop, got \(result)")
+            return
+        }
+        #expect(RedirectStubURLProtocol.fetchedURLs == ["https://api.github.com/user"])
+    }
+
+    @Test func communityVersionDowngradedHopThrowsInsecureURL() async throws {
+        RedirectStubURLProtocol.reset()
+        RedirectStubURLProtocol.stub("", status: 302, forURL: "https://feed.example/versions.json")
+        let source = CommunityVersionSource(
+            feedURL: URL(string: "https://feed.example/versions.json")!, session: makeSession())
+        let app = InstalledApp(bundleIdentifier: "io.x.app", name: "X", path: "/Applications/X.app")
+        // The stub delivers the 302 as a plain final response (see header);
+        // the client must refuse it honestly — either as a status refusal or
+        // an insecure-URL refusal — and never fetch the http target.
+        do {
+            _ = try await source.fetchUpdateInfo(for: app)
+            Issue.record("expected a refusal for a downgraded hop")
+        } catch let error as CommunityVersionError {
+            switch error {
+            case .insecureURL, .httpStatus: break
+            default: Issue.record("expected .insecureURL or .httpStatus, got \(error)")
+            }
+        }
+        #expect(RedirectStubURLProtocol.fetchedURLs == ["https://feed.example/versions.json"])
+    }
+
     /// A minimal Electron-shaped bundle on disk: the zero-network detection gate
     /// (Electron Framework.framework + app-update.yml) must pass so the source
     /// reaches its networked generic-provider pipeline.

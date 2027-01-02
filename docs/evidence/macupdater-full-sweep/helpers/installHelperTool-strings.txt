@@ -1,0 +1,469 @@
+     28 __PAGEZERO
+     70 __TEXT
+     b0 __text
+     c0 __TEXT
+    100 __stubs
+    110 __TEXT
+    150 __stub_helper
+    160 __TEXT
+    1a0 __objc_stubs
+    1b0 __TEXT
+    1f0 __objc_methlist
+    200 __TEXT
+    240 __const
+    250 __TEXT
+    290 __cstring
+    2a0 __TEXT
+    2e0 __objc_classname__TEXT
+    330 __objc_methname
+    340 __TEXT
+    380 __objc_methtype
+    390 __TEXT
+    3d0 __unwind_info
+    3e0 __TEXT
+    428 __DATA_CONST
+    468 __got
+    478 __DATA_CONST
+    4b8 __const
+    4c8 __DATA_CONST
+    508 __cfstring
+    518 __DATA_CONST
+    558 __objc_classlist__DATA_CONST
+    5a8 __objc_imageinfo__DATA_CONST
+    600 __DATA
+    640 __la_symbol_ptr
+    650 __DATA
+    690 __objc_const
+    6a0 __DATA
+    6e0 __objc_selrefs
+    6f0 __DATA
+    730 __objc_classrefs__DATA
+    780 __objc_superrefs__DATA
+    7d0 __objc_ivar
+    7e0 __DATA
+    820 __objc_data
+    830 __DATA
+    870 __data
+    880 __DATA
+    8c8 __LINKEDIT
+    9ac /usr/lib/dyld
+    9d3 wiC+
+    a38 /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+    a98 /usr/lib/libobjc.A.dylib
+    ad0 /usr/lib/libSystem.B.dylib
+    b08 /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+    b60 /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+    bc8 /System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices
+   45cd ?F9(0
+   6ce7 ?333333
+   6cf7 ?333333
+   6cff ?ffffff
+   6d17 ?Failed to perform installation because either installation URL (%@) or new URL (%@) is nil
+   6d73 SUSparkleErrorDomain
+   6d88 Failed to perform installation because the paths to install at and from are not valid
+   6dde Failed to recursively update new application's modification time before moving into temporary directory
+   6e46  (Incomplete Update)
+   6e5b Failed to make new temp directory
+   6e7d Info: this app has broken permissions - please report this to the vendor: %@
+   6eca Failed to change permissions so that app is movable %@
+   6f01 Failed to move the new app from %@ to its temp directory at %@
+   6f40 Failed to release quarantine at %@ with error %@
+   6f71 Failed to make app visible %@
+   6f8f SuperDuper!.app
+   6f9f Failed to change owner and group of new app at %@ to match old app at %@
+   6fe8 Failed to update modification and access time of new app at %@ %@
+   702a Failed to create temporary directory for old app at %@
+   7061 Failed to move the old app at %@ to a temporary location at %@
+   70a0 Failed to move new app at %@ to final destination %@
+   70d5 Icon
+   70db Failed to remove file quarantine on %@.
+   7103 Source file to copy (%@) does not exist.
+   712c Destination parent directory to copy into (%@) does not exist.
+   716b Destination file to copy to (%@) already exists.
+   719c Failed to copy file (%@)
+   71b5 Source file to move (%@ => %@) does not exist.
+   71e4 Destination parent directory to move into (%@ => %@) does not exist.
+   7229 Destination file to move (%@ => %@) already exists.
+   725d File to change owner & group (%@) cannot be represented as a valid file name.
+   72ab Failed to open file descriptor to %@
+   72d0 Failed to change owner & group for %@ with owner ID %u and group ID %u.
+   7318 Failed to change owner & group IDs because %@ does not exist.
+   7356 Failed to match owner & group IDs because %@ does not exist.
+   7393 Owner ID could not be read from %@.
+   73b7 Group ID could not be read from %@.
+   73db staff
+   73e1 tried special fixup on file with succ %i %@
+   740d File to update modification & access time (%@) cannot be represented as a valid file name.
+   7468 Failed to stat file descriptor to %@
+   748d +r+X
+   7492 Failed to update modification & access time for %@
+   74c5 Failed to update modification & access time recursively because %@ does not exist.
+   7518 Failed to update modification & access time recursively because gettimeofday failed.
+   756d Failed to update modification & access time because %@ does not exist.
+   75b4 Failed to create directory because file %@ already exists.
+   75ef Failed to create directory %@ because parent directory %@ does not exist.
+   7639  (%lu)
+   7640 Failed to remove file %@ because it does not exist.
+   7674 URL of the file (%@) cannot be represented as a file path
+   76ae Failed to create file system reference for %@
+   76dc v16@?0d8
+   76e5 <%i>
+   76ea !%i?
+   76ef SUCCESS
+   76f7 usage: %@ <oldAppPath> <destinationAppPath> <newUpdatePath> <unquarantine:1|0>
+   7746 JMSUPlainInstaller
+   7759 JMSUFileManager
+   776c getFileSystemRepresentation:maxLength:
+   7794 stringByAppendingString:
+   77ae iconForFile:
+   77bc stringByStandardizingPath
+   77d6 countByEnumeratingWithState:objects:count:
+   7802 isWritableFileAtPath:
+   7818 defaultManager
+   7828 URLByDeletingLastPathComponent
+   7848 path
+   784e stringWithUTF8String:
+   7864 attributesOfItemAtPath:error:
+   7882 setResourceValue:forKey:error:
+   78a2 numberWithInt:
+   78b2 intValue
+   78bc stringByAppendingFormat:
+   78d6 URLByAppendingPathComponent:
+   78f4 getResourceValue:forKey:error:
+   7914 createDirectoryAtURL:withIntermediateDirectories:attributes:error:
+   7958 count
+   795e stringByReplacingOccurrencesOfString:withString:
+   7990 sharedWorkspace
+   79a0 checkResourceIsReachableAndReturnError:
+   79c8 isEqualToNumber:
+   79da fileURLWithPath:
+   79ec objectForKey:
+   79fa enumeratorAtURL:includingPropertiesForKeys:options:errorHandler:
+   7a3c description
+   7a48 unsignedIntValue
+   7a5a lastPathComponent
+   7a6c stringByDeletingPathExtension
+   7a8a setAttributes:ofItemAtPath:error:
+   7aac stringWithFormat:
+   7abe URLForDirectory:inDomain:appropriateForURL:create:error:
+   7af8 dictionaryWithObjects:forKeys:count:
+   7b1e code
+   7b24 setIcon:forFile:options:
+   7b3e objectForKeyedSubscript:
+   7b58 errorWithDomain:code:userInfo:
+   7b78 boolValue
+   7b82 isEqualToString:
+   7b93 updateAppAtURL:destinationAppURL:updateURL:unquarantine:progressBlock:error:
+   7be0 init
+   7be5 _itemExistsAtURL:
+   7bf7 _itemExistsAtURL:isDirectory:
+   7c15 _getXAttr:fromFile:options:
+   7c31 _removeXAttr:fromFile:options:
+   7c50 releaseItemFromQuarantineAtRootURL:error:
+   7c7a copyItemAtURL:toURL:error:
+   7c95 _getVolumeID:ofItemAtURL:
+   7caf moveItemAtURL:toURL:error:
+   7cca _changeOwnerAndGroupOfItemAtURL:ownerID:groupID:error:
+   7d01 changeOwnerAndGroupOfItemAtRootURL:toMatchURL:error:forceFileLevelPermissionFixes:
+   7d54 _updateItemAtURL:withAccessTime:error:
+   7d7b updateAccessTimeOfItemAtRootURL:error:
+   7da2 updateModificationAndAccessTimeOfItemAtURL:error:
+   7dd4 makeDirectoryAtURL:error:
+   7dee makeTemporaryDirectoryWithPreferredName:appropriateForDirectoryURL:error:
+   7e38 removeItemAtURL:error:
+   7e4f .cxx_destruct
+   7e5d _fileManager
+   7e6a B60@0:8@16@24@32B40@?44^@52
+   7e86 @16@0:8
+   7e8e B24@0:8@16
+   7e99 B32@0:8@16^B24
+   7ea8 q36@0:8r*16@24i32
+   7eba i36@0:8r*16@24i32
+   7ecc B32@0:8@16^@24
+   7edb B40@0:8@16@24^@32
+   7eed B32@0:8^s16@24
+   7efc B48@0:8@16@24@32^@40
+   7f11 B44@0:8@16@24^@32B40
+   7f26 B48@0:8@16{timeval=qi}24^@40
+   7f43 @40@0:8@16@24^@32
+   7f55 v16@0:8
+   7f5d @"NSFileManager"
+   c528 com.apple.quarantine
+  10010 `!CRGp@p0SCSAp
+  1001f `;Bp p
+  10026 p(RCRCp Q
+  10031 @_NSCocoaErrorDomain
+  1004a @_NSFileGroupOwnerAccountID
+  10067 @_NSFileGroupOwnerAccountName
+  10086 @_NSFileOwnerAccountID
+  1009e @_NSFilePosixPermissions
+  100b8 @_NSFileType
+  100c6 @_NSFileTypeDirectory
+  100dd @_NSLocalizedDescriptionKey
+  100fa @_NSOSStatusErrorDomain
+  10113 @_NSPOSIXErrorDomain
+  10129 @_OBJC_CLASS_$_NSError
+  10144 @_OBJC_CLASS_$_NSFileManager
+  10164 @_OBJC_CLASS_$_NSNumber
+  1017d @_OBJC_CLASS_$_NSString
+  10199 @_OBJC_CLASS_$_NSObject
+  101b5 @_OBJC_METACLASS_$_NSObject
+  101e0 @__objc_empty_cache
+  10203 @_objc_msgSend
+  10216 @__NSConcreteGlobalBlock
+  10232 @___stack_chk_guard
+  10252 @___stdoutp
+  1025f @dyld_stub_binder
+  10275 @_OBJC_CLASS_$_NSWorkspace
+  10295 @_NSURLIsHiddenKey
+  102ab @_NSURLTagNamesKey
+  102bf @_OBJC_CLASS_$_NSDictionary
+  102df @_OBJC_CLASS_$_NSURL
+  102f7 @___CFConstantStringClassReference
+  1032b @_FSCopyObjectSync
+  10343 @_FSGetCatalogInfo
+  1035b @_FSPathMakeRefWithOptions
+  1037b @_NSLog
+  10388 @___error
+  10397 @___stack_chk_fail
+  103af @_bzero
+  103bc @_close
+  103c9 @_fchmod
+  103d7 @_fchown
+  103e5 @_fflush
+  103f3 @_fstat
+  10400 @_futimes
+  1040f @_getmode
+  1041e @_gettimeofday
+  10432 @_getxattr
+  10443 @_objc_alloc
+  10456 @_objc_autorelease
+  1046f @_objc_autoreleasePoolPop
+  1048f @_objc_autoreleasePoolPush
+  104b0 @_objc_autoreleaseReturnValue
+  104d4 @_objc_enumerationMutation
+  104f5 @_objc_msgSendSuper2
+  10510 @_objc_release
+  10525 @_objc_retain
+  10539 @_objc_retainAutorelease
+  10558 @_objc_retainAutoreleasedReturnValue
+  10583 @_objc_storeStrong
+  1059c @_open
+  105a9 @_printf
+  105b8 @_putchar
+  105c8 @_removexattr
+  105dc @_setmode
+  105ea __mh_execute_header
+  10b74 __mh_execute_header
+  10b88 _FSCopyObjectSync
+  10b9a _FSGetCatalogInfo
+  10bac _FSPathMakeRefWithOptions
+  10bc6 _NSCocoaErrorDomain
+  10bda _NSFileGroupOwnerAccountID
+  10bf5 _NSFileGroupOwnerAccountName
+  10c12 _NSFileOwnerAccountID
+  10c28 _NSFilePosixPermissions
+  10c40 _NSFileType
+  10c4c _NSFileTypeDirectory
+  10c61 _NSLocalizedDescriptionKey
+  10c7c _NSLog
+  10c83 _NSOSStatusErrorDomain
+  10c9a _NSPOSIXErrorDomain
+  10cae _NSURLIsHiddenKey
+  10cc0 _NSURLTagNamesKey
+  10cd2 _OBJC_CLASS_$_NSDictionary
+  10ced _OBJC_CLASS_$_NSError
+  10d03 _OBJC_CLASS_$_NSFileManager
+  10d1f _OBJC_CLASS_$_NSNumber
+  10d36 _OBJC_CLASS_$_NSObject
+  10d4d _OBJC_CLASS_$_NSString
+  10d64 _OBJC_CLASS_$_NSURL
+  10d78 _OBJC_CLASS_$_NSWorkspace
+  10d92 _OBJC_METACLASS_$_NSObject
+  10dad __NSConcreteGlobalBlock
+  10dc5 ___CFConstantStringClassReference
+  10de7 ___error
+  10df0 ___stack_chk_fail
+  10e02 ___stack_chk_guard
+  10e15 ___stdoutp
+  10e20 __objc_empty_cache
+  10e33 _bzero
+  10e3a _close
+  10e41 _fchmod
+  10e49 _fchown
+  10e51 _fflush
+  10e59 _fstat
+  10e60 _futimes
+  10e69 _getmode
+  10e72 _gettimeofday
+  10e80 _getxattr
+  10e8a _objc_alloc
+  10e96 _objc_autorelease
+  10ea8 _objc_autoreleasePoolPop
+  10ec1 _objc_autoreleasePoolPush
+  10edb _objc_autoreleaseReturnValue
+  10ef8 _objc_enumerationMutation
+  10f12 _objc_msgSend
+  10f20 _objc_msgSendSuper2
+  10f34 _objc_release
+  10f42 _objc_retain
+  10f4f _objc_retainAutorelease
+  10f67 _objc_retainAutoreleasedReturnValue
+  10f8b _objc_storeStrong
+  10f9d _open
+  10fa3 _printf
+  10fab _putchar
+  10fb4 _removexattr
+  10fc1 _setmode
+  10fca dyld_stub_binder
+  10fdb radr://5614542
+  11084 installHelperTool
+  11096 9D78DG5ACV
+  110b3 pv\wi
+  11153 0_++
+  11159 I^@k
+  11188 S]k!m>0
+  111d3 OOq$
+  111e3 p<}=7y
+  111ea EBURa
+  1122a uC/bLR
+  1131d 55['
+  113d5 installHelperTool
+  11455 subject.OU
+  11469 9D78DG5ACV
+  1147d <?xml version="1.0" encoding="UTF-8"?>
+  114a4 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+  1150b <plist version="1.0">
+  11521 <dict/>
+  11529 </plist>
+  115c1 Apple Inc.1&0$
+  115d6 Apple Certification Authority1
+  115fe Apple Root CA0
+  1160f 120201221215Z
+  1161e 270201221215Z0y1-0+
+  11637 $Developer ID Certification Authority1&0$
+  11667 Apple Certification Authority1
+  1168f Apple Inc.1
+  11711 )xEii`k_
+  1179d 1? v(m
+  1182b '0%0#
+  11836 http://crl.apple.com/root.crl0
+  11889 B9tk
+  118ac P9jDt
+  118bc #q-_
+  1191d  "ror
+  119c2 Apple Inc.1&0$
+  119d7 Apple Certification Authority1
+  119ff Apple Root CA0
+  11a10 060425214036Z
+  11a1f 350209214036Z0b1
+  11a46 Apple Inc.1&0$
+  11a5b Apple Certification Authority1
+  11a83 Apple Root CA0
+  11b35 , op
+  11c50 https://www.apple.com/appleca/0
+  11c81 Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+  11de9 =&g 
+  11df9 Sj[d
+  11e45 uu!0
+  11e6e 0y1-0+
+  11e7a $Developer ID Certification Authority1&0$
+  11eaa Apple Certification Authority1
+  11ed2 Apple Inc.1
+  11eed 221024114930Z
+  11efc 270201221215Z0
+  11f1e 9D78DG5ACV1@0>
+  11f32 7Developer ID Application: CoreCode Limited (9D78DG5ACV)1
+  11f75 9D78DG5ACV1
+  11f8a CoreCode Limited1
+  1205e %Lb6
+  12085 iTZ!&
+  120ba #}v&y
+  12111 40200
+  12121 $http://ocsp.apple.com/ocsp03-devid060
+  1217c Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.06
+  1223c *http://www.apple.com/certificateauthority/0
+  122c0 20130114000000Z0
+  12357 I$=0
+  12360 -+_%.
+  123a5 7R~h^ 
+  12406 0y1-0+
+  12412 $Developer ID Certification Authority1&0$
+  12442 Apple Certification Authority1
+  1246a Apple Inc.1
+  124c9 260107171832Z0/
+  12514 1/0-
+  1255c <?xml version="1.0" encoding="UTF-8"?>
+  12583 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+  125ea <plist version="1.0">
+  12600 <dict>
+  12607 	<key>cdhashes</key>
+  1261c 	<array>
+  12625 		<data>
+  1262e 		+O42FJDWzXx+f/DhZpepIcUZb5Q=
+  1264d 		</data>
+  12657 	</array>
+  12661 </dict>
+  12669 </plist>
+  126bd 1Y@%
+  126c8 "4*m`
+  126ea {S=n:
+  1280f ARCE
+  12823 20260107171832Z0
+  1286c 0|100.
+  12878 'Apple Timestamp Certification Authority1&0$
+  128ab Apple Certification Authority1
+  128d3 Apple Inc.1
+  128ee 260105174054Z
+  128fd 260216174053Z0A1
+  12917 Timestamp Signer MA21
+  12936 Apple Inc.1
+  129e1 -3Y]
+  12ada http://www.apple.com/appleca0
+  12b09 Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+  12bdc ,0*0(
+  12be6 "http://crl.apple.com/timestamp.crl0
+  12c8c kndS
+  12cae .}FNk
+  12d04 [uB~
+  12d17 t(nEMO
+  12d3a bC'd
+  12d5b }LWc
+  12d8c Apple Inc.1&0$
+  12da1 Apple Certification Authority1
+  12dc9 Apple Root CA0
+  12dda 120405120244Z
+  12de9 270405120244Z0|100.
+  12e02 'Apple Timestamp Certification Authority1&0$
+  12e35 Apple Certification Authority1
+  12e5d Apple Inc.1
+  12ed3 Im] 
+  12f37 (ny_~
+  12f55 &By^
+  12f7c t-D>
+  12f84 E~4u&
+  12ff9 '0%0#
+  13004 http://crl.apple.com/root.crl0
+  130a4 mzT_
+  130db Bsu|QC
+  1311d :m7(
+  13123 FeoU
+  13190 Apple Inc.1&0$
+  131a5 Apple Certification Authority1
+  131cd Apple Root CA0
+  131de 060425214036Z
+  131ed 350209214036Z0b1
+  13214 Apple Inc.1&0$
+  13229 Apple Certification Authority1
+  13251 Apple Root CA0
+  13303 , op
+  1341e https://www.apple.com/appleca/0
+  1344f Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+  135b7 =&g 
+  135c7 Sj[d
+  13613 uu!1
+  13624 0|100.
+  13630 'Apple Timestamp Certification Authority1&0$
+  13663 Apple Certification Authority1
+  1368b Apple Inc.1
+  136e7 260107171832Z0#

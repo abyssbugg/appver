@@ -1,0 +1,158 @@
+
+void FUN_10033dcf4(void)
+
+{
+  undefined8 *puVar1;
+  undefined8 uVar2;
+  undefined8 uVar3;
+  undefined8 uVar4;
+  undefined8 uVar5;
+  code *pcVar6;
+  undefined8 uVar7;
+  undefined8 uVar8;
+  long lVar9;
+  long lVar10;
+  long lVar11;
+  int iVar12;
+  undefined *puVar13;
+  long lVar14;
+  undefined8 uVar15;
+  undefined8 uVar16;
+  long *plVar17;
+  undefined8 *extraout_x1;
+  undefined8 uVar18;
+  undefined8 uVar19;
+  code *pcVar20;
+  undefined8 uVar21;
+  undefined8 uVar22;
+  undefined8 uVar23;
+  undefined8 uVar24;
+  long lVar25;
+  long lVar26;
+  undefined8 uVar27;
+  undefined8 uVar28;
+  long unaff_x22;
+  undefined8 uVar29;
+  undefined8 uVar30;
+  undefined8 uVar31;
+  
+  lVar26 = *(long *)(unaff_x22 + 0x110);
+  lVar14 = FUN_100106a64(0);
+  if ((*(char *)(lVar26 + *(int *)(lVar14 + 0x3c)) == '\x01') &&
+     ((*(byte *)(lVar26 + *(int *)(lVar14 + 0x44)) & 1) == 0)) {
+    uVar23 = *(undefined8 *)(unaff_x22 + 0x210);
+    lVar25 = *(long *)(unaff_x22 + 0x208);
+    lVar14 = *(long *)(unaff_x22 + 0x1e0);
+    lVar9 = *(long *)(unaff_x22 + 0x1e8);
+    uVar16 = *(undefined8 *)(unaff_x22 + 0x1d8);
+    uVar29 = *(undefined8 *)(unaff_x22 + 0x1c8);
+    uVar28 = *(undefined8 *)(unaff_x22 + 0x1a8);
+    lVar10 = *(long *)(unaff_x22 + 0x1b0);
+    lVar26 = *(long *)(unaff_x22 + 0x198);
+    uVar5 = *(undefined8 *)(unaff_x22 + 0x1a0);
+    uVar2 = *(undefined8 *)(unaff_x22 + 0x188);
+    uVar7 = *(undefined8 *)(unaff_x22 + 400);
+    pcVar6 = *(code **)(unaff_x22 + 0x138);
+    uVar3 = *(undefined8 *)(unaff_x22 + 0x128);
+    lVar11 = *(long *)(unaff_x22 + 0x130);
+    uVar4 = *(undefined8 *)(unaff_x22 + 0x118);
+    uVar8 = *(undefined8 *)(unaff_x22 + 0x120);
+    pcVar20 = *(code **)(lVar26 + 0x38);
+    *(code **)(unaff_x22 + 0x218) = pcVar20;
+    (*pcVar20)(uVar16,1,1,uVar7);
+    Foundation::UUID::init();
+    Foundation::Date::init();
+    pcVar20 = *(code **)(lVar10 + 0x20);
+    *(code **)(unaff_x22 + 0x220) = pcVar20;
+    (*pcVar20)(lVar25,uVar29,uVar28);
+    FUN_10001f9f8(uVar4,lVar25 + *(int *)(lVar14 + 0x14),FUN_1001e329c);
+    *(undefined1 *)(lVar25 + *(int *)(lVar14 + 0x18)) = 1;
+    *(undefined8 *)(lVar25 + *(int *)(lVar14 + 0x1c)) = 0;
+    *(undefined1 *)(lVar25 + *(int *)(lVar14 + 0x20)) = 0;
+    puVar1 = (undefined8 *)(lVar25 + *(int *)(lVar14 + 0x24));
+    *puVar1 = 0;
+    *(undefined1 *)(puVar1 + 1) = 1;
+    puVar1 = (undefined8 *)(lVar25 + *(int *)(lVar14 + 0x28));
+    *puVar1 = 0xd00000000000002e;
+    puVar1[1] = 0x800000010093cd50;
+    iVar12 = *(int *)(lVar14 + 0x2c);
+    *(int *)(unaff_x22 + 0x248) = iVar12;
+    (**(code **)(lVar26 + 0x20))(lVar25 + iVar12,uVar5,uVar7);
+    FUN_1000bd7fc(uVar16,lVar25 + *(int *)(lVar14 + 0x30));
+    puVar13 = PTR___swiftEmptyArrayStorage_1009ce0b8;
+    *(undefined **)(lVar25 + *(int *)(lVar14 + 0x34)) = PTR___swiftEmptyArrayStorage_1009ce0b8;
+    FUN_10001f9f8(lVar25,uVar2,FUN_1001c5e3c);
+    pcVar20 = *(code **)(lVar9 + 0x38);
+    *(code **)(unaff_x22 + 0x228) = pcVar20;
+    (*pcVar20)(uVar2,0,1,lVar14);
+    _swift_beginAccess(lVar11 + 0x98,unaff_x22 + 0x10,0x21,0);
+    _swift_bridgeObjectRetain(uVar3);
+    FUN_10043deb0(uVar2,uVar8,uVar3);
+    _swift_endAccess(unaff_x22 + 0x10);
+    (*pcVar6)(lVar25);
+    lVar14 = _swift_allocObject(&DAT_1009aeb98,0x20,7);
+    *(long *)(unaff_x22 + 0x230) = lVar14;
+    *(undefined4 *)(lVar14 + 0x10) = 0;
+    *(undefined **)(lVar14 + 0x18) = puVar13;
+    uVar28 = *(undefined8 *)(lVar11 + 0x78);
+    _swift_retain_n(lVar14,2);
+    _swift_retain(uVar23);
+    plVar17 = (long *)_swift_task_alloc(0x1f0);
+    *(long **)(unaff_x22 + 0x238) = plVar17;
+    *plVar17 = unaff_x22;
+    plVar17[1] = (long)FUN_10033e0ec;
+    FUN_100224840(*(undefined8 *)(unaff_x22 + 0x178),*(undefined8 *)(unaff_x22 + 0x110),
+                  *(undefined8 *)(unaff_x22 + 0x118),lVar25 + iVar12,uVar28,lVar14,
+                  thunk_FUN_100009c18,*(undefined8 *)(unaff_x22 + 0x210));
+    return;
+  }
+  uVar27 = *(undefined8 *)(unaff_x22 + 0x210);
+  uVar24 = *(undefined8 *)(unaff_x22 + 0x208);
+  uVar28 = *(undefined8 *)(unaff_x22 + 0x1f8);
+  uVar7 = *(undefined8 *)(unaff_x22 + 0x200);
+  uVar31 = *(undefined8 *)(unaff_x22 + 0x1f0);
+  uVar2 = *(undefined8 *)(unaff_x22 + 0x1d0);
+  uVar8 = *(undefined8 *)(unaff_x22 + 0x1d8);
+  uVar3 = *(undefined8 *)(unaff_x22 + 0x1c0);
+  uVar16 = *(undefined8 *)(unaff_x22 + 0x1c8);
+  uVar18 = *(undefined8 *)(unaff_x22 + 0x1b8);
+  uVar21 = *(undefined8 *)(unaff_x22 + 0x1a0);
+  uVar4 = *(undefined8 *)(unaff_x22 + 0x180);
+  uVar23 = *(undefined8 *)(unaff_x22 + 0x188);
+  uVar19 = *(undefined8 *)(unaff_x22 + 0x178);
+  uVar22 = *(undefined8 *)(unaff_x22 + 0x168);
+  uVar5 = *(undefined8 *)(unaff_x22 + 0x148);
+  uVar29 = *(undefined8 *)(unaff_x22 + 0x150);
+  uVar30 = *(undefined8 *)(unaff_x22 + 0x140);
+  uVar15 = FUN_1000bb628();
+  _swift_allocError(&DAT_1009a0ea0,uVar15,0,0);
+  *extraout_x1 = 0xd;
+  extraout_x1[1] = 0;
+  extraout_x1[2] = 0;
+  extraout_x1[3] = 0;
+  *(undefined1 *)(extraout_x1 + 4) = 0xc;
+  _swift_willThrow();
+  _swift_release(uVar27);
+  _swift_release(uVar30);
+  _swift_task_dealloc(uVar24);
+  _swift_task_dealloc(uVar7);
+  _swift_task_dealloc(uVar28);
+  _swift_task_dealloc(uVar31);
+  _swift_task_dealloc(uVar8);
+  _swift_task_dealloc(uVar2);
+  _swift_task_dealloc(uVar16);
+  _swift_task_dealloc(uVar3);
+  _swift_task_dealloc(uVar18);
+  _swift_task_dealloc(uVar21);
+  _swift_task_dealloc(uVar23);
+  _swift_task_dealloc(uVar4);
+  _swift_task_dealloc(uVar19);
+  _swift_task_dealloc(uVar22);
+  _swift_task_dealloc(uVar29);
+  _swift_task_dealloc(uVar5);
+                    /* WARNING: Could not recover jumptable at 0x00010033de7c. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)(unaff_x22 + 8))();
+  return;
+}
+

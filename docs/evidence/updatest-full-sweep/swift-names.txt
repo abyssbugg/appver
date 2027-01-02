@@ -1,0 +1,6 @@
+Updatest.MainSplitViewController
+Updatest.MainWindowController
+Updatest.ProxyMonitor
+Updatest.SparkleUpdateChecker
+Updatest.SparkleUpdateOperation
+Updatest.app

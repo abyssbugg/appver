@@ -145,6 +145,42 @@ struct VendorAPISourceTests {
         #expect(VendorStubURLProtocol.requests.isEmpty)
     }
 
+    @Test func discordFeedParsesVersionAndURL() async throws {
+        VendorStubURLProtocol.reset(body: """
+        {"version": "1.0.9009", "download_url": "https://updates.discord.com/latest/Discord.dmg", "release_date": "2026-12-30T00:00:00Z"}
+        """)
+        let info = try await makeSource().fetchUpdateInfo(
+            for: app(name: "Discord", bundleID: "com.hnc.Discord", version: "1.0.9000"))
+        let update = try #require(info)
+        #expect(update.newestShortVersion == "1.0.9009")
+        #expect(update.downloadURL?.absoluteString == "https://updates.discord.com/latest/Discord.dmg")
+        #expect(update.sha256Hex == nil)
+        #expect(update.confidence == .low)
+        #expect(VendorStubURLProtocol.requests.first?.absoluteString
+            == "https://discord.com/api/updates/darwin")
+    }
+
+    @Test func discordFeedUnknownShapeIsHonestMiss() async throws {
+        VendorStubURLProtocol.reset(body: """
+        {"releases": [{"name": "Discord 1.0.9009"}]}
+        """)
+        let info = try await makeSource().fetchUpdateInfo(
+            for: app(name: "Discord", bundleID: "com.hnc.Discord", version: "1.0.9000"))
+        #expect(info == nil)
+    }
+
+    @Test func discordFeedAcceptsVerbatimSha256() async throws {
+        let hex = String(repeating: "ab", count: 32)
+        VendorStubURLProtocol.reset(body: """
+        {"version": "1.0.9009", "url": "https://updates.discord.com/latest/Discord.dmg", "sha256": "sha256:\(hex)"}
+        """)
+        let info = try await makeSource().fetchUpdateInfo(
+            for: app(name: "Discord", bundleID: "com.hnc.Discord", version: "1.0.9000"))
+        let update = try #require(info)
+        #expect(update.sha256Hex == hex)
+        #expect(update.confidence == .medium)
+    }
+
     @Test func nonSuccessStatusThrowsHonestly() async throws {
         VendorStubURLProtocol.reset(status: 500, body: "{}")
         do {

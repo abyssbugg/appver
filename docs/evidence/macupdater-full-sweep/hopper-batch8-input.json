@@ -1,0 +1,1 @@
+{"addresses":["-[NSUserDefaults(CoreCode) defaultInt]","+[CoreLib initialize]","+[AppDelegate initialize]","-[MacUpdater setupInstance]"]}

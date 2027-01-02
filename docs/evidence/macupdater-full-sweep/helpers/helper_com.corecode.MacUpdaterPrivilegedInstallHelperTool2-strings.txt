@@ -1,0 +1,1907 @@
+     28 __PAGEZERO
+     70 __TEXT
+     b0 __text
+     c0 __TEXT
+    100 __stubs
+    110 __TEXT
+    150 __objc_stubs
+    160 __TEXT
+    1a0 __objc_methlist
+    1b0 __TEXT
+    1f0 __const
+    200 __TEXT
+    240 __gcc_except_tab__TEXT
+    290 __cstring
+    2a0 __TEXT
+    2e0 __objc_methname
+    2f0 __TEXT
+    330 __objc_classname__TEXT
+    380 __objc_methtype
+    390 __TEXT
+    3d0 __ustring
+    3e0 __TEXT
+    420 __oslogstring
+    430 __TEXT
+    470 __info_plist
+    480 __TEXT
+    4c0 __launchd_plist
+    4d0 __TEXT
+    510 __unwind_info
+    520 __TEXT
+    568 __DATA_CONST
+    5a8 __got
+    5b8 __DATA_CONST
+    5f8 __const
+    608 __DATA_CONST
+    648 __cfstring
+    658 __DATA_CONST
+    698 __objc_classlist__DATA_CONST
+    6e8 __objc_catlist
+    6f8 __DATA_CONST
+    738 __objc_imageinfo__DATA_CONST
+    788 __objc_intobj
+    798 __DATA_CONST
+    7d8 __objc_arraydata__DATA_CONST
+    828 __objc_arrayobj
+    838 __DATA_CONST
+    878 __objc_dictobj
+    888 __DATA_CONST
+    8d0 __DATA
+    910 __objc_const
+    920 __DATA
+    960 __objc_selrefs
+    970 __DATA
+    9b0 __objc_classrefs__DATA
+    a00 __objc_superrefs__DATA
+    a50 __objc_ivar
+    a60 __DATA
+    aa0 __objc_data
+    ab0 __DATA
+    af0 __data
+    b00 __DATA
+    b40 __common
+    b50 __DATA
+    b90 __bss
+    ba0 __DATA
+    be8 __LINKEDIT
+    cbc /usr/lib/dyld
+    d48 /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+    da8 /usr/lib/libobjc.A.dylib
+    de0 /usr/lib/libSystem.B.dylib
+    e18 /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+    e70 /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+    ed8 /System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices
+    f40 /System/Library/Frameworks/Security.framework/Versions/A/Security
+   31bc +ih8J	
+   7c45 j68(
+  10587 47{5x
+  16123 r	/I*75H*
+  1c3df ?333333
+  1c3ef ?333333
+  1c3f7 ?ffffff
+  1c748  %@ %@ %@ %@
+  1c755 %@ (%@)
+  1c75d CFBundleShortVersionString
+  1c778 CFBundleVersion
+  1c788 Date: %@ Version: %@ Exception:%@
+  1c7aa corelib_exception_info
+  1c7c1 -[CoreLib init]
+  1c7d1 CoreLib.m
+  1c7df This application can not be launched because its 'Application Support' folder is not a folder but a file. Please remove the file '%@' and re-launch this app.
+  1c880 This application can not be launched because the 'Application Support' can not be created at the path '%@'.
+  1c8ec Error: %@
+  1c8f9 ~/Library/Preferences/%@.plist
+  1c918 ~/Library/Logs/DiagnosticReports/
+  1c93a self BEGINSWITH[cd] %@ AND (self ENDSWITH '.crash' OR self ENDSWITH '.ips')
+  1c986 @16@?0@"NSString"8
+  1c999 /Library/Logs/DiagnosticReports/
+  1c9ba /System/Library/
+  1c9cb CFBundleName
+  1c9da -[CoreLib homeURLOutsideSandbox]
+  1ca00 %@ %@
+  1ca07 Preferences (BASE64): %@
+  1ca20 crash
+  1ca26 DSC_%@
+  1ca2d Crash Reports: 
+  1ca41 FeedbackEmail
+  1ca4f feedback@corecode.io
+  1ca68 JMHostInformation
+  1ca7a ARM (Native)
+  1ca87 <Insert Support Request Here>
+  1caa5 %@ v%@ (%i) Support Request
+  1cac7 P.S: Hardware: %@ [%@] Software: %@ Admin: %i UDID: %@
+  1cb04 RECIPIENT: %@
+  1cb13 SUBJECT: %@
+  1cb20 CONTENT: %@
+  1cb2c mailto:%@?subject=%@&body=%@
+  1cb49 s%@?subject=%@ Beta Versions&body=Hello
+  1cb71 I would like to test upcoming beta versions of %@.
+  1cba9 VendorProductPage
+  1cbbb %@%@/
+  1cbc1 https://www.corecode.io/
+  1cbdc StoreProductPage
+  1cbed https
+  1cbf3 macappstore
+  1cbff &at=1000lwks
+  1cc0c AlternativetoProductPage
+  1cc25 MacupdaternetProductPage
+  1cc3e FilehorseProductPage
+  1cc55 (null)
+  1cc5c alert_feedback %@ %@
+  1cc7a  You can contact our support with detailed information so that we can fix this problem.
+  1ccd3 Information: %@
+  1cce3 mailto:%@?subject=%@ v%@ (%i) Problem Report&body=Hello
+  1cd1b A %@ error in %@ occurred (%@).
+  1cd41 P.S. Details: %@
+  1cd54 P.P.S: Hardware: %@ Software: %@ UDID: %@ Admin: %i
+  1cd89 Preferences: %@
+  1cd9a fatal
+  1cda0 Fatal Error
+  1cdac Error
+  1cdb2 Send to support
+  1cdc2 Quit
+  1cdc7 Continue
+  1cdd0 v8@?0
+  1cdd6 main thread violation: %@
+  1cdf2 (([NSThread currentThread] == [NSThread mainThread]) || (([NSThread currentThread] == [NSThread mainThread]) && (makeString(@"main thread violation: %@", [NSThread.callStackSymbols joined:@"|"]))))
+  1ceb8 alert_customicon
+  1cec9 Alert: %@ - %@
+  1ced8 Alert: finished %li
+  1ceec Fatal: your disk is full - please never let that happen again
+  1cf2a Emergency
+  1cf34 Alert
+  1cf3a Critical
+  1cf43 Warning
+  1cf4b Notice
+  1cf52 Info
+  1cf57 Debug
+  1cf5d _cc_log_tologfile
+  1cf6f level < 8
+  1cf79 MMM dd
+  1cf80 %@ %@  %@[%i] <%@>: %@
+  1cf98 could not open create data from string '%@' for log
+  1cfcd [91m%s
+  1cfd9 warning
+  1cfe2 [93m%s
+  1cff2 CoreCodeAssociatedValue
+  1d00d %@, 
+  1d014 Error: JSON write fails! input %@ data %@ err %@
+  1d045 Error: XML write fails! input %@ data %@ err %@
+  1d07c i16@?0@"NSString"8
+  1d08f Error: task argument size approaching or above limit, spawn will fail
+  1d0d5 v16@?0@"NSFileHandle"8
+  1d0ec Error: got exception %@ while trying to perform task %@
+  1d124 Info: sleeping in order to be able to get terminationStatus for: %@
+  1d168 Error: task is still running, avoiding to try to obtain terminationStatus for: %@
+  1d1ba Error: got exception '%@' while trying to get terminationStatus for: %@
+  1d202 -[NSArray(CoreCode) runAsTaskWithProgressBlock:terminationStatus:]_block_invoke
+  1d252 Foundation+CoreCode.m
+  1d268 sema
+  1d26d v16@?0@"NSTask"8
+  1d27e Error: task is still running, avoiding to try to obtain terminationStatus %@
+  1d2cb B32@?0@8Q16^B24
+  1d2de -[NSString(CoreCode) pathsMatchingPattern]
+  1d309 [self count:@"**"] == 1
+  1d321 -[NSString(CoreCode) characterSet]
+  1d347 Error: non-ascii string problem
+  1d367 Error: there is no named image with name: %@
+  1d394 /etc/
+  1d39a /tmp/
+  1d3a0 /var/
+  1d3a6 /private
+  1d3af @"%@"
+  1d3b5 -[NSString(CoreCode) fileSize]
+  1d3d4 fileManager
+  1d3e3 -[NSString(CoreCode) isFloatNumber]_block_invoke
+  1d414 TEST
+  1d419 -[NSString(CoreCode) isWriteablePath]
+  1d441 abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!#$%&'*+-/=?^_`{|}~.
+  1d494 abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-.
+  1d4d5 -[NSString(CoreCode) isValidEmail]_block_invoke
+  1d505 localValid
+  1d510 domainValid
+  1d51c -[NSString(CoreCode) directoryContents]
+  1d544 -[NSString(CoreCode) directoryContentsRecursive]
+  1d575 @"NSString"16@?0@"NSString"8
+  1d592 -[NSString(CoreCode) directoryContentsRecursiveAbsolute]
+  1d5cb -[NSString(CoreCode) uniqueFile]
+  1d5ec %@-%i.%@
+  1d5f5 Error: can not write null data to file %@
+  1d61f Error: writing data to file has failed (file: %@ data: %lu error: %@)
+  1d665 -[NSString(CoreCode) fileExists]
+  1d686 -[NSString(CoreCode) resourcePath]
+  1d6a9 bundle
+  1d6b0 -[NSString(CoreCode) resourceURL]
+  1d6d5 %@%@
+  1d6da HOME
+  1d6e1 k9BBV15zFYi44YyB
+  1d6f2 -[NSString(CoreCode) stringByReplacingMultipleStrings:]
+  1d72a ![self containsString:@"k9BBV15zFYi44YyB"]
+  1d755 (\W)%@(\W)
+  1d760 $1%@$2
+  1d767 (\W)%@(\Z)
+  1d772 $1%@
+  1d777 ([^:,;,-]\s)%@(\s)
+  1d7d7 e.g.
+  1d7dc i.e.
+  1d7ea down
+  1d7ef from
+  1d7f4 into
+  1d7f9 like
+  1d7fe near
+  1d803 onto
+  1d808 over
+  1d80d than
+  1d812 with
+  1d817 upon
+  1d81c %02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x
+  1d86d %02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x
+  1d8ee -[NSString(CoreCode) replaced:with:]
+  1d913 str2
+  1d918 -[NSString(CoreCode) defaultArray]
+  1d93b userDefaults
+  1d948 -[NSString(CoreCode) setDefaultArray:]
+  1d96f -[NSString(CoreCode) defaultDict]
+  1d991 -[NSString(CoreCode) setDefaultDict:]
+  1d9b7 -[NSString(CoreCode) defaultObject]
+  1d9db -[NSString(CoreCode) setDefaultObject:]
+  1da03 -[NSString(CoreCode) defaultString]
+  1da27 -[NSString(CoreCode) defaultURL]
+  1da48 -[NSString(CoreCode) setDefaultURL:]
+  1da6d -[NSString(CoreCode) defaultInt]
+  1da8e -[NSString(CoreCode) setDefaultInt:]
+  1dab3 -[NSString(CoreCode) defaultFloat]
+  1dad6 -[NSString(CoreCode) setDefaultFloat:]
+  1daff Error: can not convert string to data!
+  1db28 &amp;
+  1db2e &quot;
+  1db37 &#39;
+  1db3f &gt;
+  1db46 &lt;
+  1db51 &#%d;
+  1db57 path
+  1db5c flags
+  1db62 CCDirectoryObserving
+  1db77 -[NSString(CoreCode) startObserving:withFileLevelEvents:]
+  1dbb1 self.fileURL.fileIsDirectory || self.fileURL.fileIsBundle
+  1dbeb %02x
+  1dbf0 NoFile
+  1dbf7 com.apple.quarantine
+  1dc0c -[NSURL(CoreCode) directoryContents]
+  1dc31 -[NSURL(CoreCode) directoryContentsRecursive]
+  1dc5f B24@?0@"NSURL"8@"NSError"16
+  1dc7b -[NSURL(CoreCode) fileExists]
+  1dc99 -[NSURL(CoreCode) directorySize]
+  1dcba -[NSURL(CoreCode) isWriteablePath]
+  1dcdd /usr/bin/curl
+  1dcf4 +[NSURL(CoreCode) URLWithHost:path:query:user:password:fragment:scheme:port:]
+  1dd42 [path hasPrefix:@"/"]
+  1dd58 ![query containsString:@"k9BBV15zFYi44YyB"]
+  1dd8e v16@?0@"NSData"8
+  1dd9f v32@?0@"NSData"8@"NSURLResponse"16@"NSError"24
+  1ddce POST
+  1ddd3 application/x-www-form-urlencoded
+  1ddf5 Content-Type
+  1de04 Error: used fallback conversion %li data %@ => %lu / %@
+  1de3c Error: could not create string from data %@
+  1de68 %02lx
+  1de6e Error: JSON read fails! input %@ dict %@ err %@
+  1de9e Error: JSON read fails! input is class %@ instead of array
+  1ded9 Error: JSON read fails! input is class %@ instead of dictionary
+  1df19 en_US_POSIX
+  1df25 v32@?0@"NSTextCheckingResult"8Q16^B24
+  1df4b MMM d yyyy
+  1df56 EEE, dd MMM yyyy HH:mm:ss ZZZ
+  1df74 yyyy-MM-dd'T'HH:mm:ss'Z'
+  1df8d %im %is
+  1df9c %@ : %@, 
+  1dfa8 %@:%@
+  1dfae Basic %@
+  1dfb7 Authorization
+  1e4b7 -unsupportedLiteralObject: %@-
+  1e4d6 unichar %i: %@
+  1e4e6 @(%@)
+  1e4ec Error: stringForKey:ofForeignApp: called with nil bundleID
+  1e527 Error: objectForKey:ofForeignApp: called with nil bundleID
+  1e562 Failed to remove file quarantine on %@.
+  1e58a Source file to copy (%@) does not exist.
+  1e5b3 Destination parent directory to copy into (%@) does not exist.
+  1e5f2 Destination file to copy to (%@) already exists.
+  1e623 Failed to copy file (%@)
+  1e63c Source file to move (%@ => %@) does not exist.
+  1e66b Destination parent directory to move into (%@ => %@) does not exist.
+  1e6b0 Destination file to move (%@ => %@) already exists.
+  1e6e4 File to change owner & group (%@) cannot be represented as a valid file name.
+  1e732 Failed to open file descriptor to %@
+  1e757 Failed to change owner & group for %@ with owner ID %u and group ID %u.
+  1e79f Failed to change owner & group IDs because %@ does not exist.
+  1e7dd Failed to match owner & group IDs because %@ does not exist.
+  1e81a Owner ID could not be read from %@.
+  1e83e Group ID could not be read from %@.
+  1e862 staff
+  1e868 tried special fixup on file with succ %i %@
+  1e894 File to update modification & access time (%@) cannot be represented as a valid file name.
+  1e8ef Failed to stat file descriptor to %@
+  1e914 +r+X
+  1e919 Failed to update modification & access time for %@
+  1e94c Failed to update modification & access time recursively because %@ does not exist.
+  1e99f Failed to update modification & access time recursively because gettimeofday failed.
+  1e9f4 Failed to update modification & access time because %@ does not exist.
+  1ea3b Failed to create directory because file %@ already exists.
+  1ea76 Failed to create directory %@ because parent directory %@ does not exist.
+  1eac0  (%lu)
+  1eac7 Failed to remove file %@ because it does not exist.
+  1eafb URL of the file (%@) cannot be represented as a file path
+  1eb35 Failed to create file system reference for %@
+  1eb63 Failed to perform installation because either installation URL (%@) or new URL (%@) is nil
+  1ebbe SUSparkleErrorDomain
+  1ebd3 Failed to perform installation because the paths to install at and from are not valid
+  1ec29 Failed to recursively update new application's modification time before moving into temporary directory
+  1ec91  (Incomplete Update)
+  1eca6 Failed to make new temp directory
+  1ecc8 Info: this app has broken permissions - please report this to the vendor: %@
+  1ed15 Failed to change permissions so that app is movable %@
+  1ed4c Failed to move the new app from %@ to its temp directory at %@
+  1ed8b Failed to release quarantine at %@ with error %@
+  1edbc Failed to make app visible %@
+  1edda SuperDuper!.app
+  1edea Failed to change owner and group of new app at %@ to match old app at %@
+  1ee33 Failed to update modification and access time of new app at %@ %@
+  1ee75 Failed to create temporary directory for old app at %@
+  1eeac Failed to move the old app at %@ to a temporary location at %@
+  1eeeb Failed to move new app at %@ to final destination %@
+  1ef20 Icon
+  1ef26 com.corecode.MacUpdaterPrivilegedInstallHelperTool2
+  1ef5a Error: failed to create service
+  1ef7a identifier com.corecode.MacUpdater and certificate leaf[subject.CN] = "Developer ID Application: CoreCode Limited (9D78DG5ACV)"
+  1effa Error: failed to xpc_connection_set_peer_code_signing_requirement()
+  1f03e /usr/bin/csrutil
+  1f04f status
+  1f056 Filesystem Protections: disabled
+  1f077 System Integrity Protection status: disabled
+  1f0a4 Info: haveSIP = NO
+  1f0b7 : enabled
+  1f0c1 Error: csrutil unexpected output: %@
+  1f0e6 Error: event == XPC_ERROR_CONNECTION_INVALID
+  1f113 Error: event == XPC_ERROR_TERMINATION_IMMINENT
+  1f142 Error: type == XPC_TYPE_ERROR
+  1f160 reply
+  1f166 %@ connectionCheck %i
+  1f17c info
+  1f181 type
+  1f186 testConnection:
+  1f196 param
+  1f19c %@ noparam
+  1f1a7 ~/Library/Safari/CloudTabs.db
+  1f1c5 ~/Library/Safari/Bookmarks.plist
+  1f1e6 /Library/Application Support/com.apple.TCC/TCC.db
+  1f218 /Library/Preferences/com.apple.TimeMachine.plist
+  1f249 makeBackupOfApp:to:
+  1f25d appPath
+  1f265 useZipCompression
+  1f277 backupDestinationPath
+  1f28d backupParentURLData
+  1f2a1 %@ noparam %p %p %p
+  1f2b5 /usr/bin/ditto
+  1f2c8 --rsrc
+  1f2cf --sequesterRsrc
+  1f2df --keepParent
+  1f2ec /usr/bin/hdiutil
+  1f2fd create
+  1f304 -anyowners
+  1f30f -skipunreadable
+  1f31f -srcfolder
+  1f32a created: 
+  1f334 [PRIV] hdiutil error => %@  %p
+  1f353 updateAppAtURL:destinationAppURL:updateURL:progressBlock:
+  1f38d oldAppPath
+  1f398 destinationAppPath
+  1f3ab newUpdateURLData
+  1f3bc unquarantine
+  1f3c9 progress
+  1f3d2 value
+  1f3d8 v16@?0d8
+  1f3e1 [PRIV] JMSUPlainInstaller error => %@
+  1f407 %@ installError %@
+  1f41a installPKGViaApplesInstaller:
+  1f438 newPath
+  1f440 pkgURLData
+  1f44b %@ noparam %p %p
+  1f45c empty
+  1f462 [PRIV] FakeAppUpdateHelper error => %@
+  1f489 pkgInstallerOutput%i: %@ %i %i %p    %@
+  1f4b1 pkgInstallerOutput
+  1f4c4 v16@?0@"NSObject<OS_xpc_object>"8
+  1f4e9 Error: notHard for pid %i
+  1f503 Error: notKill for pid %i
+  1f51d Error: !Restrict for pid %i
+  1f539 Error: !LV for pid %i
+  1f54f Error: notRuntime for pid %i
+  1f56c anchor apple generic and certificate leaf[subject.CN] = "Developer ID Application: CoreCode Limited (9D78DG5ACV)"
+  1f5de Error: == SecRequirementCreateWithString for pid %i
+  1f612 Error:  == SecCodeCheckValidityWithErrors for pid %i
+  1f647 en_US.UTF-8
+  1f653 LC_ALL
+  1f65a /Library/LaunchDaemons/com.corecode.MacUpdaterPrivilegedInstallHelperTool.plist
+  1f6aa /Library/PrivilegedHelperTools/com.corecode.MacUpdaterPrivilegedInstallHelperTool
+  1f6fc /bin/launchctl
+  1f70b remove
+  1f712 com.corecode.MacUpdaterPrivilegedInstallHelperTool
+  1f745 /Library/Application Support/MacUpdater/PKGLogs/
+  1f776 /Library/Application Support/MacUpdater/PKGLogs/pkg-%@-%@.txt
+  1f7b4 /usr/sbin/installer
+  1f7c8 -verboseR
+  1f7d2 -pkg
+  1f7d7 -target
+  1f7df installer:%
+  1f7eb v16@?0@"NSString"8
+  1f802 Install finished with termination status: %li
+  1f830 successfully installed
+  1f847 was successful
+  1f85a Error: /usr/sbin/installer failed installing pkg %@ to %@ %li
+  1f898 pkgInstallerOutput, @(errorCode), @(terminationStatus)
+  1f8cf T@"NSMutableCharacterSet",R,D,N
+  1f8ef JSONArray
+  1f8f9 T@"NSURL",C,D,N
+  1f909 JSONDictionary
+  1f91c JSONObjectWithData:options:error:
+  1f93e allKeys
+  1f946 SHA256
+  1f94d arrayByInsertingObject:atIndex:
+  1f96d T@"NSArray",R,D,N
+  1f97f associatedValue
+  1f98f T@"NSData",D,N
+  1f99e commonPrefixWithString:options:
+  1f9be T@"NSDate",R,D,N
+  1f9cf componentsFromLocaleIdentifier:
+  1f9ef T@"NSDictionary",R,D,N
+  1fa06 containsString:
+  1fa16 T@"NSMutableArray",R,D,N
+  1fa2f dateFromString:
+  1fa3f T@"NSMutableDictionary",R,D,N
+  1fa5d deskURL
+  1fa65 T@"NSMutableSet",R,D,N
+  1fa7c escaped
+  1fa84 T@"NSMutableURLRequest",R,D,N
+  1faa2 fileChecksumSHA
+  1fab2 T@"NSString",C,D,N
+  1fac5 fileURL
+  1facd T@"NSString",R,N
+  1fade getReturnValue:
+  1faee T@,&,D,N
+  1faf7 initWithKey:ascending:selector:
+  1fb17 T@,R,D,N
+  1fb20 initWithString:
+  1fb30 TB,R,N
+  1fb37 isIntegerNumber
+  1fb47 TS,R,D,N
+  1fb50 joined:
+  1fb58 Ti,R,D,N
+  1fb61 mapped:
+  1fb69 T{_NSRange=QQ},R,D,N
+  1fb7e pointerAtIndex:
+  1fb8e URLByDeletingLastPathComponent
+  1fbad readInt
+  1fbb5 URLForDirectory:inDomain:appropriateForURL:create:error:
+  1fbee request
+  1fbf6 URLForResource:withExtension:
+  1fc14 runAsTaskWithTerminationStatus:
+  1fc34 URLWithHost:path:query:
+  1fc50 URLWithString:
+  1fc5f setDay:
+  1fc67 UTF8String
+  1fc72 setEnvironment:
+  1fc82 _changeOwnerAndGroupOfItemAtURL:ownerID:groupID:error:
+  1fcb9 sharedWorkspace
+  1fcc9 _getVolumeID:ofItemAtURL:
+  1fce3 shortTimeString
+  1fcf3 _itemExistsAtURL:
+  1fd05 splitAfterNull:
+  1fd15 _removeXAttr:fromFile:options:
+  1fd34 stringByRemovingPercentEncoding
+  1fd54 absoluteString
+  1fd63 stringFromDate:
+  1fd73 add:
+  1fd78 strippedOfWhitespaceAndNewlines
+  1fd98 addBasicAuthentication:password:
+  1fdb9 suppURL
+  1fdc1 addCharactersInString:
+  1fdd8 uppercaseString
+  1fde8 .cxx_destruct
+  1fdf6 T@"NSSet",R,D,N
+  1fe06 JSONData
+  1fe0f T@"NSURL",R,D,N
+  1fe1f JSONObject
+  1fe2a XMLData
+  1fe32 SHA1
+  1fe37 appName
+  1fe3f T@"NSArray",C,D,N
+  1fe51 arrayWithArray:
+  1fe61 T@"NSCharacterSet",R,D,N
+  1fe7a base64EncodedStringWithOptions:
+  1fe9a T@"NSData",R,D,N
+  1feab commonSuffixWithString:options:
+  1fecb T@"NSDictionary",C,D,N
+  1fee2 containsRegexp:
+  1fef2 T@"NSImage",R,D,N
+  1ff04 customSupportRequestPreferences
+  1ff24 T@"NSMutableData",R,D,N
+  1ff3c deskDir
+  1ff44 T@"NSMutableOrderedSet",R,D,N
+  1ff62 encoded
+  1ff6a T@"NSMutableString",R,N
+  1ff82 fileAliasTarget
+  1ff92 T@"NSOrderedSet",R,D,N
+  1ffa9 fileIsDirectory
+  1ffb9 T@"NSString",R,D,N
+  1ffcc filter:
+  1ffd4 T@"NSURLRequest",R,D,N
+  1ffeb immutableObject
+  1fffb T@,C,D,N
+  20004 initWithLength:
+  20014 TB,R,D,N
+  2001d isAtEnd
+  20025 TQ,R,D,N
+  2002e isWriteablePath
+  2003e Tf,D,N
+  20045 lowercaseString
+  20055 Tq,D,N
+  2005c nextDay
+  20064 URLByAppendingPathComponent:
+  20081 readFileHeader:
+  20091 URLByResolvingBookmarkData:options:relativeToURL:bookmarkDataIsStale:error:
+  200dd reduce:
+  200e5 URLForKey:
+  200f0 requestWithURL:
+  20100 URLQueryAllowedCharacterSet
+  2011c seekToEndOfFile
+  2012c URLWithHost:path:query:user:password:fragment:scheme:port:
+  20167 setCachePolicy:
+  20177 URLsForDirectory:inDomains:
+  20193 setDefaultDict:
+  201a3 _addArrayContents:toArray:
+  201be setMessageText:
+  201ce _fileManager
+  201db shortDateString
+  201eb _getXAttr:fromFile:options:
+  20207 splitAfterFull:
+  20217 _itemExistsAtURL:isDirectory:
+  20235 stringByAppendingPathComponent:
+  20255 _updateItemAtURL:withAccessTime:error:
+  2027c stringByResolvingSymlinksInPath
+  2029c activateIgnoringOtherApps:
+  202b7 stringUsingDateStyle:timeStyle:
+  202d7 addAttribute:value:range:
+  202f1 suppDir
+  202f9 addButtonWithTitle:
+  2030d titlecaseString
+  2031d addEntriesFromDictionary:
+  20337 addEntriesFromDictionaryWithoutOverwritingWithEmptyStrings:
+  20373 addIndex:
+  2037d addLayoutManager:
+  2038f addNewObject:
+  2039d addObject:
+  203a8 addObject:toMutableArrayAtKey:
+  203c7 addObjectSafely:
+  203d8 addTextContainer:
+  203ea addValue:forHTTPHeaderField:
+  20407 allObjects
+  20412 alphanumericCharacterSet
+  2042b appBuildNumber
+  2043a appBundleIdentifier
+  2044e appChecksumIncludingFrameworksSHA
+  20470 appChecksumSHA
+  2047f appCrashLogFilenames
+  20494 appCrashLogs
+  204a1 appVersionString
+  204b2 appendFormat:
+  204c0 appendString:
+  204ce appended:
+  204d8 apply:
+  204df arguments
+  204e9 array
+  204ef arrayByAddingNewObject:
+  20507 arrayByAddingObject:
+  2051c arrayByAddingObjectSafely:
+  20537 arrayByAddingObjectsFromArray:
+  20556 arrayByRemovingObject:
+  2056d arrayByRemovingObjectAtIndex:
+  2058b arrayByRemovingObjectIdenticalTo:
+  205ad arrayByRemovingObjects:
+  205c5 arrayByRemovingObjectsAtIndexes:
+  205e6 arrayByRemovingObjectsIdenticalTo:
+  20609 arrayByReplacingObject:withObject:
+  2062c arrayForKey:
+  20639 arrayWithCapacity:
+  2064c arrayWithObject:
+  2065d arrayWithObjects:count:
+  20675 associatedValueForKey:
+  2068c attributedStringWithColor:
+  206a7 attributedStringWithFont:
+  206c1 attributedStringWithHyperlink:
+  206e0 attributesOfItemAtPath:error:
+  206fe availableData
+  2070c base64String
+  20719 beginEditing
+  20726 betweenString:andString:
+  2073f bitmapRepresentation
+  20754 boolValue
+  2075e bundleIdentifier
+  2076f bundleWithURL:
+  2077e bytes
+  20784 cStringUsingEncoding:
+  2079a calculateExtentsOfPoints:
+  207b4 calculateExtentsOfValues:
+  207ce callStackSymbols
+  207df capitalizedString
+  207f1 capitalizedStringWithUppercaseWords:
+  20816 caseInsensitiveCompare:
+  2082e changeOwnerAndGroupOfItemAtRootURL:toMatchURL:error:forceFileLevelPermissionFixes:
+  20881 characterAtIndex:
+  20893 characterIsMember:
+  208a6 characterSet
+  208b3 characterSetWithBitmapRepresentation:
+  208d9 characterSetWithCharactersInString:
+  208fd checkResourceIsReachableAndReturnError:
+  20925 checkSpellingOfString:startingAt:language:wrap:inSpellDocumentWithTag:wordCount:
+  20976 clamp:
+  2097d clampByteLength:
+  2098e closeFile
+  20998 colorWithCalibratedRed:green:blue:alpha:
+  209c1 compare:
+  209ca componentsJoinedByString:
+  209e4 componentsSeparatedByCharactersInSet:
+  20a0a componentsSeparatedByString:
+  20a27 containsAll:
+  20a34 containsAny:
+  20a41 containsAny:insensitive:
+  20a5a containsDictionaryWithKey:equalTo:
+  20a7d containsObjectIdenticalTo:
+  20a98 containsPointer:
+  20aa9 containsString:insensitive:
+  20ac5 contents
+  20ace contentsOfDirectoryAtPath:error:
+  20aef contentsOfDirectoryAtURL:includingPropertiesForKeys:options:error:
+  20b32 copy
+  20b37 copyItemAtURL:toURL:error:
+  20b52 count
+  20b58 count:
+  20b5f countByEnumeratingWithState:objects:count:
+  20b8a createDirectoryAtURL:withIntermediateDirectories:attributes:error:
+  20bcd currentLocale
+  20bdb currentThread
+  20be9 customSupportRequestAppName
+  20c05 customSupportRequestLicense
+  20c21 customSupportRequestText
+  20c3a data
+  20c3f dataDetectorWithTypes:error:
+  20c5c dataFromBase64String
+  20c71 dataFromHexString
+  20c83 dataTaskWithRequest:completionHandler:
+  20caa dataTaskWithURL:completionHandler:
+  20ccd dataUsingEncoding:
+  20ce0 dataUsingEncoding:allowLossyConversion:
+  20d08 dataWithBytes:length:
+  20d1e dataWithContentsOfURL:
+  20d35 dataWithData:
+  20d43 dataWithJSONObject:options:error:
+  20d65 dataWithPropertyList:format:options:error:
+  20d90 date
+  20d95 dateByAddingComponents:toDate:options:
+  20dbc dateWithISO8601Date:
+  20dd1 dateWithPreprocessorDate:
+  20deb dateWithRFC822Date:
+  20dff dateWithString:format:
+  20e16 dateWithString:format:localeIdentifier:
+  20e3e dateWithTimeIntervalSinceNow:
+  20e5c dateWithUnformattedDate:
+  20e75 decimalDigitCharacterSet
+  20e8e declareTypes:owner:
+  20ea2 defaultArray
+  20eaf defaultCenter
+  20ebd defaultDict
+  20ec9 defaultFloat
+  20ed6 defaultInt
+  20ee1 defaultManager
+  20ef0 defaultObject
+  20efe defaultSessionConfiguration
+  20f1a defaultString
+  20f28 defaultURL
+  20f33 delegate
+  20f3c description
+  20f48 dictionary
+  20f53 dictionaryByRemovingKey:
+  20f6c dictionaryByRemovingKeys:
+  20f86 dictionaryByReplacingNSNullWithEmptyStrings
+  20fb2 dictionaryBySettingValue:forKey:
+  20fd3 dictionaryForKey:
+  20fe5 dictionaryWithDictionary:
+  20fff dictionaryWithObjects:forKeys:count:
+  21024 directoryContents
+  21036 directoryContentsAbsolute
+  21050 directoryContentsRecursive
+  2106b directoryContentsRecursiveAbsolute
+  2108e directorySize
+  2109c docDir
+  210a3 docURL
+  210aa doubleValue
+  210b6 download
+  210bf downloadWithCurl
+  210d0 downloadWithTimeout:disableCache:
+  210f2 earlierDate:
+  210ff empty
+  21105 endEditing
+  21110 enumerateMatchesInString:options:range:usingBlock:
+  21143 enumeratorAtPath:
+  21155 enumeratorAtURL:includingPropertiesForKeys:options:errorHandler:
+  21196 environment
+  211a2 equalsAny:
+  211ad errorWithDomain:code:userInfo:
+  211cc escapedForHTML
+  211db escapedForXML
+  211e9 executableURL
+  211f7 expanded
+  21200 expandedWithCareForSudo
+  21218 fileCreationDate
+  21229 fileExists
+  21234 fileExistsAtPath:
+  21246 fileHandleForReading
+  2125b fileHasSymlinkInPath
+  21270 fileIsAlias
+  2127c fileIsBundle
+  21289 fileIsQuarantined
+  2129b fileIsQuarantinedRV
+  212af fileIsQuarantinedXA
+  212c3 fileIsRegularFile
+  212d5 fileIsRestricted
+  212e6 fileIsSymlink
+  212f4 fileModificationDate
+  21309 fileOrDirectorySize
+  2131d fileSize
+  21326 fileURLWithPath:
+  21337 filterUsingPredicate:
+  2134d filterUsingPredicateString:
+  21369 filtered:
+  21373 filteredArrayUsingPredicate:
+  21390 filteredUsingPredicateString:
+  213ae firstChar
+  213b8 firstObject
+  213c4 flattenedArray
+  213d3 floatForKey:
+  213e0 forEach:
+  213e9 formIntersectionWithCharacterSet:
+  2140b formUnionWithCharacterSet:
+  21426 formattedTimeFromTimeInterval:
+  21445 forwardInvocation:
+  21458 fragment
+  21461 fullRange
+  2146b generalPasteboard
+  2147d getBytes:length:
+  2148e getBytes:maxLength:usedLength:encoding:options:range:remainingRange:
+  214d3 getFileSystemRepresentation:maxLength:
+  214fa getIndexOfPointer:
+  2150d getResourceValue:forKey:error:
+  2152c glyphRangeForTextContainer:
+  21548 hasAnyPrefix:
+  21556 hasAnySuffix:
+  21564 hasPrefix:
+  2156f hasSuffix:
+  2157a hexStringLowercase
+  2158d homeURLInsideSandbox
+  215a2 homeURLOutsideSandbox
+  215b8 host
+  215bd iconForFile:
+  215cd imageNamed:
+  215d9 indexOfObject:
+  215e8 indexOfObjectIdenticalTo:
+  21602 indexOfObjectPassingTest:
+  2161c init
+  21621 initWithBase64EncodedString:options:
+  21646 initWithBytesNoCopy:length:encoding:freeWhenDone:
+  21678 initWithCalendarIdentifier:
+  21694 initWithContainerSize:
+  216ab initWithContentsOfFile:
+  216c3 initWithContentsOfURL:
+  216da initWithData:encoding:
+  216f1 initWithFormat:arguments:
+  2170b initWithKey:ascending:
+  21722 initWithLocaleIdentifier:
+  2173c initialize
+  21747 initializeGlobals
+  21759 insertObject:atIndex:
+  2176f installPKGViaApplesInstaller:newPath:unquarantine:bundleIdentifier:caskNameOrDownloadURL:downloadURL:downloadedFileData:progressBlock:extractedAppPKG:
+  21806 intValue
+  2180f integerForKey:
+  2181e integerValue
+  2182b invertedSet
+  21837 invocationWithMethodSignature:
+  21856 invoke
+  2185d invokeWithTarget:
+  2186f isEarlierThan:
+  2187e isEqual:
+  21887 isEqualToNumber:
+  21898 isEqualToString:
+  218a9 isFileURL
+  218b3 isFloatNumber
+  218c1 isIntegerNumberOnly
+  218d5 isLaterThan:
+  218e2 isNumber
+  218eb isReadableFileAtPath:
+  21901 isRunning
+  2190b isUserAdmin
+  21917 isValidEmail
+  21924 isValidEmails
+  21932 isWritableFileAtPath:
+  21948 joinedWithCommas
+  21959 joinedWithCommasAndSpaces
+  21973 joinedWithDots
+  21982 joinedWithNewlines
+  21995 joinedWithSpaces
+  219a6 language
+  219af lastChar
+  219b8 lastObject
+  219c3 lastPathComponent
+  219d5 laterDate:
+  219e0 launch
+  219e7 length
+  219ee lengthFixed
+  219fa lengthOfBytesUsingEncoding:
+  21a16 lines
+  21a1c literalString
+  21a2a localized
+  21a34 localizedDescription
+  21a49 localizedStringForKey:value:table:
+  21a6c macAddress
+  21a77 machineType
+  21a83 mainBundle
+  21a8e mainThread
+  21a99 makeDirectoryAtURL:error:
+  21ab3 makeTemporaryDirectoryWithPreferredName:appropriateForDirectoryURL:error:
+  21afd map:
+  21b02 methodSignatureForSelector:
+  21b1e misspelledWords:
+  21b2f modifierFlags
+  21b3d mostFrequentObject
+  21b50 moveItemAtURL:toURL:error:
+  21b6b moveObjectAtIndex:toIndex:
+  21b86 mutableBytes
+  21b93 mutableCopy
+  21b9f mutableObject
+  21bad mutableRequest
+  21bbc name
+  21bc1 namedImage
+  21bcc newWith:
+  21bd5 newlineCharacterSet
+  21be9 nextObject
+  21bf4 null
+  21bf9 numberWithInt:
+  21c08 numberWithInteger:
+  21c1b numberWithUnsignedInt:
+  21c32 objectAtIndex:
+  21c41 objectAtIndexedSubscript:
+  21c5b objectForInfoDictionaryKey:
+  21c77 objectForKey:
+  21c85 objectForKey:ofForeignApp:
+  21ca0 objectForKeyedSubscript:
+  21cb9 open
+  21cbe openURL:
+  21cc7 operatingSystemVersionString
+  21ce4 orderedSet
+  21cef orderedSetWithArray:
+  21d04 orderedSetWithOrderedSet:
+  21d1e paddedWithSpaces:
+  21d30 parsedDSVWithDelimiter:
+  21d48 password
+  21d51 path
+  21d56 pathExtension
+  21d64 pathForResource:ofType:
+  21d7c pathsMatchingPattern
+  21d91 percentEncodedQuery
+  21da5 performBlockingGET:
+  21db9 performBlockingPOST:
+  21dce performGET:
+  21dda performPOST:
+  21de7 performSelector:
+  21df8 pipe
+  21dfd pointerValue
+  21e0a port
+  21e0f predicateWithFormat:arguments:
+  21e2e preferredLanguages
+  21e41 preferredLanguages2Letter
+  21e5b preferredLanguages3Letter
+  21e75 prefsPath
+  21e7f prefsURL
+  21e88 previousDay
+  21e94 privateFrameworksURL
+  21ea9 processIdentifier
+  21ebb processInfo
+  21ec7 propercaseString
+  21ed8 query
+  21ede randomObject
+  21eeb rangeOfCharacterFromSet:
+  21f04 rangeOfCharacterFromSet:options:
+  21f25 rangeOfString:
+  21f34 rangeOfString:options:
+  21f4b readDataOfLength:
+  21f5d readDataToEndOfFile
+  21f71 readFloat
+  21f7b reason
+  21f82 releaseItemFromQuarantineAtRootURL:error:
+  21fac removeCharactersInString:
+  21fc6 removeFirstObject
+  21fd8 removeItemAtPath:error:
+  21ff0 removeItemAtURL:error:
+  22007 removeObject:
+  22015 removeObjectAtIndex:
+  2202a removeObjectForKey:
+  2203e removeObjectIdenticalTo:
+  22057 removeObjectPassingTest:
+  22070 removeObjectsAtIndexes:
+  22088 removeObjectsInArray:
+  2209e removed:
+  220a7 removedPrefix:
+  220b6 removedSuffix:
+  220c5 replaceCharactersInRange:withString:
+  220ea replaced:with:
+  220f9 resDir
+  22100 resURL
+  22107 resourcePath
+  22114 resourceURL
+  22120 resourceValuesForKeys:error:
+  2213d resume
+  22144 reverseArray
+  22151 reverseObjectEnumerator
+  22169 reverseString
+  22177 rot13
+  2217d runAsTask
+  22187 runAsTaskWithProgressBlock:
+  221a3 runAsTaskWithProgressBlock:terminationStatus:
+  221d1 runModal
+  221da safeCharacterAtIndex:
+  221f0 safeObjectAtIndex:
+  22203 safeSlicingCharacterAtIndex:
+  22220 safeSlicingObjectAtIndex:
+  2223a scanCharactersFromSet:intoString:
+  2225c scanString:intoString:
+  22273 scanUpToCharactersFromSet:intoString:
+  22299 scannerWithString:
+  222ac scheme
+  222b3 selector
+  222bc sendSupportRequestMail:
+  222d4 sessionWithConfiguration:
+  222ee setArgument:atIndex:
+  22303 setArguments:
+  22311 setAssociatedValue:
+  22325 setAssociatedValue:forKey:
+  22340 setAttributes:ofItemAtPath:error:
+  22362 setAttributes:range:
+  22377 setCharactersToBeSkipped:
+  22391 setContents:
+  2239e setDateFormat:
+  223ad setDateStyle:
+  223bb setDefaultArray:
+  223cc setDefaultFloat:
+  223dd setDefaultInt:
+  223ec setDefaultObject:
+  223fe setDefaultString:
+  22410 setDefaultURL:
+  2241f setFloat:forKey:
+  22430 setFragment:
+  2243d setHTTPBody:
+  2244a setHTTPMethod:
+  22459 setHost:
+  22462 setIcon:
+  2246b setIcon:forFile:options:
+  22484 setInformativeText:
+  22498 setInteger:forKey:
+  224ab setKeyEquivalent:
+  224bd setLaunchPath:
+  224cc setLength:
+  224d7 setLocale:
+  224e2 setObject:atIndexedSubscript:
+  22500 setObject:forKey:
+  22512 setObject:forKeyedSubscript:
+  2252f setPassword:
+  2253c setPath:
+  22545 setPercentEncodedQuery:
+  2255d setPort:
+  22566 setQuery:
+  22570 setReadabilityHandler:
+  22587 setRequestCachePolicy:
+  2259e setResourceValue:forKey:error:
+  225bd setScheme:
+  225c8 setSelector:
+  225d5 setStandardError:
+  225e7 setStandardOutput:
+  225fa setString:forType:
+  2260d setTarget:
+  22618 setTerminationHandler:
+  2262f setTimeStyle:
+  2263d setTimeZone:
+  2264a setURL:forKey:
+  22659 setURLCache:
+  22666 setUser:
+  2266f setValue:forHTTPHeaderField:
+  2268c setValue:forKey:
+  2269d setWithArray:
+  226ab setWithSet:
+  226b7 sharedApplication
+  226c9 sharedFontManager
+  226db sharedSession
+  226e9 sharedSpellChecker
+  226fc shortDateAndTimeString
+  22713 shortDateAndTimeStringPosix
+  2272f shortDateStringPosix
+  22744 shortTimeStringPosix
+  22759 shortened:
+  22764 shortenedLinewise:
+  22777 sizeUsingFont:maxWidth:
+  2278f sleepForTimeInterval:
+  227a5 slicingCharacterAtIndex:
+  227be slicingObjectAtIndex:
+  227d4 slicingSubarrayFromIndex:
+  227ee slicingSubarrayToIndex:
+  22806 slicingSubstringFromIndex:
+  22821 slicingSubstringToIndex:
+  2283a sorted
+  22841 sortedArrayByKey:
+  22853 sortedArrayByKey:ascending:
+  2286f sortedArrayByKey:insensitive:
+  2288d sortedArrayUsingDescriptors:
+  228aa sortedArrayUsingSelector:
+  228c4 split:
+  228cb splitBeforeFull:
+  228dc splitBeforeNull:
+  228ed standardUserDefaults
+  22902 startObserving:withFileLevelEvents:
+  22926 stopObserving:
+  22935 string
+  2293c stringByAddingPercentEncodingWithAllowedCharacters:
+  22970 stringByAppendingFormat:
+  22989 stringByAppendingString:
+  229a2 stringByDeduplicatingSuccessiveIdenticalLines
+  229d0 stringByDeletingCharactersInSet:
+  229f1 stringByDeletingPathExtension
+  22a0f stringByExpandingTildeInPath
+  22a2c stringByReplacingCharactersInRange:withString:
+  22a5b stringByReplacingMultipleStrings:
+  22a7d stringByReplacingOccurrencesOfString:withString:
+  22aae stringByReplacingOccurrencesOfString:withString:options:range:
+  22aed stringByResolvingSymlinksInPathFixed
+  22b12 stringByStandardizingPath
+  22b2c stringByTrimmingCharactersInSet:
+  22b4d stringByTrimmingLeadingCharactersInSet:
+  22b75 stringByTrimmingTrailingCharactersInSet:
+  22b9e stringEncodingForData:encodingOptions:convertedString:usedLossyConversion:
+  22be9 stringForKey:
+  22bf7 stringForKey:ofForeignApp:
+  22c12 stringRepresentation
+  22c27 stringRepresentationLong
+  22c40 stringUTF8
+  22c4b stringUsingDateStyle:timeStyle:locale:
+  22c72 stringUsingFormat:
+  22c85 stringUsingFormat:timeZone:
+  22ca1 stringValue
+  22cad stringWithCapacity:
+  22cc1 stringWithCharacters:length:
+  22cde stringWithFormat:
+  22cf0 stringWithString:
+  22d02 stringWithUTF8String:
+  22d18 strippedOfNewlines
+  22d2b strippedOfWhitespace
+  22d40 subarrayFromIndex:
+  22d53 subarrayToIndex:
+  22d64 subarrayWithRange:
+  22d77 subdataWithRange:
+  22d89 substringFromIndex:
+  22d9d substringToIndex:
+  22daf substringWithRange:
+  22dc3 substringWithRegexp:
+  22dd8 synchronize
+  22de4 tail:
+  22dea terminate
+  22df4 terminationStatus
+  22e06 titlecaseStringWithLowercaseWords:andUppercaseWords:
+  22e3b tomorrow
+  22e44 trimmedOfWhitespace
+  22e58 trimmedOfWhitespaceAndNewlines
+  22e77 unescaped
+  22e81 uniqueFile
+  22e8c unsignedIntValue
+  22e9d unsignedLongLongValue
+  22eb3 updateAccessTimeOfItemAtRootURL:error:
+  22eda updateAppAtURL:destinationAppURL:updateURL:unquarantine:progressBlock:error:
+  22f27 updateModificationAndAccessTimeOfItemAtURL:error:
+  22f59 usedRectForTextContainer:
+  22f73 user
+  22f78 userInfo
+  22f81 valueForKey:
+  22f8e valueWithPointer:
+  22fa0 waitUntilExit
+  22fae waitUntilExitWithTimeout:
+  22fc8 whitespaceAndNewlineCharacterSet
+  22fe9 whitespaceCharacterSet
+  23000 words
+  23006 writeData:
+  23011 writeToFile:atomically:encoding:error:
+  23038 writeToFile:options:error:
+  23053 writeToURL:atomically:encoding:error:
+  23079 writeToURL:options:error:
+  23093 xorWith:
+  2309c yesterday
+  230a6 CoreLib
+  230ae FakeAlertWindow
+  230be CoreCode
+  230c7 JMSUFileManager
+  230d9 JMSUPlainInstaller
+  230ed FakeAppUpdateHelper
+  23101 v16@0:8
+  23109 @16@0:8
+  23111 i16@0:8
+  23119 v24@0:8@16
+  23124 v20@0:8C16
+  2312f {_NSRange=QQ}16@0:8
+  23143 @24@0:8Q16
+  2314e {?={?=qq}{?=qq}{?=qq}}24@0:8@?16
+  2316f {?=qqq}24@0:8@?16
+  23181 B28@0:8@16B24
+  2318f B24@0:8@16
+  2319a @32@0:8@16Q24
+  231a8 @24@0:8@16
+  231b3 @32@0:8@16@24
+  231c1 @24@0:8q16
+  231cc B32@0:8@16@24
+  231da @28@0:8@16B24
+  231e8 B16@0:8
+  231f0 @24@0:8@?16
+  231fc q24@0:8@?16
+  23208 v24@0:8@?16
+  23214 @24@0:8^q16
+  23220 @32@0:8@?16^q24
+  23230 v32@0:8@16@24
+  2323e v32@0:8Q16Q24
+  2324c q24@0:8^v16
+  23258 B24@0:8^v16
+  23264 Q16@0:8
+  2326c {CGSize=dd}32@0:8@16d24
+  23284 S24@0:8Q16
+  2328f S24@0:8q16
+  2329a S16@0:8
+  232a2 Q24@0:8@16
+  232ad q16@0:8
+  232b5 v24@0:8q16
+  232c0 f16@0:8
+  232c8 v20@0:8f16
+  232d3 @28@0:8@?16B24
+  232e2 @24@0:8d16
+  232ed @40@0:8@16@24@32
+  232fe @80@0:8@16@24@32@40@48@56@64@72
+  2331e @40@0:8Q16Q24@32
+  2332f @32@0:8Q16Q24
+  2333d @24@0:8r*16
+  23349 @24@0:8:16
+  23354 @28@0:8d16B24
+  23362 B24@0:8d16
+  2336d B32@0:8@16^B24
+  2337c q36@0:8r*16@24i32
+  2338e i36@0:8r*16@24i32
+  233a0 B32@0:8@16^@24
+  233af B40@0:8@16@24^@32
+  233c1 B32@0:8^s16@24
+  233d0 B48@0:8@16@24@32^@40
+  233e5 B44@0:8@16@24^@32B40
+  233fa B48@0:8@16{timeval=qi}24^@40
+  23417 @40@0:8@16@24^@32
+  23429 @"NSFileManager"
+  2343a B60@0:8@16@24@32B40@?44^@52
+  23456 @84@0:8@16@24B32@36@44@52@60@?68@76
+  234da %{public}s
+  234e5 <?xml version="1.0" encoding="UTF-8"?>
+  2350c <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+  23573 <plist version="1.0">
+  23589 <dict>
+  23590 	<key>CFBundleSupportedPlatforms</key>
+  235b7 	<array>
+  235c0 		<string>MacOSX</string>
+  235da 	</array>
+  235e4 	<key>CFBundleIdentifier</key>
+  23603 	<string>com.corecode.MacUpdaterPrivilegedInstallHelperTool2</string>
+  23649 	<key>CFBundleDisplayName</key>
+  23669 	<string>MacUpdater Privileged Install Helper Tool</string>
+  236a5 	<key>CFBundleExecutable</key>
+  236c4 	<string>com.corecode.MacUpdaterPrivilegedInstallHelperTool2</string>
+  2370a 	<key>CFBundleInfoDictionaryVersion</key>
+  23734 	<string>6.0</string>
+  2374a 	<key>CFBundleName</key>
+  23763 	<string>MacUpdaterPrivilegedInstallHelperTool2</string>
+  2379c 	<key>CFBundleVersion</key>
+  237b8 	<string>2.0.0</string>
+  237d0 	<key>SMAuthorizedClients</key>
+  237f0 	<array>
+  237f9 		<string>identifier com.corecode.MacUpdater and certificate leaf[subject.CN] = &quot;Developer ID Application: CoreCode Limited (9D78DG5ACV)&quot;</string>
+  23896 	</array>
+  238a0 </dict>
+  238a8 </plist>
+  238b1 <?xml version="1.0" encoding="UTF-8"?>
+  238d8 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+  2393f <plist version="1.0">
+  23955 <dict>
+  2395c 	<key>Label</key>
+  2396e 	<string>com.corecode.MacUpdaterPrivilegedInstallHelperTool2</string>
+  239b4 	<key>MachServices</key>
+  239cd 	<dict>
+  239d5 		<key>com.corecode.MacUpdaterPrivilegedInstallHelperTool2</key>
+  23a16 		<true/>
+  23a20 	</dict>
+  23a29 </dict>
+  23a31 </plist>
+  2ecb0 com.apple.quarantine
+  30431 _CC_SHA1
+  3043a _CC_SHA256
+  30445 _CFArrayCreate
+  30454 _CFBooleanGetValue
+  30467 _CFGetTypeID
+  30474 _CFPreferencesCopyAppValue
+  3048f _CFRelease
+  3049a _CFRunLoopGetCurrent
+  304af _CFStringGetTypeID
+  304c2 _CFStringTokenizerCopyBestStringLanguage
+  304eb _CFURLCopyResourcePropertyForKey
+  3050c _CFURLCreateBookmarkDataFromFile
+  3052d _CFURLCreateByResolvingBookmarkData
+  30551 _FSCopyObjectSync
+  30563 _FSEventStreamCreate
+  30578 _FSEventStreamInvalidate
+  30591 _FSEventStreamRelease
+  305a7 _FSEventStreamScheduleWithRunLoop
+  305c9 _FSEventStreamStart
+  305dd _FSEventStreamStop
+  305f0 _FSGetCatalogInfo
+  30602 _FSPathMakeRefWithOptions
+  3061c _NSApp
+  30623 _NSCalendarIdentifierGregorian
+  30642 _NSClassFromString
+  30655 _NSCocoaErrorDomain
+  30669 _NSFileGroupOwnerAccountID
+  30684 _NSFileGroupOwnerAccountName
+  306a1 _NSFileOwnerAccountID
+  306b7 _NSFilePosixPermissions
+  306cf _NSFileSize
+  306db _NSFileType
+  306e7 _NSFileTypeDirectory
+  306fc _NSFontAttributeName
+  30711 _NSForegroundColorAttributeName
+  30731 _NSHomeDirectory
+  30742 _NSLinkAttributeName
+  30757 _NSLocaleDecimalSeparator
+  30771 _NSLocaleGroupingSeparator
+  3078c _NSLocaleLanguageCode
+  307a2 _NSLocalizedDescriptionKey
+  307bd _NSLog
+  307c4 _NSOSStatusErrorDomain
+  307db _NSPOSIXErrorDomain
+  307ef _NSPasteboardTypeString
+  30807 _NSSearchPathForDirectoriesInDomains
+  3082c _NSSetUncaughtExceptionHandler
+  3084b _NSStringEncodingDetectionSuggestedEncodingsKey
+  3087b _NSStringFromSelector
+  30891 _NSURLContentModificationDateKey
+  308b2 _NSURLCreationDateKey
+  308c8 _NSURLFileSizeKey
+  308da _NSURLIsDirectoryKey
+  308ef _NSURLIsHiddenKey
+  30901 _NSURLIsPackageKey
+  30914 _NSURLIsRegularFileKey
+  3092b _NSURLQuarantinePropertiesKey
+  30949 _NSURLTagNamesKey
+  3095b _NSUnderlineStyleAttributeName
+  3097a _OBJC_EHTYPE_$_NSException
+  30995 _OBJC_EHTYPE_id
+  309a5 _SecCodeCheckValidityWithErrors
+  309c5 _SecCodeCopyGuestWithAttributes
+  309e5 _SecCodeCopySigningInformation
+  30a04 _SecRequirementCreateWithString
+  30a24 __Block_object_assign
+  30a3a __Block_object_dispose
+  30a51 __NSConcreteStackBlock
+  30a68 __Unwind_Resume
+  30a78 ___NSArray0__struct
+  30a8c ___assert_rtn
+  30a9a ___error
+  30aa3 ___objc_personality_v0
+  30aba ___stack_chk_fail
+  30acc ___stack_chk_guard
+  30adf ___stderrp
+  30aea ___stdoutp
+  30af5 __dispatch_main_q
+  30b07 __os_log_default
+  30b18 __os_log_impl
+  30b26 __xpc_error_connection_invalid
+  30b45 __xpc_error_termination_imminent
+  30b66 __xpc_type_error
+  30b77 _bzero
+  30b7e _close
+  30b85 _dispatch_main
+  30b94 _dispatch_once
+  30ba3 _dispatch_semaphore_create
+  30bbe _dispatch_semaphore_signal
+  30bd9 _dispatch_semaphore_wait
+  30bf2 _dispatch_sync
+  30c01 _dispatch_time
+  30c10 _exit
+  30c16 _fchmod
+  30c1e _fchown
+  30c26 _fprintf
+  30c2f _free
+  30c35 _fstat
+  30c3c _futimes
+  30c45 _getmode
+  30c4e _getpwuid
+  30c58 _gettimeofday
+  30c66 _getuid
+  30c6e _getxattr
+  30c78 _kCFBooleanFalse
+  30c89 _kCFRunLoopDefaultMode
+  30ca0 _kCFURLIsAliasFileKey
+  30cb6 _kCFURLIsSymbolicLinkKey
+  30ccf _kSecCodeInfoStatus
+  30ce3 _kSecGuestAttributePid
+  30cfa _lstat
+  30d01 _malloc
+  30d09 _objc_alloc
+  30d15 _objc_alloc_init
+  30d26 _objc_autorelease
+  30d38 _objc_autoreleasePoolPop
+  30d51 _objc_autoreleasePoolPush
+  30d6b _objc_autoreleaseReturnValue
+  30d88 _objc_begin_catch
+  30d9a _objc_end_catch
+  30daa _objc_enumerationMutation
+  30dc4 _objc_getAssociatedObject
+  30dde _objc_msgSend
+  30dec _objc_msgSendSuper2
+  30e00 _objc_opt_class
+  30e10 _objc_opt_isKindOfClass
+  30e28 _objc_opt_new
+  30e36 _objc_opt_respondsToSelector
+  30e53 _objc_release
+  30e61 _objc_retain
+  30e6e _objc_retainAutorelease
+  30e86 _objc_retainAutoreleaseReturnValue
+  30ea9 _objc_retainAutoreleasedReturnValue
+  30ecd _objc_retainBlock
+  30edf _objc_setAssociatedObject
+  30ef9 _objc_storeStrong
+  30f0b _objc_sync_enter
+  30f1c _objc_sync_exit
+  30f2c _objc_unsafeClaimAutoreleasedReturnValue
+  30f55 _open
+  30f5b _os_log_type_enabled
+  30f70 _random
+  30f78 _read
+  30f7e _removexattr
+  30f8b _setmode
+  30f94 _srandom
+  30f9d _strlen
+  30fa5 _strtol
+  30fad _syslog$DARWIN_EXTSN
+  30fc2 _time
+  30fc8 _xpc_connection_create_mach_service
+  30fec _xpc_connection_get_pid
+  31004 _xpc_connection_resume
+  3101b _xpc_connection_send_message
+  31038 _xpc_connection_set_event_handler
+  3105a _xpc_connection_set_peer_code_signing_requirement
+  3108c _xpc_dictionary_create
+  310a3 _xpc_dictionary_create_reply
+  310c0 _xpc_dictionary_get_bool
+  310d9 _xpc_dictionary_get_remote_connection
+  310ff _xpc_dictionary_get_string
+  3111a _xpc_dictionary_get_value
+  31134 _xpc_dictionary_set_bool
+  3114d _xpc_dictionary_set_double
+  31168 _xpc_dictionary_set_int64
+  31182 _xpc_dictionary_set_string
+  3119d _xpc_get_type
+  311ab _xpc_string_get_string_ptr
+  311c6 __NSConcreteGlobalBlock
+  311de ___CFConstantStringClassReference
+  31200 _OBJC_CLASS_$_NSConstantIntegerNumber
+  31226 _OBJC_CLASS_$_NSConstantArray
+  31244 _OBJC_CLASS_$_NSConstantDictionary
+  31267 _OBJC_CLASS_$_NSArray
+  3127d _OBJC_CLASS_$_NSMutableArray
+  3129a _OBJC_CLASS_$_NSPointerArray
+  312b7 _OBJC_CLASS_$_NSString
+  312ce _OBJC_CLASS_$_NSMutableString
+  312ec _OBJC_CLASS_$_NSURL
+  31300 _OBJC_CLASS_$_NSData
+  31315 _OBJC_CLASS_$_NSDate
+  3132a _OBJC_CLASS_$_NSDateFormatter
+  31348 _OBJC_CLASS_$_NSDictionary
+  31363 _OBJC_CLASS_$_NSMutableDictionary
+  31385 _OBJC_CLASS_$_NSMutableURLRequest
+  313a7 _OBJC_CLASS_$_NSURLRequest
+  313c2 _OBJC_CLASS_$_NSFileHandle
+  313dd _OBJC_CLASS_$_NSLocale
+  313f4 _OBJC_CLASS_$_NSObject
+  3140b _OBJC_CLASS_$_NSCharacterSet
+  31428 _OBJC_CLASS_$_NSMutableCharacterSet
+  3144c _OBJC_CLASS_$_NSNumber
+  31463 _OBJC_CLASS_$_NSMutableOrderedSet
+  31485 _OBJC_CLASS_$_NSOrderedSet
+  314a0 _OBJC_CLASS_$_NSMutableSet
+  314bb _OBJC_CLASS_$_NSSet
+  314cf _OBJC_CLASS_$_NSTask
+  314e4 _OBJC_CLASS_$_NSUserDefaults
+  31501 _OBJC_CLASS_$_NSBundle
+  31518 _OBJC_CLASS_$_NSFileManager
+  31534 _OBJC_CLASS_$_NSNotificationCenter
+  31557 _OBJC_CLASS_$_NSFontManager
+  31573 _OBJC_CLASS_$_NSDistributedNotificationCenter
+  315a1 _OBJC_CLASS_$_NSWorkspace
+  315bb _OBJC_CLASS_$_NSApplication
+  315d7 _OBJC_CLASS_$_NSProcessInfo
+  315f3 _OBJC_CLASS_$_NSEvent
+  31609 _OBJC_CLASS_$_NSPasteboard
+  31624 _OBJC_CLASS_$_NSPredicate
+  3163e _OBJC_CLASS_$_NSValue
+  31654 _OBJC_CLASS_$_NSThread
+  3166b _OBJC_CLASS_$_NSAlert
+  31681 _OBJC_CLASS_$_NSTextContainer
+  3169f _OBJC_CLASS_$_NSTextStorage
+  316bb _OBJC_CLASS_$_NSLayoutManager
+  316d9 _OBJC_CLASS_$_NSColor
+  316ef _OBJC_CLASS_$_NSInvocation
+  3170a _OBJC_CLASS_$_NSJSONSerialization
+  3172c _OBJC_CLASS_$_NSPropertyListSerialization
+  31756 _OBJC_CLASS_$_NSSortDescriptor
+  31775 _OBJC_CLASS_$_NSPipe
+  3178a _OBJC_CLASS_$_NSMutableIndexSet
+  317aa _OBJC_CLASS_$_NSSpellChecker
+  317c7 _OBJC_CLASS_$_NSImage
+  317dd _OBJC_CLASS_$_NSMutableAttributedString
+  31805 _OBJC_CLASS_$_NSNull
+  3181a _OBJC_CLASS_$_NSScanner
+  31832 _OBJC_CLASS_$_NSMutableData
+  3184e _OBJC_CLASS_$_NSURLComponents
+  3186c _OBJC_CLASS_$_NSURLSession
+  31887 _OBJC_CLASS_$_NSDateComponents
+  318a6 _OBJC_CLASS_$_NSCalendar
+  318bf _OBJC_CLASS_$_NSDataDetector
+  318dc _OBJC_CLASS_$_NSURLSessionConfiguration
+  31904 _OBJC_CLASS_$_NSError
+  3191a __objc_empty_cache
+  3192d _OBJC_METACLASS_$_NSObject
+  31948 _OBJC_METACLASS_$_NSWindow
+  31963 _OBJC_CLASS_$_NSWindow
+  31982 __mh_execute_header
+  319bc LLTTDpxx
+  31a45 t4P|
+  31a75 D8888
+  31a7c <XDx
+  31ab9 XXXXX
+  31ae0 tLLHH(tht(L(
+  31aed (L((((
+  31aff DDX|
+  31b13 P`<`8@
+  31b28 |xDttH
+  31b7d dddl
+  31ba0 HLL@
+  31bbf |\dl
+  31bfc <0(((((
+  31c05 ((((((((((((((((((((((((((((((((((((((
+  32fbc __mh_execute_header
+  32fd0 _CC_SHA1
+  32fd9 _CC_SHA256
+  32fe4 _CFArrayCreate
+  32ff3 _CFBooleanGetValue
+  33006 _CFGetTypeID
+  33013 _CFPreferencesCopyAppValue
+  3302e _CFRelease
+  33039 _CFRunLoopGetCurrent
+  3304e _CFStringGetTypeID
+  33061 _CFStringTokenizerCopyBestStringLanguage
+  3308a _CFURLCopyResourcePropertyForKey
+  330ab _CFURLCreateBookmarkDataFromFile
+  330cc _CFURLCreateByResolvingBookmarkData
+  330f0 _FSCopyObjectSync
+  33102 _FSEventStreamCreate
+  33117 _FSEventStreamInvalidate
+  33130 _FSEventStreamRelease
+  33146 _FSEventStreamScheduleWithRunLoop
+  33168 _FSEventStreamStart
+  3317c _FSEventStreamStop
+  3318f _FSGetCatalogInfo
+  331a1 _FSPathMakeRefWithOptions
+  331bb _NSApp
+  331c2 _NSCalendarIdentifierGregorian
+  331e1 _NSClassFromString
+  331f4 _NSCocoaErrorDomain
+  33208 _NSFileGroupOwnerAccountID
+  33223 _NSFileGroupOwnerAccountName
+  33240 _NSFileOwnerAccountID
+  33256 _NSFilePosixPermissions
+  3326e _NSFileSize
+  3327a _NSFileType
+  33286 _NSFileTypeDirectory
+  3329b _NSFontAttributeName
+  332b0 _NSForegroundColorAttributeName
+  332d0 _NSHomeDirectory
+  332e1 _NSLinkAttributeName
+  332f6 _NSLocaleDecimalSeparator
+  33310 _NSLocaleGroupingSeparator
+  3332b _NSLocaleLanguageCode
+  33341 _NSLocalizedDescriptionKey
+  3335c _NSLog
+  33363 _NSOSStatusErrorDomain
+  3337a _NSPOSIXErrorDomain
+  3338e _NSPasteboardTypeString
+  333a6 _NSSearchPathForDirectoriesInDomains
+  333cb _NSSetUncaughtExceptionHandler
+  333ea _NSStringEncodingDetectionSuggestedEncodingsKey
+  3341a _NSStringFromSelector
+  33430 _NSURLContentModificationDateKey
+  33451 _NSURLCreationDateKey
+  33467 _NSURLFileSizeKey
+  33479 _NSURLIsDirectoryKey
+  3348e _NSURLIsHiddenKey
+  334a0 _NSURLIsPackageKey
+  334b3 _NSURLIsRegularFileKey
+  334ca _NSURLQuarantinePropertiesKey
+  334e8 _NSURLTagNamesKey
+  334fa _NSUnderlineStyleAttributeName
+  33519 _OBJC_CLASS_$_NSAlert
+  3352f _OBJC_CLASS_$_NSApplication
+  3354b _OBJC_CLASS_$_NSArray
+  33561 _OBJC_CLASS_$_NSBundle
+  33578 _OBJC_CLASS_$_NSCalendar
+  33591 _OBJC_CLASS_$_NSCharacterSet
+  335ae _OBJC_CLASS_$_NSColor
+  335c4 _OBJC_CLASS_$_NSConstantArray
+  335e2 _OBJC_CLASS_$_NSConstantDictionary
+  33605 _OBJC_CLASS_$_NSConstantIntegerNumber
+  3362b _OBJC_CLASS_$_NSData
+  33640 _OBJC_CLASS_$_NSDataDetector
+  3365d _OBJC_CLASS_$_NSDate
+  33672 _OBJC_CLASS_$_NSDateComponents
+  33691 _OBJC_CLASS_$_NSDateFormatter
+  336af _OBJC_CLASS_$_NSDictionary
+  336ca _OBJC_CLASS_$_NSDistributedNotificationCenter
+  336f8 _OBJC_CLASS_$_NSError
+  3370e _OBJC_CLASS_$_NSEvent
+  33724 _OBJC_CLASS_$_NSFileHandle
+  3373f _OBJC_CLASS_$_NSFileManager
+  3375b _OBJC_CLASS_$_NSFontManager
+  33777 _OBJC_CLASS_$_NSImage
+  3378d _OBJC_CLASS_$_NSInvocation
+  337a8 _OBJC_CLASS_$_NSJSONSerialization
+  337ca _OBJC_CLASS_$_NSLayoutManager
+  337e8 _OBJC_CLASS_$_NSLocale
+  337ff _OBJC_CLASS_$_NSMutableArray
+  3381c _OBJC_CLASS_$_NSMutableAttributedString
+  33844 _OBJC_CLASS_$_NSMutableCharacterSet
+  33868 _OBJC_CLASS_$_NSMutableData
+  33884 _OBJC_CLASS_$_NSMutableDictionary
+  338a6 _OBJC_CLASS_$_NSMutableIndexSet
+  338c6 _OBJC_CLASS_$_NSMutableOrderedSet
+  338e8 _OBJC_CLASS_$_NSMutableSet
+  33903 _OBJC_CLASS_$_NSMutableString
+  33921 _OBJC_CLASS_$_NSMutableURLRequest
+  33943 _OBJC_CLASS_$_NSNotificationCenter
+  33966 _OBJC_CLASS_$_NSNull
+  3397b _OBJC_CLASS_$_NSNumber
+  33992 _OBJC_CLASS_$_NSObject
+  339a9 _OBJC_CLASS_$_NSOrderedSet
+  339c4 _OBJC_CLASS_$_NSPasteboard
+  339df _OBJC_CLASS_$_NSPipe
+  339f4 _OBJC_CLASS_$_NSPointerArray
+  33a11 _OBJC_CLASS_$_NSPredicate
+  33a2b _OBJC_CLASS_$_NSProcessInfo
+  33a47 _OBJC_CLASS_$_NSPropertyListSerialization
+  33a71 _OBJC_CLASS_$_NSScanner
+  33a89 _OBJC_CLASS_$_NSSet
+  33a9d _OBJC_CLASS_$_NSSortDescriptor
+  33abc _OBJC_CLASS_$_NSSpellChecker
+  33ad9 _OBJC_CLASS_$_NSString
+  33af0 _OBJC_CLASS_$_NSTask
+  33b05 _OBJC_CLASS_$_NSTextContainer
+  33b23 _OBJC_CLASS_$_NSTextStorage
+  33b3f _OBJC_CLASS_$_NSThread
+  33b56 _OBJC_CLASS_$_NSURL
+  33b6a _OBJC_CLASS_$_NSURLComponents
+  33b88 _OBJC_CLASS_$_NSURLRequest
+  33ba3 _OBJC_CLASS_$_NSURLSession
+  33bbe _OBJC_CLASS_$_NSURLSessionConfiguration
+  33be6 _OBJC_CLASS_$_NSUserDefaults
+  33c03 _OBJC_CLASS_$_NSValue
+  33c19 _OBJC_CLASS_$_NSWindow
+  33c30 _OBJC_CLASS_$_NSWorkspace
+  33c4a _OBJC_EHTYPE_$_NSException
+  33c65 _OBJC_EHTYPE_id
+  33c75 _OBJC_METACLASS_$_NSObject
+  33c90 _OBJC_METACLASS_$_NSWindow
+  33cab _SecCodeCheckValidityWithErrors
+  33ccb _SecCodeCopyGuestWithAttributes
+  33ceb _SecCodeCopySigningInformation
+  33d0a _SecRequirementCreateWithString
+  33d2a __Block_object_assign
+  33d40 __Block_object_dispose
+  33d57 __NSConcreteGlobalBlock
+  33d6f __NSConcreteStackBlock
+  33d86 __Unwind_Resume
+  33d96 ___CFConstantStringClassReference
+  33db8 ___NSArray0__struct
+  33dcc ___assert_rtn
+  33dda ___error
+  33de3 ___objc_personality_v0
+  33dfa ___stack_chk_fail
+  33e0c ___stack_chk_guard
+  33e1f ___stderrp
+  33e2a ___stdoutp
+  33e35 __dispatch_main_q
+  33e47 __objc_empty_cache
+  33e5a __os_log_default
+  33e6b __os_log_impl
+  33e79 __xpc_error_connection_invalid
+  33e98 __xpc_error_termination_imminent
+  33eb9 __xpc_type_error
+  33eca _bzero
+  33ed1 _close
+  33ed8 _dispatch_main
+  33ee7 _dispatch_once
+  33ef6 _dispatch_semaphore_create
+  33f11 _dispatch_semaphore_signal
+  33f2c _dispatch_semaphore_wait
+  33f45 _dispatch_sync
+  33f54 _dispatch_time
+  33f63 _exit
+  33f69 _fchmod
+  33f71 _fchown
+  33f79 _fprintf
+  33f82 _free
+  33f88 _fstat
+  33f8f _futimes
+  33f98 _getmode
+  33fa1 _getpwuid
+  33fab _gettimeofday
+  33fb9 _getuid
+  33fc1 _getxattr
+  33fcb _kCFBooleanFalse
+  33fdc _kCFRunLoopDefaultMode
+  33ff3 _kCFURLIsAliasFileKey
+  34009 _kCFURLIsSymbolicLinkKey
+  34022 _kSecCodeInfoStatus
+  34036 _kSecGuestAttributePid
+  3404d _lstat
+  34054 _malloc
+  3405c _objc_alloc
+  34068 _objc_alloc_init
+  34079 _objc_autorelease
+  3408b _objc_autoreleasePoolPop
+  340a4 _objc_autoreleasePoolPush
+  340be _objc_autoreleaseReturnValue
+  340db _objc_begin_catch
+  340ed _objc_end_catch
+  340fd _objc_enumerationMutation
+  34117 _objc_getAssociatedObject
+  34131 _objc_msgSend
+  3413f _objc_msgSendSuper2
+  34153 _objc_opt_class
+  34163 _objc_opt_isKindOfClass
+  3417b _objc_opt_new
+  34189 _objc_opt_respondsToSelector
+  341a6 _objc_release
+  341b4 _objc_retain
+  341c1 _objc_retainAutorelease
+  341d9 _objc_retainAutoreleaseReturnValue
+  341fc _objc_retainAutoreleasedReturnValue
+  34220 _objc_retainBlock
+  34232 _objc_setAssociatedObject
+  3424c _objc_storeStrong
+  3425e _objc_sync_enter
+  3426f _objc_sync_exit
+  3427f _objc_unsafeClaimAutoreleasedReturnValue
+  342a8 _open
+  342ae _os_log_type_enabled
+  342c3 _random
+  342cb _read
+  342d1 _removexattr
+  342de _setmode
+  342e7 _srandom
+  342f0 _strlen
+  342f8 _strtol
+  34300 _syslog$DARWIN_EXTSN
+  34315 _time
+  3431b _xpc_connection_create_mach_service
+  3433f _xpc_connection_get_pid
+  34357 _xpc_connection_resume
+  3436e _xpc_connection_send_message
+  3438b _xpc_connection_set_event_handler
+  343ad _xpc_connection_set_peer_code_signing_requirement
+  343df _xpc_dictionary_create
+  343f6 _xpc_dictionary_create_reply
+  34413 _xpc_dictionary_get_bool
+  3442c _xpc_dictionary_get_remote_connection
+  34452 _xpc_dictionary_get_string
+  3446d _xpc_dictionary_get_value
+  34487 _xpc_dictionary_set_bool
+  344a0 _xpc_dictionary_set_double
+  344bb _xpc_dictionary_set_int64
+  344d5 _xpc_dictionary_set_string
+  344f0 _xpc_get_type
+  344fe _xpc_string_get_string_ptr
+  34519 radr://5614542
+  345c4 com.corecode.MacUpdaterPrivilegedInstallHelperTool2
+  345f8 9D78DG5ACV
+  346cf c\}El
+  346e4 	GSH
+  346e9 M}6d
+  346f5 ~IA('[
+  3470f ZvRc
+  3484b %A]p
+  3486f Q8sY
+  348ac {}d(D
+  348e9 We"?,
+  34904 xUs{
+  34911 _1t+	
+  34950 2r0L
+  3495a $`'X|
+  349aa WJ/K
+  349fe ;%FM>i
+  34a47 Ox <v
+  34a8a }&+0
+  34c3b aDv/
+  34c92 Ln#~4j
+  34ceb 06,GW
+  34d24 hK5ZCp
+  34d67 6|u.x
+  34db6 3com.corecode.MacUpdaterPrivilegedInstallHelperTool2
+  34e57 subject.OU
+  34e6b 9D78DG5ACV
+  34e7f <?xml version="1.0" encoding="UTF-8"?>
+  34ea6 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+  34f0d <plist version="1.0">
+  34f23 <dict>
+  34f2a 	<key>com.apple.application-identifier</key>
+  34f57 	<string>9D78DG5ACV.</string>
+  34f75 </dict>
+  34f7d </plist>
+  34f98  com.apple.application-identifier
+  34fbb 9D78DG5ACV.
+  35046 Apple Inc.1&0$
+  3505b Apple Certification Authority1
+  35083 Apple Root CA0
+  35094 120201221215Z
+  350a3 270201221215Z0y1-0+
+  350bc $Developer ID Certification Authority1&0$
+  350ec Apple Certification Authority1
+  35114 Apple Inc.1
+  35196 )xEii`k_
+  35222 1? v(m
+  352b0 '0%0#
+  352bb http://crl.apple.com/root.crl0
+  3530e B9tk
+  35331 P9jDt
+  35341 #q-_
+  353a2  "ror
+  35447 Apple Inc.1&0$
+  3545c Apple Certification Authority1
+  35484 Apple Root CA0
+  35495 060425214036Z
+  354a4 350209214036Z0b1
+  354cb Apple Inc.1&0$
+  354e0 Apple Certification Authority1
+  35508 Apple Root CA0
+  355ba , op
+  356d5 https://www.apple.com/appleca/0
+  35706 Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+  3586e =&g 
+  3587e Sj[d
+  358ca uu!0
+  358f3 0y1-0+
+  358ff $Developer ID Certification Authority1&0$
+  3592f Apple Certification Authority1
+  35957 Apple Inc.1
+  35972 221024114930Z
+  35981 270201221215Z0
+  359a3 9D78DG5ACV1@0>
+  359b7 7Developer ID Application: CoreCode Limited (9D78DG5ACV)1
+  359fa 9D78DG5ACV1
+  35a0f CoreCode Limited1
+  35ae3 %Lb6
+  35b0a iTZ!&
+  35b3f #}v&y
+  35b96 40200
+  35ba6 $http://ocsp.apple.com/ocsp03-devid060
+  35c01 Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.06
+  35cc1 *http://www.apple.com/certificateauthority/0
+  35d45 20130114000000Z0
+  35ddc I$=0
+  35de5 -+_%.
+  35e2a 7R~h^ 
+  35e8b 0y1-0+
+  35e97 $Developer ID Certification Authority1&0$
+  35ec7 Apple Certification Authority1
+  35eef Apple Inc.1
+  35f4e 260107171832Z0/
+  35f70 l<4D
+  35f99 1/0-
+  35fae l<4D
+  35fe1 <?xml version="1.0" encoding="UTF-8"?>
+  36008 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+  3606f <plist version="1.0">
+  36085 <dict>
+  3608c 	<key>cdhashes</key>
+  360a1 	<array>
+  360aa 		<data>
+  360b3 		34bv3Ww8NESX9AtPyrEicl4HDiQ=
+  360d2 		</data>
+  360dc 	</array>
+  360e6 </dict>
+  360ee </plist>
+  36197 f+ej
+  361a1 _BqL
+  361f6 *mYI
+  362a8 20260107171832Z0
+  362f0 0|100.
+  362fc 'Apple Timestamp Certification Authority1&0$
+  3632f Apple Certification Authority1
+  36357 Apple Inc.1
+  36372 260105174054Z
+  36381 260216174053Z0A1
+  3639b Timestamp Signer MA21
+  363ba Apple Inc.1
+  36465 -3Y]
+  3655e http://www.apple.com/appleca0
+  3658d Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+  36660 ,0*0(
+  3666a "http://crl.apple.com/timestamp.crl0
+  36710 kndS
+  36732 .}FNk
+  36788 [uB~
+  3679b t(nEMO
+  367be bC'd
+  367df }LWc
+  36810 Apple Inc.1&0$
+  36825 Apple Certification Authority1
+  3684d Apple Root CA0
+  3685e 120405120244Z
+  3686d 270405120244Z0|100.
+  36886 'Apple Timestamp Certification Authority1&0$
+  368b9 Apple Certification Authority1
+  368e1 Apple Inc.1
+  36957 Im] 
+  369bb (ny_~
+  369d9 &By^
+  36a00 t-D>
+  36a08 E~4u&
+  36a7d '0%0#
+  36a88 http://crl.apple.com/root.crl0
+  36b28 mzT_
+  36b5f Bsu|QC
+  36ba1 :m7(
+  36ba7 FeoU
+  36c14 Apple Inc.1&0$
+  36c29 Apple Certification Authority1
+  36c51 Apple Root CA0
+  36c62 060425214036Z
+  36c71 350209214036Z0b1
+  36c98 Apple Inc.1&0$
+  36cad Apple Certification Authority1
+  36cd5 Apple Root CA0
+  36d87 , op
+  36ea2 https://www.apple.com/appleca/0
+  36ed3 Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+  3703b =&g 
+  3704b Sj[d
+  37097 uu!1
+  370a8 0|100.
+  370b4 'Apple Timestamp Certification Authority1&0$
+  370e7 Apple Certification Authority1
+  3710f Apple Inc.1
+  3716b 260107171832Z0#
+  37229 H(aC
+  37255 IIPo
+  372c3 kLS]<
+  372ca |ktt

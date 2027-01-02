@@ -1,0 +1,579 @@
+/!A`
+/%@receive.cgi
+/%@receive_array.cgi
+/%@receive_date.cgi
+/%@receive_name.cgi
+/%@submit2.cgi
+/0%/
+/Adobe
+/Application Support/JetBrains/Toolbox/
+/Applications
+/Applications/
+/Applications/Adobe Illustrator 2023/Plug-ins.localized
+/Applications/Adobe Illustrator 2024/Plug-ins.localized
+/Applications/Adobe Illustrator 2025/Plug-ins.localized
+/Applications/Adobe Illustrator 2026/Plug-ins.localized
+/Applications/Adobe InDesign 2023/Plug-Ins
+/Applications/Adobe InDesign 2024/Plug-Ins
+/Applications/Adobe InDesign 2025/Plug-Ins
+/Applications/Adobe InDesign 2026/Plug-Ins
+/Applications/Adobe Photoshop 2023/Plug-ins
+/Applications/Adobe Photoshop 2024/Plug-ins
+/Applications/Adobe Photoshop 2025/Plug-ins
+/Applications/Adobe Photoshop 2026/Plug-ins
+/Applications/Growl.app
+/Applications/MacPorts
+/Applications/MacUpdater.app
+/Applications/Native Instruments/Traktor 2/Backup
+/Applications/Native Instruments/Traktor Pro 3/Backup
+/Applications/Setapp
+/Applications/Steam.app
+/Applications/Utilities/Adobe Application Manager/core/Adobe Application Manager.app
+/Applications/Utilities/Adobe Creative Cloud/ACC/Creative Cloud.app
+/Applications/zoom.us.app/Contents/Info.plist
+/Contents
+/Contents/
+/Contents/Corel AfterShot HDR/
+/Contents/Eclipse/eclipse.ini
+/Contents/Frameworks/AppCenter.framework
+/Contents/Frameworks/AppCenter.framework/Versions/A/AppCenter
+/Contents/Frameworks/Chromium Framework.framework/Chromium Framework
+/Contents/Frameworks/DevMateKit.framework
+/Contents/Frameworks/DevMateKit.framework/Versions/A/DevMateKit
+/Contents/Frameworks/HockeySDK.framework
+/Contents/Frameworks/Sparkle.framework
+/Contents/Frameworks/Squirrel.framework/Versions/A/Squirrel
+/Contents/Frameworks/bin/nxhtd
+/Contents/Frameworks/bin/nxserver
+/Contents/Info.plist
+/Contents/Java/changes.txt
+/Contents/MacOS
+/Contents/MacOS/
+/Contents/MacOS/%@
+/Contents/MacOS/Distiller
+/Contents/MacOS/EaseUS Data Recovery Wizard.app/Contents/Info.plist
+/Contents/MacOS/FSApp
+/Contents/MacOS/Installation.cfg
+/Contents/MacOS/MacUpdater
+/Contents/MacOS/Release Note.txt
+/Contents/MacOS/SDAgent
+/Contents/MacOS/bin/release_info
+/Contents/MacOS/cfg/
+/Contents/MacOS/freeview
+/Contents/MacOS/loaders/
+/Contents/MacOS/plugins/
+/Contents/MonoBundle/Resources/Engine/version.rsc
+/Contents/Resources/
+/Contents/Resources/%@.lproj/InfoPlist.strings
+/Contents/Resources/Client.properties.lproj/locversion.plist
+/Contents/Resources/Customization.xml
+/Contents/Resources/DefaultValues.plist
+/Contents/Resources/English.lproj/InfoPlist.strings
+/Contents/Resources/InfoPlist.strings
+/Contents/Resources/Installation.cfg
+/Contents/Resources/Localizable.strings
+/Contents/Resources/META-INF/signatures.xml
+/Contents/Resources/MacUpdaterInstallHelper.app
+/Contents/Resources/MacUpdaterInstallHelper.app/Contents/MacOS/MacUpdaterInstallHelper
+/Contents/Resources/PackageConfig.plist
+/Contents/Resources/Scripts Contents/Resources/Scripts/main.scpt
+/Contents/Resources/Tail
+/Contents/Resources/app-update.yml
+/Contents/Resources/app/resources/vpproductinstallation.xml
+/Contents/Resources/application.ini
+/Contents/Resources/branch
+/Contents/Resources/couchbase-core/etc/runtime.ini
+/Contents/Resources/default.metallib
+/Contents/Resources/en.lproj/InfoPlist.strings
+/Contents/Resources/en.lproj/MainMenu_Metal.nib
+/Contents/Resources/installHelperTool
+/Contents/Resources/macupdater_client
+/Contents/Resources/macupdater_install
+/Contents/Resources/platform.ini
+/Contents/Resources/registry/res/
+/Contents/Resources/settings.ini
+/Contents/Resources/update-settings.ini
+/Contents/Resources/updates
+/Contents/Resources/version.plist
+/Contents/SharedSupport/changelog.txt
+/Contents/Versions/
+/Contents/_CodeSignature/CodeResources
+/Contents/_CodeSignature/CodeSignature
+/Contents/_MASReceipt/
+/Contents/_MASReceipt/receipt
+/Contents/app/CHANGELOG.md
+/Contents/app/MapTool.cfg
+/Contents/config/settings.xml
+/Contents/launcher
+/Contents/runtime/Contents/Info.plist
+/Contents/www/config.json
+/Darwin%2018.2.0/ISET:SSE4_2,MEM:16384/default/default/update.xml?force=1
+/DerivedData/
+/FL4 
+/Info.plist
+/InputManagers/
+/Library
+/Library/
+/Library/Application Support/
+/Library/Application Support/Adobe/Acrobat
+/Library/Application Support/Alien Skin/Blow Up 3/Blow Up 3.app
+/Library/Application Support/Alien Skin/Blow Up 4/Blow Up 4.app
+/Library/Application Support/Alien Skin/Eye Candy 7/Eye Candy 7.app
+/Library/Application Support/Alien Skin/Eye Candy 8/Eye Candy 8.app
+/Library/Application Support/Aperture/Plug-Ins/
+/Library/Application Support/Avid/Audio/Plug-Ins/
+/Library/Application Support/CrashPlan/conf/my.service.xml
+/Library/Application Support/CrashPlan/vars.sh
+/Library/Application Support/Dortania/OpenCore-Patcher.app
+/Library/Application Support/IRPF2021/lib-modulos/irpf_gui-basica.jar
+/Library/Application Support/Logitech.localized/Logitech Presentation.localized/Logitech Presentation.app
+/Library/Application Support/Microsoft/MAU2.0/Microsoft AutoUpdate.app
+/Library/Application Support/WDDesktop.app
+/Library/Application Support/WLAN/StatusBarApp.app
+/Library/Application Support/Xerox/Utilities/Xerox Configuration Utility.app
+/Library/Application Support/com.apple.TCC/TCC.db
+/Library/Application Support/eLicenser/Installer.ini
+/Library/Audio/MIDI Drivers/
+/Library/Audio/Plug-Ins/CLAP/
+/Library/Audio/Plug-Ins/Components/
+/Library/Audio/Plug-Ins/HAL/
+/Library/CoreMediaIO/Plug-Ins/
+/Library/DesktopCentral_Agent/bin/ManageEngine Desktop Central.app
+/Library/Epson PowerENGAGE/Epson PowerENGAGE.app
+/Library/Extensions/
+/Library/F-Secure/fsmac/config/operator_name
+/Library/F-Secure/fsmac/gui/available_languages.xml
+/Library/Filesystems/
+/Library/Input Methods/
+/Library/Internet Plug-Ins/
+/Library/Java/JavaVirtualMachines/
+/Library/Keyboard Layouts/
+/Library/LaunchDaemons/com.corecode.MacUpdaterPrivilegedInstallHelperTool2.plist
+/Library/LoginItems/
+/Library/Logs/DiagnosticReports/
+/Library/Mail/Bundles/
+/Library/ODBC/Actual Access.bundle/Contents/Info.plist
+/Library/ODBC/Actual Open Source Databases.bundle/Contents/Info.plist
+/Library/ODBC/Actual Oracle.bundle/Contents/Info.plist
+/Library/ODBC/Actual SQL Server.bundle/Contents/Info.plist
+/Library/Plug-ins/FxPlug/
+/Library/PreferencePanes/
+/Library/PreferencePanes/Growl.prefPane/Contents/Resources/GrowlHelperApp.app
+/Library/Preferences/com.apple.TimeMachine.plist
+/Library/Preferences/com.apple.commerce.plist
+/Library/Printers/Canon/CUPS_MF_Printer/Utilities/Canon MF Printer Utility.app
+/Library/QuickLook/
+/Library/Screen Savers/
+/Library/Sophos Anti-Virus/product-info.plist
+/Library/Spotlight/
+/Sa1
+/Setapp/
+/System
+/System/
+/System/Library/
+/System/Library/CoreServices/SystemVersion.plist
+/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+/System/Library/Frameworks/ApplicationServices.framework/Versions/A/ApplicationServices
+/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+/System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics
+/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices
+/System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration
+/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+/System/Library/Frameworks/QuartzCore.framework/Versions/A/QuartzCore
+/System/Library/Frameworks/Security.framework/Versions/A/Security
+/System/Library/Frameworks/ServiceManagement.framework/Versions/A/ServiceManagement
+/System/Library/Frameworks/SystemConfiguration.framework/Versions/A/SystemConfiguration
+/System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+/System/Library/Frameworks/UserNotifications.framework/Versions/A/UserNotifications
+/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit
+/System/Volumes/Data/
+/Users/
+/Users/Shared/
+/Users/julian/Documents/CoreCode/ShippingApps/CoreLib/CoreLib/
+/Users/julian/Documents/CoreCode/ShippingApps/CoreLib/CoreLib/CoreLib.m
+/Users/julian/Documents/CoreCode/ShippingApps/CoreLib/Mac/
+/Users/julian/Documents/CoreCode/ShippingApps/CoreLib/Mac/JMBindableMenu.m
+/Users/julian/Documents/CoreCode/ShippingApps/CoreLib/Mac/JMHostInformation.m
+/Users/julian/Documents/CoreCode/ShippingApps/CoreLib/Mac/JMLoginItemManager.m
+/Users/julian/Documents/CoreCode/ShippingApps/CoreLib/Mac/JMPersistentCache.m
+/Users/julian/Documents/CoreCode/ShippingApps/CoreLib/Mac/JMRatingWindow/
+/Users/julian/Documents/CoreCode/ShippingApps/CoreLib/Mac/JMVisibilityManager.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/AppDelegate.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Data Model/
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Data Model/AppInfo.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Data Model/ConfigFile.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Foreign Code/ITProgressIndicator/
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Foreign Code/LAMCompression/
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Foreign Code/Ono/
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Foreign Code/SYFlatButton/
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Foreign Code/SegmentDumper/
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Foreign Code/Sparkle/
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Foreign Code/Sparkle/JMSUDiskImageUnarchiver2.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Foreign Code/Sparkle/JMSUPipedUnarchiver.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Foreign Code/Sparkle/JMSUUnpipedUnarchiver.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Foreign Code/libsoldout/
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Helpers/
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Helpers/AdvancedScanHelper.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Helpers/AppQuitHelper.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Helpers/AppScanHelper.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Helpers/AppUpdateHelper.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Helpers/BackupHelper.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Helpers/CGIInfoHelper.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Helpers/CLIHelper.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Helpers/CaskHelper.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Helpers/DirectoryScanHelper.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Helpers/IconHelper.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Helpers/IgnoreHelper.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Helpers/IgnoredAppScanHelper.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Helpers/InfoPlistHelper.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Helpers/ManualUpdateHelper.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Helpers/NetworkCacheManager.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Helpers/PlatinumSupportHelper.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Helpers/PrivilegedInstallHelper.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Helpers/SparkleFeedDetectionHelper.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Helpers/TextViewHelper.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Helpers/UserNotificationHelper.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/MacUpdater.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/MainWindow.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/UIHelpers/
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/UIHelpers/AppInfoPanelHelper.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/UIHelpers/AppleSiliconMigrationAssistantController.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/UIHelpers/IgnoreUpdatePanelHelper.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/UIHelpers/IgnoredAppsWindowHelper.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/UIHelpers/Popover.m
+/Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/UIHelpers/Welcome Wizard/
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/AccessibilityGroupingView.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/AdvancedScanHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/AdvancedScanOptionsController.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/AlertWindowController.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/AppDelegate.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/AppInfo+AppleSilicon.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/AppInfo.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/AppInfoPanelHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/AppInfoTableHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/AppKit+CoreCode.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/AppNameTableCellView.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/AppQuitHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/AppScanHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/AppUpdateHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/AppUpdateOperation.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/AppleSiliconMigrationAssistantController.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/AppstoreFixupHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/AutoUpdatesPanelHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/BackupHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/BundleArchitectureHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/CGIInfoHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/CLIHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/CaskHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/ConfigFile.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/ConfigurationPrefix.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/CoreLib.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/CustomBackgroundFrameView.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/DirectoryScanHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/DiscoverWebView.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/FilterPresetManager.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/Foundation+CoreCode.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/FullDiskAccessDragProxyView.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/HTTPDownloader.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/HTTPFileDownloader.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/HTTPRetryingDownloader.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/HTTPSecurePOST.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/HelperAIBPanelController.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/HelperFDAPanelController.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/ITProgressIndicator.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/IconHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/IgnoreHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/IgnoreUpdatePanelHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/IgnoredAppScanHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/IgnoredAppsWindowHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/InfoPlistHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/JMAppMovedHandler.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/JMApplicationDelegate.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/JMBindableMenu.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/JMCorrectTimer.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/JMCrashReporter.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/JMDocklessApplication.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/JMEditableBorderlessWindow.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/JMFontPopUpButton.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/JMHostInformation.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/JMLoginItemManager.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/JMPersistentCache.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/JMRatingWindowController.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/JMSPUSystemAuthorization.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/JMSUDiskImageUnarchiver.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/JMSUDiskImageUnarchiver2.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/JMSUFileManager.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/JMSUPipedUnarchiver.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/JMSUPlainInstaller.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/JMSUStandardVersionComparator.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/JMSUUnarchiver.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/JMSUUnarchiverNotifier.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/JMSUUnpipedUnarchiver.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/JMURLButton.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/JMValueTransformer.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/JMVisibilityManager.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/JMWKWebView.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/LaunchUpdaterHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/MUDotNetWebsiteHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/MacUpdater.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/MainWindow.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/ManualUpdateHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/MarkdownHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/NSData+LAMCompression.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/NSDate+RelativeDateAndTimeString.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/NSProgressIndicator+ObservedProgress.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/NSURL+FinderComments.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/NSURL+TagColors.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/NetworkCacheManager.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/ONOXMLDocument.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/OverlayHelpInfobuttonView.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/PlatinumSupportHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/Popover.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/PrivilegedInstallHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/ReleasenotesWebView.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/ResizingScrollableTextViewController.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/ReviewsTableHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/SYFlatButton.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/ScanArrowContainer.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/SleepInfoHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/SparkleFeedDetectionHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/SparkleFeedParser.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/TagColorsView.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/TextViewHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/ToggleButton.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/TrashHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/UpdateButtonToolTipHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/UpdateProgressHelpView.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/UserConfigurableBranchTracking.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/UserNotificationHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/VersionTransformationHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/WelcomeWizard.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/WelcomeWizardScreen1.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/WelcomeWizardScreen1a.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/WelcomeWizardScreen1b.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/WelcomeWizardScreen2.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/WelcomeWizardScreen3.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/WelcomeWizardScreen4.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/WelcomeWizardScreen5.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/array.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/buffer.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/getBinaryMinimumOS.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/markdown.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/arm64/renderers.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/AccessibilityGroupingView.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/AdvancedScanHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/AdvancedScanOptionsController.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/AlertWindowController.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/AppDelegate.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/AppInfo+AppleSilicon.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/AppInfo.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/AppInfoPanelHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/AppInfoTableHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/AppKit+CoreCode.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/AppNameTableCellView.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/AppQuitHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/AppScanHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/AppUpdateHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/AppUpdateOperation.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/AppleSiliconMigrationAssistantController.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/AppstoreFixupHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/AutoUpdatesPanelHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/BackupHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/BundleArchitectureHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/CGIInfoHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/CLIHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/CaskHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/ConfigFile.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/ConfigurationPrefix.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/CoreLib.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/CustomBackgroundFrameView.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/DirectoryScanHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/DiscoverWebView.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/FilterPresetManager.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/Foundation+CoreCode.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/FullDiskAccessDragProxyView.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/HTTPDownloader.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/HTTPFileDownloader.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/HTTPRetryingDownloader.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/HTTPSecurePOST.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/HelperAIBPanelController.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/HelperFDAPanelController.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/ITProgressIndicator.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/IconHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/IgnoreHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/IgnoreUpdatePanelHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/IgnoredAppScanHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/IgnoredAppsWindowHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/InfoPlistHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/JMAppMovedHandler.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/JMApplicationDelegate.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/JMBindableMenu.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/JMCorrectTimer.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/JMCrashReporter.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/JMDocklessApplication.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/JMEditableBorderlessWindow.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/JMFontPopUpButton.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/JMHostInformation.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/JMLoginItemManager.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/JMPersistentCache.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/JMRatingWindowController.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/JMSPUSystemAuthorization.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/JMSUDiskImageUnarchiver.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/JMSUDiskImageUnarchiver2.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/JMSUFileManager.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/JMSUPipedUnarchiver.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/JMSUPlainInstaller.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/JMSUStandardVersionComparator.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/JMSUUnarchiver.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/JMSUUnarchiverNotifier.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/JMSUUnpipedUnarchiver.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/JMURLButton.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/JMValueTransformer.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/JMVisibilityManager.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/JMWKWebView.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/LaunchUpdaterHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/MUDotNetWebsiteHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/MacUpdater.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/MainWindow.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/ManualUpdateHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/MarkdownHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/NSData+LAMCompression.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/NSDate+RelativeDateAndTimeString.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/NSProgressIndicator+ObservedProgress.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/NSURL+FinderComments.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/NSURL+TagColors.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/NetworkCacheManager.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/ONOXMLDocument.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/OverlayHelpInfobuttonView.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/PlatinumSupportHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/Popover.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/PrivilegedInstallHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/ReleasenotesWebView.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/ResizingScrollableTextViewController.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/ReviewsTableHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/SYFlatButton.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/ScanArrowContainer.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/SleepInfoHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/SparkleFeedDetectionHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/SparkleFeedParser.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/TagColorsView.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/TextViewHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/ToggleButton.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/TrashHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/UpdateButtonToolTipHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/UpdateProgressHelpView.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/UserConfigurableBranchTracking.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/UserNotificationHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/VersionTransformationHelper.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/WelcomeWizard.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/WelcomeWizardScreen1.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/WelcomeWizardScreen1a.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/WelcomeWizardScreen1b.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/WelcomeWizardScreen2.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/WelcomeWizardScreen3.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/WelcomeWizardScreen4.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/WelcomeWizardScreen5.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/array.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/buffer.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/getBinaryMinimumOS.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/markdown.o
+/Users/julian/Library/Developer/Xcode/DerivedData/MacUpdater-bxoapmjdeylazufwqhwkdciskydj/Build/Intermediates.noindex/ArchiveIntermediates/MacUpdater/IntermediateBuildFilesPath/MacUpdater.build/Release/MacUpdater.build/Objects-normal/x86_64/renderers.o
+/Volumes
+/Volumes/
+/Volumes/%@ 
+/Volumes/%@/
+/Volumes/%@/Applications/
+/Volumes/Applications/
+/WrappedBundle
+/WrappedBundle/Info.plist
+/Wrapper/iTunesMetadata.plist
+/__MACOSX/
+/`h`
+/app_updates/index
+/bin/ls
+/cA`
+/components.xml
+/dev/disk
+/etc/
+/jars/
+/jxbrowser/
+/node_modules/
+/opt/
+/opt/chef-workstation/version-manifest.json
+/private
+/private/
+/private/tmp/%@.Sparkle.pid
+/releases
+/releases.atom
+/releases/
+/releases/latest
+/steamapps/common/
+/steamapps/downloading/
+/tmp/
+/usr/
+/usr/bin/codesign
+/usr/bin/curl
+/usr/bin/ditto
+/usr/bin/gktool
+/usr/bin/hdiutil
+/usr/bin/tar
+/usr/bin/tmutil
+/usr/bin/who
+/usr/bin/whoami
+/usr/lib/dyld
+/usr/lib/libSystem.B.dylib
+/usr/lib/libcompression.dylib
+/usr/lib/libobjc.A.dylib
+/usr/lib/libxml2.2.dylib
+/usr/lib/libz.1.dylib
+/usr/local/hidden/HiddenApp.app
+/usr/sbin/installer
+/var/
+/|iz
+~/.SynologyDrive/SynologyDrive.app/Contents/Resources/INFO
+~/Applications/
+~/Applications/Setapp
+~/Documents
+~/Library
+~/Library/
+~/Library/Application Support/App Store/updatejournal.plist
+~/Library/Application Support/BetterTouchTool/
+~/Library/Application Support/Box/Box Edit/Box Tools Custom Apps.app
+~/Library/Application Support/Cisco Spark/version.txt
+~/Library/Application Support/CrashPlan/conf/my.service.xml
+~/Library/Application Support/CrashPlan/vars.sh
+~/Library/Application Support/Cultured Code/Things Helper.app
+~/Library/Application Support/MacUpdater/NewDownloadBackups/
+~/Library/Application Support/MacUpdater/OldAppBackups/
+~/Library/Application Support/Paste Helper/Paste Helper.app
+~/Library/Application Support/StarLeaf/StarLeaf/
+~/Library/Application Support/Steam/Steam.AppBundle/Steam/Contents/MacOS/package/beta
+~/Library/Application Support/Steam/Steam.AppBundle/Steam/Contents/MacOS/package/steam_client_publicbeta_signed_osx
+~/Library/Application Support/Steam/Steam.AppBundle/Steam/Contents/MacOS/package/steam_client_publicbeta_signed_osx.manifest
+~/Library/Application Support/Steam/Steam.AppBundle/Steam/Contents/MacOS/package/steam_client_signed_osx
+~/Library/Application Support/Steam/Steam.AppBundle/Steam/Contents/MacOS/package/steam_client_signed_osx.manifest
+~/Library/Application Support/Things Sandbox Helper/Things Helper.app
+~/Library/Application Support/Things Sandbox Helper/ThingsMacSandboxHelper.app
+~/Library/Application Support/bliss/code/current-version
+~/Library/Application Support/com.bohemiancoding.sketch3/.license
+~/Library/Application Support/obsidian/
+~/Library/Application Support/tastytrade/desktop/latest-manifest.json
+~/Library/AutoMounterHelper/AutoMounterHelper.app
+~/Library/ColorPickers/
+~/Library/Degoo/
+~/Library/Dictionaries/
+~/Library/Group Containers/UBF8T346G9.Office/Licenses
+~/Library/Group Containers/UBF8T346G9.Office/O4kTOBJ0M5ITQxATLEJkQ40SNwQDNtQUOxATL1YUNxQUO2E0e
+~/Library/Group Containers/UBF8T346G9.Office/com.microsoft.O4kTOBJ0M5ITQxATLEJkQ40SNwQDNtQUOxATL1YUNxQUO2E0e.plist
+~/Library/Group Containers/UBF8T346G9.Office/com.microsoft.Office365.plist
+~/Library/Group Containers/UBF8T346G9.Office/com.microsoft.Office365V2.plist
+~/Library/Group Containers/UBF8T346G9.Office/com.microsoft.e0E2OUQxNUY1LTAxOUQtNDQwNS04QkJELTAxQTI5M0JBOTk4O.plist
+~/Library/Group Containers/UBF8T346G9.Office/e0E2OUQxNUY1LTAxOUQtNDQwNS04QkJELTAxQTI5M0JBOTk4O
+~/Library/Logs/DiagnosticReports/
+~/Library/PreferencePanes/Growl.prefPane/Contents/Resources/GrowlHelperApp.app
+~/Library/Preferences/%@.plist
+~/Library/Safari/Bookmarks.plist
+~/Library/Safari/CloudTabs.db
+~/Library/Services/

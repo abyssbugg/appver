@@ -134,6 +134,7 @@ enum AppcastParser {
         "http://www.sparkle-project.org/xml/sparkle/2008",  // Sparkle 2
         "http://www.andymatuschak.org/xml/sparkle/2008",    // Sparkle 1.x
         "http://www.andymatuschak.org/xml/sparkle/2006",    // very old legacy feeds
+        "http://www.andymatuschak.org/xml-namespaces/sparkle", // legacy: Rex and other real feeds
     ]
 
     static func isSparkleNamespace(_ uri: String?) -> Bool {
@@ -230,6 +231,8 @@ private final class Collector: NSObject, XMLParserDelegate {
         case itemPubDate
         case itemReleaseNotesLink
         case itemDescriptionHTML
+        case itemVersion
+        case itemShortVersionString
     }
 
     func finish() -> [SparkleAppcastItem] {
@@ -343,6 +346,21 @@ private final class Collector: NSObject, XMLParserDelegate {
         case (true, "criticalUpdate", _):
             item.criticalUpdate = true
             current = item
+        case (true, "version", _):
+            // Sparkle 2 feeds carry <sparkle:version> as an ELEMENT (Rex's
+            // appcast); the enclosure-attribute form is legacy. First wins —
+            // an attribute already set on the item is never overwritten.
+            if item.sparkleVersion == nil {
+                capture = .itemVersion
+                buffer = ""
+            }
+            current = item
+        case (true, "shortVersionString", _):
+            if item.shortVersionString == nil {
+                capture = .itemShortVersionString
+                buffer = ""
+            }
+            current = item
         case (true, "minimumSystemVersion", _):
             if item.itemMinimumSystem == nil {
                 capture = .itemMinimumSystem
@@ -436,6 +454,16 @@ private final class Collector: NSObject, XMLParserDelegate {
                     item.descriptionHTML = text  // as-given, deliberately untrimmed
                     current = item
                 }
+            case .itemVersion:
+                if var item = current, item.sparkleVersion == nil {
+                    item.sparkleVersion = text.trimmingCharacters(in: .whitespacesAndNewlines)
+                    current = item
+                }
+            case .itemShortVersionString:
+                if var item = current, item.shortVersionString == nil {
+                    item.shortVersionString = text.trimmingCharacters(in: .whitespacesAndNewlines)
+                    current = item
+                }
             }
         }
 
@@ -470,6 +498,10 @@ private final class Collector: NSObject, XMLParserDelegate {
             return elementName == "releaseNotesLink"
         case .itemDescriptionHTML:
             return elementName == "description" && isRSSPlain
+        case .itemVersion:
+            return elementName == "version"
+        case .itemShortVersionString:
+            return elementName == "shortVersionString"
         }
     }
 

@@ -92,6 +92,10 @@ public struct HelperLaunchdTemplate: Codable, Hashable, Sendable {
             "ProgramArguments": [programPath],
             "RunAtLoad": runAtLoad,
             "AssociatedBundleIdentifiers": associatedBundleIdentifiers,
+            // MachServices is what makes this a launchd Mach service (not a
+            // plain job) — without it the XPC listener the peer gate
+            // protects would never be registered.
+            "MachServices": [label: true],
         ]
     }
 

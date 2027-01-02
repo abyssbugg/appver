@@ -1,0 +1,5 @@
+// input: +[AppDelegate initialize]
+// procedure: {"status": "unknown", "error": {"code": "provider_unavailable", "category": "unavailable", "message": "Hopper became unreachable during procedure_address; its process exit was not observed. Request id 443. Restart the owned provider by calling close_binary, then open the target again and retry. close_binary preserves retained Evidence and Unknown history on this connection; export_evidence_bundle before ending the REA process if you need to resume later.", "retryable": false, "retry_class": "change_first", "remediation": {"action": "Restart the owned provider by calling close_binary, then open the target again and retry. close_binary preserves retained Evidence and Unknown history on this connection; export_evidence_bundle before ending the REA process if you need to resume later."}, "details": {"exit_code": null, "stage": "analysis", "provider_state": "unreachable", "retry_action": "restart_provider", "operation": "procedure_address", "request_id": 443}}}
+// evidence: ev_4793476ca52775c7baef10eaf1fd36683dd33240ffc470eb5d0d9869f26c93d6
+
+

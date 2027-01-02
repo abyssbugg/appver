@@ -1,0 +1,9 @@
+{"addresses":[
+"-[MacUpdater reinstallApp:delegate:]",
+"-[MacUpdater watchForExternalUpdateOfApp:installerApp:rescanSimilar:]",
+"-[MacUpdater _watchForExternalUpdateOfApp:installerApp:]",
+"-[AppDelegate menuReinstallApp:]",
+"+[LaunchUpdaterHelper _launchUpdaterAtURL:]",
+"+[LaunchUpdaterHelper launchUpdater:]",
+"+[LaunchUpdaterHelper isLaunchUpdaterApp:]"
+]}

@@ -18,6 +18,10 @@ public struct CodeSignatureInfo: Codable, Hashable, Sendable {
     public var isAdHoc: Bool
     public var isUnsigned: Bool
     public var error: String?
+    /// Leaf (first) signing-certificate validity window, if readable. `nil`
+    /// when the signature carried no readable certificate dates.
+    public var leafCertificateNotBefore: Date?
+    public var leafCertificateNotAfter: Date?
 
     public init(
         teamID: String? = nil,
@@ -26,7 +30,9 @@ public struct CodeSignatureInfo: Codable, Hashable, Sendable {
         isValid: Bool = false,
         isAdHoc: Bool = false,
         isUnsigned: Bool = true,
-        error: String? = nil
+        error: String? = nil,
+        leafCertificateNotBefore: Date? = nil,
+        leafCertificateNotAfter: Date? = nil
     ) {
         self.teamID = teamID
         self.identifier = identifier
@@ -35,6 +41,18 @@ public struct CodeSignatureInfo: Codable, Hashable, Sendable {
         self.isAdHoc = isAdHoc
         self.isUnsigned = isUnsigned
         self.error = error
+        self.leafCertificateNotBefore = leafCertificateNotBefore
+        self.leafCertificateNotAfter = leafCertificateNotAfter
+    }
+
+    public func isLeafCertificateExpired(asOf date: Date) -> Bool {
+        guard let notAfter = leafCertificateNotAfter else { return false }
+        return date > notAfter
+    }
+
+    public func isLeafCertificateNotYetValid(asOf date: Date) -> Bool {
+        guard let notBefore = leafCertificateNotBefore else { return false }
+        return date < notBefore
     }
 }
 
@@ -111,6 +129,24 @@ public struct CodeSignatureProbe: Sendable {
             isValid = false
             validityError = "validity check skipped (metadata-only probe)"
         }
+        // Leaf certificate dates are best-effort: any failure leaves the
+        // fields nil and never fails the probe. (The SDK has no combined
+        // "valid dates" key, so request the notBefore/notAfter OIDs.)
+        var leafCertificateNotBefore: Date?
+        var leafCertificateNotAfter: Date?
+        if infoStatus == errSecSuccess,
+           let certificates = info[kSecCodeInfoCertificates as String] as? [SecCertificate],
+           let leaf = certificates.first {
+            let keys: [CFString] = [
+                kSecOIDX509V1ValidityNotBefore, kSecOIDX509V1ValidityNotAfter
+            ]
+            if let values = SecCertificateCopyValues(leaf, keys as CFArray, nil) as? [String: Any] {
+                leafCertificateNotBefore = Self.certificateDate(
+                    in: values, forKey: kSecOIDX509V1ValidityNotBefore)
+                leafCertificateNotAfter = Self.certificateDate(
+                    in: values, forKey: kSecOIDX509V1ValidityNotAfter)
+            }
+        }
         let isUnsigned = infoStatus != errSecSuccess || identifier == nil
         var error: String?
         if infoStatus != errSecSuccess {
@@ -126,8 +162,19 @@ public struct CodeSignatureProbe: Sendable {
             isValid: isValid,
             isAdHoc: isAdHoc,
             isUnsigned: isUnsigned,
-            error: error
+            error: error,
+            leafCertificateNotBefore: leafCertificateNotBefore,
+            leafCertificateNotAfter: leafCertificateNotAfter
         )
+    }
+
+    /// Extracts a `Date` from a `SecCertificateCopyValues` entry keyed by OID.
+    private static func certificateDate(in values: [String: Any], forKey key: CFString) -> Date? {
+        guard let entry = values[key as String] as? [String: Any],
+              let date = entry[kSecPropertyKeyValue as String] as? Date else {
+            return nil
+        }
+        return date
     }
 
     private static func message(_ status: OSStatus) -> String {
@@ -141,6 +188,22 @@ public struct CodeSignatureProbe: Sendable {
 /// Verifies that a staged update bundle's signature identity matches the
 /// installed app it is about to replace. Pure decision over two probes.
 public enum CodeSignatureVerifier {
+    public enum ExpiryStatus: Equatable, Sendable {
+        case valid
+        case expired
+        case notYetValid
+        case unknown
+    }
+
+    public static func expiryStatus(_ info: CodeSignatureInfo, asOf date: Date) -> ExpiryStatus {
+        if info.isLeafCertificateExpired(asOf: date) { return .expired }
+        if info.isLeafCertificateNotYetValid(asOf: date) { return .notYetValid }
+        if info.leafCertificateNotBefore == nil && info.leafCertificateNotAfter == nil {
+            return .unknown
+        }
+        return .valid
+    }
+
     public enum Verdict: Equatable, Sendable {
         case match(detail: String)
         case mismatch(reason: String)

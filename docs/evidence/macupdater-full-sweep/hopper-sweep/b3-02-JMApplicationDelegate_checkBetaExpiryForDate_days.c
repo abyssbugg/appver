@@ -1,0 +1,5 @@
+// input: +[JMApplicationDelegate checkBetaExpiryForDate:days:]
+// procedure: {"status": "unknown", "error": {"code": "invalid_request", "category": "invalid_input", "message": "Hopper procedure_address failed (-32000, selector_not_found): Unknown Hopper address or name: +[JMApplicationDelegate checkBetaExpiryForDate:days:]", "retryable": false, "retry_class": "change_first", "remediation": {"action": "Choose an observed procedure name or entry address from the current Hopper document; search_procedures or list_procedures reports them. An inventory miss leaves the function's presence in the artifact unknown."}, "details": {"stage": "analysis", "provider_code": -32000, "diagnostic_type": "selector_not_found", "selector": {"value": "+[JMApplicationDelegate checkBetaExpiryForDate:days:]", "source": "unresolved"}, "operation": "procedure_address", "request_id": 220, "related_operations": ["search_procedures", "list_procedures"]}}}
+// evidence: ev_f5f37700be3491493dbdf629550b6018887736c238a7918c0f518ca41b532a3e
+
+

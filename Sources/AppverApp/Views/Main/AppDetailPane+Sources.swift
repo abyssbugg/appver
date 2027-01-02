@@ -128,6 +128,29 @@ extension AppDetailContent {
         return rows
     }
 
+    /// Sources that plausibly apply to this app but did NOT answer — shown
+    /// inline under the primary card (Updatest parity: e.g. Sparkle
+    /// "Unavailable — This app's update feed is unavailable."). Derived
+    /// from `allSourceRows`, so a source that answered as a candidate is
+    /// never duplicated here.
+    var unavailableSourceRows: [SourceRowModel] {
+        let answered: Set<String> = Set((row.check?.candidates ?? []).map { $0.source.rawValue })
+            .union(row.check?.resolved.map { [$0.source.rawValue] } ?? [])
+        return allSourceRows.filter { sourceRow in
+            guard sourceRow.value == "Unavailable" else { return false }
+            if sourceRow.id == "sparkle" {
+                return !answered.contains("sparkle")
+                    && (row.app.sparkleFeedURL != nil
+                        || FrameworkProbe.hasFramework("Sparkle.framework", inAppPath: row.app.path))
+            }
+            if sourceRow.id == "mas" { return row.app.isMacAppStore }
+            if sourceRow.id == "electron" { return row.isElectron }
+            if sourceRow.id == "github" { return false }
+            if sourceRow.id == "homebrew" { return appState.isInstalledViaHomebrew(row) }
+            return false
+        }
+    }
+
     var secondaryEntries: [UpdateInfo] {
         guard let resolved = row.check?.resolved else { return [] }
         var seen: Set<SourceKind> = [resolved.source]
@@ -377,6 +400,48 @@ extension AppDetailContent {
         .padding(14)
         .frame(maxWidth: .infinity, alignment: .leading)
         .background(RoundedRectangle(cornerRadius: 10, style: .continuous).fill(UpdatestTheme.cardBackground))
+    }
+
+    /// A source that applies to this app but did not answer (Updatest's
+    /// "Unavailable" rows): label, "Unavailable", and why — never a fake
+    /// version.
+    func unavailableSourceCard(_ sourceRow: SourceRowModel) -> some View {
+        VStack(alignment: .leading, spacing: 6) {
+            HStack(alignment: .firstTextBaseline, spacing: 6) {
+                Text(sourceRow.label)
+                    .font(.system(size: 13, weight: .medium))
+                    .foregroundStyle(UpdatestTheme.primaryText)
+                if let info = sourceRow.info {
+                    DetailInfoIcon(help: info)
+                }
+                Spacer(minLength: 8)
+                Text("Unavailable")
+                    .font(.system(size: 12))
+                    .foregroundStyle(UpdatestTheme.secondaryText)
+            }
+            Text(unavailableExplanation(for: sourceRow))
+                .font(.system(size: 12))
+                .foregroundStyle(UpdatestTheme.secondaryText)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .padding(14)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(RoundedRectangle(cornerRadius: 10, style: .continuous).fill(UpdatestTheme.cardBackground))
+    }
+
+    private func unavailableExplanation(for sourceRow: SourceRowModel) -> String {
+        switch sourceRow.id {
+        case "sparkle":
+            return "This app's update feed is unavailable. Updates are checked using other sources instead."
+        case "mas":
+            return "No App Store update found for this app right now."
+        case "electron":
+            return "Electron's built-in updater feed did not answer."
+        case "homebrew":
+            return "No Homebrew update found for this app right now."
+        default:
+            return "This source did not answer for this app."
+        }
     }
 
     var communityStatusCard: some View {

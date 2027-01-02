@@ -60,6 +60,7 @@ struct AdoptSection: View {
     @EnvironmentObject private var appState: AppState
     @State private var forceAdopt = false
     @State private var confirmForceAdopt = false
+    @State private var confirmMasUninstall = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
@@ -120,6 +121,29 @@ struct AdoptSection: View {
                             Text("Copied to the clipboard — run it in Terminal. Appver never executes brew.")
                                 .font(.system(size: 11))
                                 .foregroundStyle(.secondary)
+                        }
+                        // Second half: remove the lingering App Store copy,
+                        // only after the adopt command has run. Separate
+                        // destructive confirmation — never auto-staged.
+                        Button {
+                            confirmMasUninstall = true
+                        } label: {
+                            Label("Remove the App Store copy (mas uninstall)…", systemImage: "trash")
+                        }
+                        .help(
+                            "Stages `sudo mas uninstall <id>` — run it only after the adopt "
+                                + "command above has succeeded and the app still opens. "
+                                + "Appver never executes mas.")
+                        .alert(
+                            "Remove the App Store copy?",
+                            isPresented: $confirmMasUninstall
+                        ) {
+                            Button("Stage mas uninstall Command", role: .destructive) {
+                                Task { await appState.requestMasUninstall(row: row) }
+                            }
+                            Button("Cancel", role: .cancel) {}
+                        } message: {
+                            Text("This removes the Mac App Store install and receipt through mas. Run the adopt command first and confirm the app still opens. Appver only stages the command — you run it.")
                         }
                     }
                 }

@@ -19,6 +19,12 @@ import AppverCore
 
 extension AppState {
 
+    /// Records a live stage event for the in-flight install (from
+    /// InstallCoordinator.onStage). MainActor-isolated.
+    func setInstallProgress(_ event: StageFractions.Event?) {
+        installProgress = event
+    }
+
     enum InstallActionError: LocalizedError {
         /// The row has no newer verified claim right now — same refusal the
         /// CLI prints ("no newer claim to install — never installs from a
@@ -49,7 +55,26 @@ extension AppState {
         guard let check = row.check, check.verdict == "update", let update = check.resolved else {
             throw InstallActionError.notAnUpdate(name: row.app.name)
         }
-        let plan = try InstallPlanner().plan(app: row.app, update: update)
+        do {
+            let plan = try InstallPlanner().plan(app: row.app, update: update)
+            return try await runPlannedInstall(row: row, plan: plan)
+        } catch let error as InstallerError where { if case .sha256Missing = error { return true }; return false }() {
+            // UNVERIFIED (Updatest showUnverifiedUpdates, adapted): a claim
+            // with no SHA-256/EdDSA proof can stage — never swap — when the
+            // owner has opted in to seeing unverified updates. The planner's
+            // staging-only plan has no backup/swap steps by construction.
+            guard preferences.showUnverifiedUpdates else { throw error }
+            let plan = try InstallPlanner().planUnverified(app: row.app, update: update)
+            return try await runPlannedInstall(row: row, plan: plan)
+        }
+    }
+
+    /// Shared execute seam: runs one planned install (verified or
+    /// unverified-staging) through the coordinator and records the outcome.
+    /// The planner decides the shape; this only executes it.
+    private func runPlannedInstall(
+        row: AppRow, plan: InstallPlan
+    ) async throws -> InstallOutcome {
         let fm = FileManager.default
         let stagingRoot = appSupportDirectory.appendingPathComponent("staging", isDirectory: true)
         let backupsRoot = appSupportDirectory.appendingPathComponent("backups", isDirectory: true)
@@ -63,7 +88,10 @@ extension AppState {
             allowForceQuit: forceQuitRunningApps
         ).run(
             plan, stagingRoot: stagingRoot, backupsRoot: backupsRoot,
-            relaunchRequested: relaunchAfterInstall)
+            relaunchRequested: relaunchAfterInstall,
+            onStage: { [weak self] event in
+                Task { @MainActor in self?.setInstallProgress(event) }
+            })
         recordVerifiedInstall(outcome)
         return outcome
     }

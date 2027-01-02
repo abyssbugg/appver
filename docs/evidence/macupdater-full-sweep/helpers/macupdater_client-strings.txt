@@ -1,0 +1,5176 @@
+     28 __PAGEZERO
+     70 __TEXT
+     b0 __text
+     c0 __TEXT
+    100 __stubs
+    110 __TEXT
+    150 __objc_stubs
+    160 __TEXT
+    1a0 __objc_methlist
+    1b0 __TEXT
+    1f0 __objc_methname
+    200 __TEXT
+    240 __cstring
+    250 __TEXT
+    290 __objc_classname__TEXT
+    2e0 __objc_methtype
+    2f0 __TEXT
+    330 __const
+    340 __TEXT
+    380 __ustring
+    390 __TEXT
+    3d0 __gcc_except_tab__TEXT
+    420 __oslogstring
+    430 __TEXT
+    470 __unwind_info
+    480 __TEXT
+    4c0 __eh_frame
+    4d0 __TEXT
+    518 __DATA_CONST
+    558 __got
+    568 __DATA_CONST
+    5a8 __const
+    5b8 __DATA_CONST
+    5f8 __cfstring
+    608 __DATA_CONST
+    648 __objc_classlist__DATA_CONST
+    698 __objc_catlist
+    6a8 __DATA_CONST
+    6e8 __objc_protolist__DATA_CONST
+    738 __objc_imageinfo__DATA_CONST
+    788 __objc_intobj
+    798 __DATA_CONST
+    7d8 __objc_arraydata__DATA_CONST
+    828 __objc_arrayobj
+    838 __DATA_CONST
+    878 __objc_dictobj
+    888 __DATA_CONST
+    8d0 __DATA
+    910 __objc_const
+    920 __DATA
+    960 __objc_selrefs
+    970 __DATA
+    9b0 __objc_classrefs__DATA
+    a00 __objc_superrefs__DATA
+    a50 __objc_ivar
+    a60 __DATA
+    aa0 __objc_data
+    ab0 __DATA
+    af0 __data
+    b00 __DATA
+    b40 __bss
+    b50 __DATA
+    b90 __common
+    ba0 __DATA
+    be8 __LINKEDIT
+    cbc /usr/lib/dyld
+    d48 /usr/lib/libxml2.2.dylib
+    d80 /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+    de0 /usr/lib/libobjc.A.dylib
+    e18 /usr/lib/libSystem.B.dylib
+    e50 /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+    ea8 /System/Library/Frameworks/ApplicationServices.framework/Versions/A/ApplicationServices
+    f18 /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+    f80 /System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices
+    fe8 /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+   1040 /System/Library/Frameworks/Security.framework/Versions/A/Security
+   10a0 /System/Library/Frameworks/ServiceManagement.framework/Versions/A/ServiceManagement
+   1110 /System/Library/Frameworks/SystemConfiguration.framework/Versions/A/SystemConfiguration
+   1180 /System/Library/Frameworks/WebKit.framework/Versions/A/WebKit
+  10d5b T5+D
+  11876 @9	0
+  1278d CC9h
+  12d88 Hky8
+  12db4 Hky8
+  12ea2 @9?	
+  14b71 1@xh!
+  1ac7f y?#(k
+  1acb7 y@cC
+  1e1df 4t*@
+  1e317 4t*@
+  1e357 4t*@
+  1eb6b 4t"@
+  27f30 +ih8J	
+  289c5 a@9(
+  289e9 a@9H
+  319d0 +ih8J	
+  38ab5 j68(
+  39d23 7@cC
+  41257 47{5x
+  413bf 4@cC
+  43cb5 !NzD
+  44006 N)_	
+  44121 3m)i
+  4413d 3-)k
+  4422a Iz		
+  4429b q )Ez
+  4449d !NzN
+  4461d )Bz`(Bz
+  446cb q *Cz
+  44ccb q (Dz
+  44d4f q )Fz
+  44d8e Iz		
+  44d96 IzI	
+  44e3a 	*_s
+  55334 CGColor
+  5533c CGImageForProposedRect:context:hints:
+  55362 T@"NSColor",R,N
+  55372 HTMLDocumentWithData:error:
+  5538e T@"NSMutableCharacterSet",R,D,N
+  553ae JSONArray
+  553b8 T@"NSSet",R,D,N
+  553c8 JSONDictionary
+  553d7 T@"NSString",&,N,V_localRTFName
+  553f7 JSONObjectWithData:options:error:
+  55419 T@"NSString",&,V_filesystemName
+  55439 PrintableOptionsForExecutable:
+  55458 T@"NSString",C,N,V_rawXMLString
+  55478 SHA1
+  5547d T@"NSTextField",W,N,V_sorryText
+  5549d T#,R
+  554a2 T@"NSURL",R,D,N
+  554b2 T@"<MeddleDelegate>",W,N,V_delegate
+  554d6 TB,R,N,GisBlank
+  554e6 T@"ConfigFileEntry",R,V_configFileEntry
+  5550e TB,R,V_has64Bit
+  5551e T@"JMPersistentCache",R,N
+  55538 TB,V_didFinishInitialNavigation
+  55558 T@"MUCLIAppProxy",R,N
+  5556e XMLData
+  55576 T@"NSArray",&,D,N
+  55588 _clearDebugBits
+  55598 T@"NSArray",&,N,Vcandidates
+  555b4 _debugBitString
+  555c4 T@"NSArray",R,D,N
+  555d6 _feedbackButton
+  555e6 T@"NSButton",W,N,V_feedbackButton
+  55608 _formattedPrice
+  55618 T@"NSButton",W,N,V_notsureButton
+  55639 _hardware_token
+  55649 T@"NSButton",W,N,V_rateappstoreButton
+  5566f _introTextField
+  5567f T@"NSCharacterSet",R,D,N
+  55698 _isFromAppStore
+  556a8 T@"NSData",R
+  556b5 _scrollToAnchor
+  556c5 T@"NSDate",&,N
+  556d4 _stringEncoding
+  556e4 T@"NSDate",&,V_installedReleaseDate
+  55708 _updateInfoCask
+  55718 T@"NSDate",&,V_scanDate
+  55730 appInfo
+  55738 T@"NSDate",R
+  55745 applyModifiers:
+  55755 T@"NSDateFormatter",&,N,V_dateFormatter
+  5577d arrayWithArray:
+  5578d T@"NSDictionary",C
+  557a0 attributedTitle
+  557b0 T@"NSDictionary",R
+  557c3 baseBid
+  557cb T@"NSImage",&,D,N
+  557dd checkMASReceipt
+  557ed T@"NSImage",R,D,N
+  557ff colorWithCalibratedWhite:alpha:
+  5581f T@"NSMutableArray",&,N,V_itemsArray
+  55843 commonSuffixWithString:options:
+  55863 T@"NSMutableArray",&,N,Vobservers
+  55885 completionBlock
+  55895 T@"NSMutableData",R,D,N
+  558ad configFileEntry
+  558bd T@"NSMutableDictionary",&,N,V_defaultNamespaces
+  558ed containsRegexp:
+  558fd T@"NSMutableDictionary",&,V_dbCache
+  55921 customSupportRequestPreferences
+  55941 T@"NSMutableDictionary",R,D,N
+  5595f dateFromString:
+  5596f T@"NSMutableSet",R,D,N
+  55986 dealloc
+  5598e T@"NSMutableURLRequest",R,D,N
+  559ac descriptorWithBundleIdentifier:
+  559cc T@"NSNumber",&,N,V_internal_status
+  559ef deskURL
+  559f7 T@"NSNumber",&,N,Vindex
+  55a0f didUseAdminTool
+  55a1f T@"NSNumber",&,V_averageUserRatingForCurrentVersion
+  55a53 encoded
+  55a5b T@"NSNumber",&,V_dropReason
+  55a77 escaped
+  55a7f T@"NSNumber",&,V_userRatingCount
+  55aa0 fileAliasTarget
+  55ab0 T@"NSNumber",C,N,V_numberValue
+  55acf fileIsDirectory
+  55adf T@"NSNumber",R,V_downloadSize
+  55afd fileURL
+  55b05 T@"NSOrderedSet",R,D,N
+  55b1c forceLibreOfficeEnglishLanguage
+  55b3c T@"NSProgress",R,N,V_progress
+  55b5a getPixel:atX:y:
+  55b6a T@"NSString",&,D,N
+  55b7d growlInstallURL
+  55b8d T@"NSString",&,N,V_bundleVersion
+  55bae handleAppReopen
+  55bbe T@"NSString",&,N,V_downloadSignatureDSA
+  55be6 informativeText
+  55bf6 T@"NSString",&,N,V_escapedTargetURL
+  55c1a initWithKey:ascending:selector:
+  55c3a T@"NSString",&,N,V_fileURL
+  55c55 initWithString:
+  55c65 T@"NSString",&,N,V_localHTMLName
+  55c86 invoke:
+  55c8e T@"NSString",&,N,V_path
+  55ca6 isBlank
+  55cae T@"NSString",&,N,V_purchaseEmail
+  55ccf isProxy
+  55cd7 T@"NSString",&,N,V_releaseNotesLink
+  55cfb isShown
+  55d03 T@"NSString",&,N,V_resourceURL
+  55d22 isWriteablePath
+  55d32 T@"NSString",&,N,V_shortVersionString
+  55d58 keyCode
+  55d60 T@"NSString",&,N,V_versionToCompare
+  55d84 license
+  55d8c T@"NSString",&,N,Vregex
+  55da4 mapped:
+  55dac T@"NSString",&,N,VtoChomp
+  55dc6 minSize
+  55dce T@"NSString",&,V_baseBid
+  55de7 notsureClicked:
+  55df7 T@"NSString",&,V_bundleVersion
+  55e16 numberWithBool:
+  55e26 T@"NSString",&,V_caskfileContents
+  55e48 onScanDidFinish
+  55e58 T@"NSString",&,V_distinguishableVersion
+  55e80 pointerAtIndex:
+  55e90 T@"NSString",&,V_downloadURL
+  55ead protectionSpace
+  55ebd T@"NSString",&,V_humanReadableCopyright
+  55ee5 purchaseEnabled
+  55ef5 T@"NSString",&,V_minimumOsVersion
+  55f17 readFileHeader:
+  55f27 T@"NSString",&,V_newestFilesystemName
+  55f4d reduce:
+  55f55 T@"NSString",&,V_pubDate
+  55f6e removeObserver:
+  55f7e T@"NSString",&,V_recoveredShortVersionString
+  55fab request
+  55fb3 T@"NSString",&,V_releaseNotesLink
+  55fd5 rightMouseDown:
+  55fe5 T@"NSString",&,V_sellerUrl
+  56000 samplesPerPixel
+  56010 T@"NSString",&,V_svs
+  56029 T@"NSString",&,V_trackViewUrl
+  56047 setActionBlock:
+  56057 T@"NSString",?,R,C
+  5606a setAwesomeText:
+  5607a T@"NSString",C,N,V_namespace
+  56097 setBorderWidth:
+  560a7 T@"NSString",C,N,V_tag
+  560be setCaskfileURL:
+  560ce T@"NSString",R
+  560dd setDefaultDict:
+  560ed T@"NSString",R,C,N
+  56100 setDownloadURL:
+  56110 T@"NSString",R,N
+  56121 setHideMASApps:
+  56131 T@"NSTextField",W,N,V_feedbackTextField
+  56159 setMaxConcurrentOperationCount:
+  56179 T@"NSTextFieldCell",W,N,V_awesomeText
+  5619f setMenubarIcon:
+  561af T@"NSURL",&,V_URL
+  561c1 setNextKeyView:
+  561d1 T@"NSURLRequest",R,D,N
+  561e8 setNumberStyle:
+  561f8 T@"NSView",W,N,V_happyView
+  56213 setOnUpdateDidStartUpdatingApp:
+  56233 T@"NetworkCacheManager",R,N
+  5624f setResourceURL:
+  5625f T@"ONOXMLDocument",W,N,V_document
+  56281 setStored_lsad:
+  56291 T@"ONOXMLElement",&,N,V_parent
+  562b0 setSvs:
+  562b8 T@"ONOXMLElement",&,N,V_rootElement
+  562dc setURL:
+  562e4 T@"SparkleFeedItem",&,N,V_newestItemForCurrentOS
+  56315 setXmlDocument:
+  56325 T@"UpdateInfoDB",&,V_updateInfoDB
+  56347 shortDateString
+  56357 T@"UpdateInfoSparkle",&,V_updateInfoSparkle
+  56383 shouldReinstall
+  56393 T@"VersionNumber",&,V_installedVersion
+  563ba splitAfterNull:
+  563ca T@,&,D,N
+  563d3 stringByAppendingPathComponent:
+  563f3 T@,&,N,V_globalEventMonitor
+  5640f stringByResolvingSymlinksInPath
+  5642f T@,&,V_target
+  5643d stringUsingDateStyle:timeStyle:
+  5645d T@,R,D,N
+  56466 suppDir
+  5646e T@?,C,N,V_clickBlock
+  56487 T@?,C,N,V_completionBlock
+  564a5 T@?,C,N,VonScanDidBegin
+  564bd titlecaseString
+  564cd T@?,C,N,VonScanDidPrepare
+  564e7 toolTip
+  564ef T@?,C,N,VonScanDidStopScanningApp
+  56511 userRatingCount
+  56521 T@?,C,N,VonUpdateDidStartUpdatingApp
+  56546 version
+  5654e T@?,C,N,VonUpdateDidUpdateAppToPercent
+  56575 .cxx_destruct
+  56583 T@"NSButton",W,N,V_notnowButton
+  565a3 CSS:
+  565a8 T@"NSMenu",&,N,V_statusItemMenu
+  565c8 HTMLDocumentWithString:encoding:error:
+  565ef T@"NSNumber",&,V_duplicateCount
+  5660f JSONData
+  56618 T@"NSString",&,N,V_downloadSize
+  56638 JSONObject
+  56643 T@"NSString",&,N,V_releaseNotes
+  56663 ParseArguments:count:error:
+  5667f T@"NSString",&,V_formattedPrice
+  5669f ReaderForInfoFileAtPath:error:
+  566be T@"NSTextField",W,N,V_introText
+  566de SHA256
+  566e5 T@"NSURL",C,D,N
+  566f5 T@"<AppUpdateOperationDelegate>",W,N,V_delegate
+  56725 T@?,C,N,V_block
+  56735 T@"AppInfo",R,N,V_appInfo
+  5674f TB,R,V_has32Bit
+  5675f T@"ConfigFileEntry",R,V_originalConfigFileEntry
+  5678f TB,R,V_hasIntel
+  5679f T@"JMRatingWindowController",&,N,V_ratingWindowController
+  567dd T@"Meddle",R,N
+  567f0 T@"NSArray",&,N,V_pathToSelectAppsToUpdate
+  5681b _cursor
+  56823 T@"NSArray",C,D,N
+  56835 _duplicateCount
+  56845 T@"NSArray",R,V_duplicateInstallations
+  5686c _filesystemName
+  5687c T@"NSButton",W,N,V_happyButton
+  5689b _formatterBlock
+  568ab T@"NSButton",W,N,V_problemButton
+  568cc _hasARM
+  568d4 T@"NSButton",W,N,V_ratemacupdateButton
+  568fb _isDiscontinued
+  5690b T@"NSData",D,N
+  5691a _parent
+  56922 T@"NSData",R,D,N
+  56933 _statusItemMenu
+  56943 T@"NSDate",&,V_date
+  56957 _target
+  5695f T@"NSDate",&,V_newestReleaseDate
+  56980 allKeys
+  56988 T@"NSDate",C,N,V_dateValue
+  569a3 appName
+  569ab T@"NSDate",R,D,N
+  569bc arrayByInsertingObject:atIndex:
+  569dc T@"NSDictionary",&,N,V_attributes
+  569fe associatedValue
+  56a0e T@"NSDictionary",C,D,N
+  56a25 base64EncodedStringWithOptions:
+  56a45 T@"NSDictionary",R,D,N
+  56a5c bundleWithPath:
+  56a6c T@"NSImage",R
+  56a7a cleaned
+  56a82 T@"NSLock",&,N,V_lock
+  56a98 commonPrefixWithString:options:
+  56ab8 T@"NSMutableArray",&,N,VallAppInfos
+  56adc comparisonValue
+  56aec T@"NSMutableArray",R,D,N
+  56b05 componentsFromLocaleIdentifier:
+  56b25 T@"NSMutableDictionary",&,N,V_cache
+  56b49 containsObject:
+  56b59 T@"NSMutableDictionary",&,V_caskCache
+  56b7f containsString:
+  56b8f T@"NSMutableDictionary",&,V_feedCache
+  56bb5 dataWithLength:
+  56bc5 T@"NSMutableOrderedSet",R,D,N
+  56be3 dbCache
+  56beb T@"NSMutableString",R,N
+  56c03 descriptionLong
+  56c13 T@"NSNumber",&,N
+  56c24 deskDir
+  56c2c T@"NSNumber",&,N,V_zoomFactor
+  56c4a didFixupVersion
+  56c5a T@"NSNumber",&,V_averageUserRating
+  56c7d enabled
+  56c85 T@"NSNumber",&,V_downloadSize
+  56ca3 enumerateElementsWithCSS:block:
+  56cc3 T@"NSNumber",&,V_fileSizeBytes
+  56ce2 feedURL
+  56cea T@"NSNumber",&,V_userRatingCountForCurrentVersion
+  56d1c fileChecksumSHA
+  56d2c T@"NSNumber",R,C,N
+  56d3f fileLabelColors
+  56d4f T@"NSNumberFormatter",&,N,V_numberFormatter
+  56d7b filter:
+  56d83 T@"NSPopover",&,N,V_statusItemPopover
+  56da9 forceReplaceMASWithNonMASUpdate
+  56dc9 T@"NSStatusItem",&,N,V_statusItem
+  56deb getReturnValue:
+  56dfb T@"NSString",&,N
+  56e0c guessArchitectureForExecutable:
+  56e2c T@"NSString",&,N,V_debugLog
+  56e48 immutableObject
+  56e58 T@"NSString",&,N,V_downloadURL
+  56e77 initUpdateCheck
+  56e87 T@"NSString",&,N,V_feedURL
+  56ea2 initWithLength:
+  56eb2 T@"NSString",&,N,V_hardware_token
+  56ed4 internal_status
+  56ee4 T@"NSString",&,N,V_minimumSystemVersion
+  56f0c isAtEnd
+  56f14 T@"NSString",&,N,V_pubDate
+  56f2f isIntegerNumber
+  56f3f T@"NSString",&,N,V_purchaseLicense
+  56f62 isRunningTranslocatedOrReadonly
+  56f82 T@"NSString",&,N,V_remoteHTMLURL
+  56fa3 isValid
+  56fab T@"NSString",&,N,V_scrollToAnchor
+  56fcd joined:
+  56fd5 T@"NSString",&,N,V_targetURL
+  56ff2 launchesAtLogin
+  57002 T@"NSString",&,N,Vdelimiter
+  5701e lowercaseString
+  5702e T@"NSString",&,N,Vsubstitute
+  5704b meddleDidRefresh:email:license:
+  5706b T@"NSString",&,N,VtoReplace
+  57087 nextDay
+  5708f T@"NSString",&,V_bundleIdentifier
+  570b1 numberFormatter
+  570c1 T@"NSString",&,V_bv
+  570d5 numberWithLong:
+  570e5 T@"NSString",&,V_caskfileURL
+  57102 originalRequest
+  57112 T@"NSString",&,V_downloadSignatureDSA
+  57138 previousSibling
+  57148 T@"NSString",&,V_getInfoString
+  57167 pubDate
+  5716f T@"NSString",&,V_ignoreLine
+  5718b purchaseLicense
+  5719b T@"NSString",&,V_minimumSystemVersion
+  571c1 readInt
+  571c9 T@"NSString",&,V_originalBundleIdentifier
+  571f3 release
+  571fb T@"NSString",&,V_recoveredBundleVersion
+  57223 representations
+  57233 T@"NSString",&,V_releaseNotes
+  57251 requestWithURL:
+  57261 T@"NSString",&,V_sellerName
+  5727d runAsTaskWithTerminationStatus:
+  5729d T@"NSString",&,V_shortVersionString
+  572c1 seekToEndOfFile
+  572d1 T@"NSString",&,V_trackName
+  572f0 T@"NSString",&,V_versionTokenForCache
+  57316 setAllAppInfos:
+  57326 T@"NSString",C,D,N
+  57339 setBorderColor:
+  57349 T@"NSString",C,N,V_stringValue
+  57368 setCachePolicy:
+  57378 T@"NSString",C,N,V_version
+  57393 setDay:
+  5739b T@"NSString",R,C
+  573ac setDoubleValue:
+  573bc T@"NSString",R,D,N
+  573cf setHappyButton:
+  573df T@"NSString",R,V_updateExplanation
+  57402 setInitialView:
+  57412 T@"NSTextField",W,N,V_introTextField
+  57437 setMenuTooltip:
+  57447 T@"NSTimer",&,V_timer
+  5745d setMessageText:
+  5746d T@"NSURL",R,V_downloadURL
+  57487 setNextSibling:
+  57497 T@"NSView",W,N,V_angryView
+  574b2 setNumberValue:
+  574c2 T@"NSView",W,N,V_initialView
+  574df setRecoveredShortVersionString:
+  574ff T@"ONOXMLDocument",&,N,V_document
+  57521 setRootElement:
+  57531 T@"ONOXMLElement",&,N,V_nextSibling
+  57555 setStringValue:
+  57565 T@"ONOXMLElement",&,N,V_previousSibling
+  5758d setTag:
+  57595 T@"SparkleFeedItem",&,N,V_newestItemForAnyOS
+  575c2 setUpdateCheck:
+  575d2 T@"UpdateInfoCask",&,V_updateInfoCask
+  575f8 sharedWorkspace
+  57608 T@"UpdateInfoMAS",&,V_updateInfoMAS
+  5762c shortTimeString
+  5763c T@"UserNotificationHelper",R,N
+  5765b splitAfterFull:
+  5766b T@"VersionNumber",&,V_newestVersion
+  5768f startAnimation:
+  5769f T@,&,N,V_activeSpaceChangeObserver
+  576c2 stringByRemovingPercentEncoding
+  576e2 T@,&,N,V_localEventMonitor
+  576fd stringFromDate:
+  5770d T@,C,D,N
+  57716 strippedOfWhitespaceAndNewlines
+  57736 T@?,C,D,N
+  57740 suppURL
+  57748 T@?,C,N,V_closeBlock
+  5775d systemStatusBar
+  5776d T@?,C,N,V_formatterBlock
+  57786 templateSetting
+  57796 T@?,C,N,VonScanDidFinish
+  577af toChomp
+  577b7 T@?,C,N,VonScanDidStartScanningApp
+  577da uppercaseString
+  577ea T@?,C,N,VonScanFailedToStart
+  57807 validateEditing
+  57817 T@?,C,N,VonUpdateDidStopUpdatingAppWithError
+  57844 xmlNode
+  5784c T@?,C,V_dropBlock
+  5785e T@?,C,V_timerBlock
+  57874 TB,N
+  57879 TB,N,V__debugOptionLogPopover
+  57897 TB,N,V_disableScrolling
+  578af TB,N,V_forceLibreOfficeEnglishLanguage
+  578d6 TB,N,V_forceMajorVersionUpdate
+  578f5 TB,N,V_forcePreferredLanguage
+  57913 TB,N,V_forceQuitRunningApps
+  5792f TB,N,V_forceReplaceMASWithNonMASUpdate
+  57956 TB,N,V_hideMASApps
+  57969 TB,N,V_hideUnsupportedApps
+  57984 TB,N,V_hideUpToDateApps
+  5799c TB,N,V_isCurrentlyHighlighted
+  579ba TB,N,V_json
+  579c6 TB,N,V_openOnlyClicksInBrowser
+  579e5 TB,N,V_purchaseEnabled
+  579fc TB,N,V_quiet
+  57a09 TB,N,V_selectModifiedApps
+  57a23 TB,N,V_selectOutdatedApps
+  57a3d TB,N,V_updateAnyApps
+  57a52 TB,R
+  57a57 TB,R,D,N
+  57a60 TB,R,N
+  57a67 TB,R,N,V_didChangePath
+  57a7e TB,R,N,V_didInstallPKG
+  57a95 TB,R,N,V_didUseAdminTool
+  57aae TB,R,N,V_isDiscontinued
+  57ac6 TB,R,N,V_isInteractive
+  57add TB,R,N,V_shouldReinstall
+  57af6 TB,R,V_couldBePaidUpgrade
+  57b10 TB,R,V_hasARM
+  57b1e TB,R,V_hasHomepage
+  57b31 TB,R,V_hasIgnoredUpdate
+  57b49 TB,R,V_hasInstallerOrPKG
+  57b62 TB,R,V_isEligibleForAutoUpdate
+  57b81 TB,R,V_isFromAppStore
+  57b97 TB,V_appIsWaitingForInstaller
+  57bb5 TB,V_didFixupBundleID
+  57bcb TB,V_didFixupVersion
+  57be0 TB,V_enabled
+  57bed TB,V_haveNoVersionInformation
+  57c0b TB,V_isMislabedVersion
+  57c22 TB,V_supportedForUpdating
+  57c3c TC,D,N
+  57c43 TC,N,V_purchaseActivated
+  57c5c TC,N,V_templateSetting
+  57c73 TC,R
+  57c78 TC,V_hasUpdate
+  57c87 TC,V_softwareType
+  57c99 TC,V_updateInfoSource
+  57caf TI,N,V__debugBits
+  57cc1 TIFFRepresentation
+  57cd4 TQ,N,V_cursor
+  57ce2 TQ,N,V_lineNumber
+  57cf4 TQ,N,V_stringEncoding
+  57d0a TQ,R
+  57d0f TQ,R,D,N
+  57d18 TS,R,D,N
+  57d21 T^{_xmlDoc=^vi*^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlDoc}ii^{_xmlDtd}^{_xmlDtd}^{_xmlNs}**^v^v*i^{_xmlDict}^vii},N,V_xmlDocument
+  57db9 T^{_xmlNode=^vi*^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlDoc}^{_xmlNs}*^{_xmlAttr}^{_xmlNs}^vSS},N,V_xmlNode
+  57e3a T^{_xmlXPathObject=i^{_xmlNodeSet}id*^vi^vi},N,V_xmlXPath
+  57e74 Td,R,N
+  57e7b Tf,D,N
+  57e82 Ti,N,Vtype
+  57e8d Ti,R,D,N
+  57e96 Ti,R,V_updateType
+  57ea8 Tq,D,N
+  57eaf Tq,N,V_comparisonValue
+  57ec6 Tq,N,V_minimumUsagesForRating
+  57ee4 Tq,R,D,N
+  57eed T{_NSRange=QQ},R,D,N
+  57f02 URLByAppendingPathComponent:
+  57f1f URLForApplicationWithBundleIdentifier:
+  57f46 URLForKey:
+  57f51 URLForResource:withExtension:
+  57f6f URLQueryAllowedCharacterSet
+  57f8b URLSession:dataTask:didReceiveData:
+  57faf URLSession:didBecomeInvalidWithError:
+  57fd5 URLSession:didReceiveChallenge:completionHandler:
+  58007 URLSession:task:didCompleteWithError:
+  5802d URLSessionDidFinishEventsForBackgroundURLSession:
+  5805f URLWithHost:path:query:
+  58077 URLWithHost:path:query:user:password:fragment:scheme:port:
+  580b2 URLWithString:
+  580c1 URLsForDirectory:inDomains:
+  580dd UTF8String
+  580e8 UUID
+  580ed XMLDocumentWithData:error:
+  58108 XMLDocumentWithString:encoding:error:
+  5812e XPath:
+  58135 _URL
+  5813a __debugBits
+  58146 __debugOptionLogPopover
+  5815e _activeSpaceChangeObserver
+  58179 _addArrayContents:toArray:
+  58194 _addDebugLog:
+  581a2 _addDiskToList:number:name:detail:
+  581c5 _angryView
+  581d0 _appInfo
+  581d9 _appIsWaitingForInstaller
+  581f3 _attributes
+  581ff _authenticateEmail:license:completion:
+  58226 _averageUserRating
+  58239 _averageUserRatingForCurrentVersion
+  5825d _awesomeText
+  5826a _awsServer
+  58275 _baseBid
+  5827e _block
+  58285 _bundleIdentifier
+  58297 _bundleVersion
+  582a6 _cache
+  582ad _caskCache
+  582b8 _caskfileContents
+  582ca _caskfileURL
+  582d7 _clickBlock
+  582e3 _closeBlock
+  582ef _compareVersion:toVersion:
+  5830a _comparisonValue
+  5831b _completionBlock
+  5832c _configFileEntry
+  5833d _couldBePaidUpgrade
+  58351 _date
+  58357 _dateFormatter
+  58366 _dateValue
+  58371 _dbCache
+  5837a _debugBits
+  58385 _debugLog
+  5838f _debugOptionLogPopover
+  583a6 _defaultNamespaces
+  583b9 _delegate
+  583c3 _didChangePath
+  583d2 _didFinishInitialNavigation
+  583ee _didFixupBundleID
+  58400 _didFixupVersion
+  58411 _didInstallPKG
+  58420 _didUseAdminTool
+  58431 _disableScrolling
+  58443 _distinguishableVersion
+  5845b _dockIcon
+  58465 _dockIconIsCurrentlyVisible
+  58481 _document
+  5848b _downloadSignatureDSA
+  584a1 _downloadSize
+  584af _downloadURL
+  584bc _dropBlock
+  584c7 _dropReason
+  584d3 _duplicateInstallations
+  584eb _enabled
+  584f4 _escapedTargetURL
+  58506 _feedCache
+  58511 _feedURL
+  5851a _feedbackTextField
+  5852d _fileSizeBytes
+  5853c _fileURL
+  58545 _forceLibreOfficeEnglishLanguage
+  58566 _forceMajorVersionUpdate
+  5857f _forcePreferredLanguage
+  58597 _forceQuitRunningApps
+  585ad _forceReplaceMASWithNonMASUpdate
+  585ce _getDebugBit:
+  585dc _getInfoString
+  585eb _getMatchingVersionDict:
+  58604 _globalEventMonitor
+  58618 _happyButton
+  58625 _happyView
+  58630 _has32Bit
+  5863a _has64Bit
+  58644 _hasHomepage
+  58651 _hasIgnoredUpdate
+  58663 _hasInstallerOrPKG
+  58676 _hasIntel
+  58680 _hasUpdate
+  5868b _haveNoVersionInformation
+  586a5 _hideMASApps
+  586b2 _hideUnsupportedApps
+  586c7 _hideUpToDateApps
+  586d9 _humanReadableCopyright
+  586f1 _ignoreLine
+  586fd _initialView
+  5870a _installedReleaseDate
+  58720 _installedVersion
+  58732 _internal_status
+  58743 _introText
+  5874e _isCurrentlyHighlighted
+  58766 _isEligibleForAutoUpdate
+  5877f _isInteractive
+  5878e _isMU1License:
+  5879d _isMU2License:
+  587ac _isMU3License:
+  587bb _isMislabedVersion
+  587ce _isValidEmailAddress:
+  587e4 _itemsArray
+  587f0 _json
+  587f6 _lineNumber
+  58802 _localEventMonitor
+  58815 _localHTMLName
+  58824 _localRTFName
+  58832 _lock
+  58838 _menubarIcon
+  58845 _minimumOsVersion
+  58857 _minimumSystemVersion
+  5886d _minimumUsagesForRating
+  58885 _namespace
+  58890 _newestFilesystemName
+  588a6 _newestItemForAnyOS
+  588ba _newestItemForCurrentOS
+  588d2 _newestReleaseDate
+  588e5 _newestVersion
+  588f4 _nextSibling
+  58901 _notnowButton
+  5890f _notsureButton
+  5891e _numberFormatter
+  5892f _numberValue
+  5893c _openOnlyClicksInBrowser
+  58955 _originalBundleIdentifier
+  5896f _originalConfigFileEntry
+  58988 _path
+  5898e _pathToSelectAppsToUpdate
+  589a8 _previousSibling
+  589b9 _problemButton
+  589c8 _progress
+  589d2 _properIconForFile:
+  589e6 _pubDate
+  589ef _purchaseActivated
+  58a02 _purchaseEmail
+  58a11 _purchaseEnabled
+  58a22 _purchaseLicense
+  58a33 _quiet
+  58a3a _rateappstoreButton
+  58a4e _ratemacupdateButton
+  58a63 _ratingWindowController
+  58a7b _rawXMLString
+  58a89 _recoveredBundleVersion
+  58aa1 _recoveredShortVersionString
+  58abe _redisplay
+  58ac9 _releaseNotes
+  58ad7 _releaseNotesLink
+  58ae9 _remoteHTMLURL
+  58af8 _replaceVersionInString:version:
+  58b19 _resourceURL
+  58b26 _rootElement
+  58b33 _runningAppsInTarget:
+  58b49 _scanDate
+  58b53 _selectModifiedApps
+  58b67 _selectOutdatedApps
+  58b7b _sellerName
+  58b87 _sellerUrl
+  58b92 _setDebugBit:
+  58ba0 _shortVersionString
+  58bb4 _shotfileDictToPrettyJSON:
+  58bcf _shouldReinstall
+  58be0 _showOrHideDockIcon
+  58bf4 _softwareType
+  58c02 _sorryText
+  58c0d _statusItem
+  58c19 _statusItemPopover
+  58c2c _stringValue
+  58c39 _supportedForUpdating
+  58c4f _svs
+  58c54 _tag
+  58c59 _targetURL
+  58c64 _templateSetting
+  58c75 _terminateOrForceTerminate:
+  58c91 _testURLString
+  58ca0 _timer
+  58ca7 _timerBlock
+  58cb3 _trackName
+  58cbe _trackViewUrl
+  58ccc _transform:
+  58cd8 _updateAnyApps
+  58ce7 _updateExplanation
+  58cfa _updateInfoDB
+  58d08 _updateInfoMAS
+  58d17 _updateInfoSource
+  58d29 _updateInfoSparkle
+  58d3c _updateType
+  58d48 _userRatingCount
+  58d59 _userRatingCountForCurrentVersion
+  58d7b _version
+  58d84 _versionToCompare
+  58d96 _versionTokenForCache
+  58dac _visibilityOption
+  58dbe _visibilitySetting
+  58dd1 _windowIsOpen
+  58ddf _xmlDocument
+  58dec _xmlNode
+  58df5 _xmlXPath
+  58dff _zoomFactor
+  58e0b abortModal
+  58e16 absoluteString
+  58e25 accessoryView
+  58e33 actionBlock
+  58e3f activateEmail:license:completion:
+  58e61 activateIgnoringOtherApps:
+  58e7c activeSpaceChangeObserver
+  58e96 add:
+  58e9b addAttribute:value:range:
+  58eb5 addBasicAuthentication:password:
+  58ed6 addButtonWithTitle:
+  58eea addCharactersInString:
+  58f01 addEntriesFromDictionary:
+  58f1b addEntriesFromDictionaryWithoutOverwritingWithEmptyStrings:
+  58f57 addGlobalMonitorForEventsMatchingMask:handler:
+  58f86 addIndex:
+  58f90 addItem:
+  58f99 addLayoutManager:
+  58fab addLocalMonitorForEventsMatchingMask:handler:
+  58fd9 addNewObject:
+  58fe7 addObject:
+  58ff2 addObject:toMutableArrayAtKey:
+  59011 addObjectSafely:
+  59022 addObjectsFromArray:
+  59037 addObserver:selector:name:object:
+  59059 addObserverForName:object:queue:usingBlock:
+  59085 addSubview:
+  59091 addTextContainer:
+  590a3 addTimer:forMode:
+  590b5 addValue:forHTTPHeaderField:
+  590d2 adjustFontSize
+  590e1 aeDesc
+  590e8 allAppInfos
+  590f4 allObjects
+  590ff allSubviews
+  5910b allocWithZone:
+  5911a allowsReverseTransformation
+  59136 alphanumericCharacterSet
+  5914f angryView
+  59159 appBuildNumber
+  59168 appBundleIdentifier
+  5917c appChecksumIncludingFrameworksSHA
+  5919e appChecksumSHA
+  591ad appCrashLogFilenames
+  591c2 appCrashLogs
+  591cf appIDCleaned
+  591dc appIsWaitingForInstaller
+  591f5 appNameCleaned
+  59204 appStoreCountryCode
+  59218 appVersionString
+  59229 appendData:
+  59235 appendFormat:
+  59243 appendString:
+  59251 appended:
+  5925b apply:
+  59262 appsToRelaunch
+  59271 archivedDataWithRootObject:requiringSecureCoding:error:
+  592a9 arguments
+  592b3 array
+  592b9 arrayByAddingNewObject:
+  592d1 arrayByAddingObject:
+  592e6 arrayByAddingObjectSafely:
+  59301 arrayByAddingObjectsFromArray:
+  59320 arrayByRemovingObject:
+  59337 arrayByRemovingObjectAtIndex:
+  59355 arrayByRemovingObjectIdenticalTo:
+  59377 arrayByRemovingObjects:
+  5938f arrayByRemovingObjectsAtIndexes:
+  593b0 arrayByRemovingObjectsIdenticalTo:
+  593d3 arrayByReplacingObject:withObject:
+  593f6 arrayForKey:
+  59403 arrayWithCapacity:
+  59416 arrayWithContentsOfFile:
+  5942f arrayWithObject:
+  59440 arrayWithObjects:count:
+  59458 assertedViewWithTag:
+  5946d associatedValueForKey:
+  59484 attributedStringWithColor:
+  5949f attributedStringWithFont:
+  594b9 attributedStringWithHyperlink:
+  594d8 attributes
+  594e3 attributesOfItemAtPath:error:
+  59501 autoUpdateEnabled
+  59513 autorelease
+  5951f availableData
+  5952d averageUserRating
+  5953f averageUserRatingForCurrentVersion
+  59562 awakeFromNib
+  5956f awesomeText
+  5957b backingScaleFactor
+  5958e base64String
+  5959b baseBidOrCurrentBid
+  595af beginCountedProgress:
+  595c5 beginEditing
+  595d2 beginExtendedProgress:
+  595e9 beginProgress:
+  595f8 beginSheet:completionHandler:
+  59616 bestLocalItem:
+  59625 betweenString:andString:
+  5963e bitmapFormat
+  5964b bitmapRepresentation
+  59660 bitsPerPixel
+  5966d blank
+  59673 block
+  59679 boldSystemFontOfSize:
+  5968f boolValue
+  59699 bootDiskBSDNum
+  596a8 bounds
+  596af bundleIdentifier
+  596c0 bundlePath
+  596cb bundleURL
+  596d5 bundleVersion
+  596e3 bundleWithURL:
+  596f2 button
+  596f9 buttonClicked:
+  5970b bytes
+  59711 bytesPerPlane
+  5971f bytesPerRow
+  5972b cPath
+  59731 cStringUsingEncoding:
+  59747 cache
+  5974d calculateExtentsOfPoints:
+  59767 calculateExtentsOfValues:
+  59781 callStackSymbols
+  59792 canBeConvertedToEncoding:
+  597ac canBecomeKeyWindow
+  597bf cancelAuthenticationChallenge:
+  597de candidates
+  597e9 capitalizedString
+  597fb capitalizedStringWithUppercaseWords:
+  59820 caseInsensitiveCompare:
+  59838 caskCache
+  59842 caskName
+  5984b caskfileContents
+  5985c caskfileURL
+  59868 characterAtIndex:
+  5987a characterIsMember:
+  5988d characterSet
+  5989a characterSetWithBitmapRepresentation:
+  598c0 characterSetWithCharactersInString:
+  598e4 charactersIgnoringModifiers
+  59900 checkAndReportCrashesContaining:blacklistedStrings:to:
+  59937 checkAndReportCrashesContaining:to:
+  5995b checkBetaExpiryForDate:days:
+  59978 checkForUpdatesAction:
+  5998f checkSpellingOfString:startingAt:language:wrap:inSpellDocumentWithTag:wordCount:
+  599e0 children
+  599e9 childrenAtIndexes:
+  599fc childrenWithTag:
+  59a0d childrenWithTag:inNamespace:
+  59a2a clamp:
+  59a31 clampByteLength:
+  59a42 class
+  59a48 className
+  59a52 cleanedForSendingToDB
+  59a68 clear
+  59a6e clickBlock
+  59a79 close
+  59a7f closeBlock
+  59a8a closeClicked:
+  59a98 closeFile
+  59aa2 codableDictionary
+  59ab4 code
+  59ab9 codesignDate
+  59ac6 codesignKind
+  59ad3 codesignSignature
+  59ae5 collectDelayedErrorEvent:feedURL:info:
+  59b0c collectErrorEvent:info:
+  59b24 color
+  59b2a colorIndex
+  59b35 colorSpaceName
+  59b44 colorWithCalibratedRed:green:blue:alpha:
+  59b6d commitEditing
+  59b7b compare:
+  59b84 compare:options:
+  59b95 compareToVersion:
+  59ba7 compareVersion:toVersion:
+  59bc1 compareVersionWithLetterSuffix:toVersion:
+  59beb componentsJoinedByString:
+  59c05 componentsSeparatedByCharactersInSet:
+  59c2b componentsSeparatedByString:
+  59c48 conformsToProtocol:
+  59c5c containsAll:
+  59c69 containsAny:
+  59c76 containsAny:insensitive:
+  59c8f containsDictionaryWithKey:equalTo:
+  59cb2 containsIndex:
+  59cc1 containsObjectIdenticalTo:
+  59cdc containsPointer:
+  59ced containsString:insensitive:
+  59d09 contentView
+  59d15 contentViewController
+  59d2b contents
+  59d34 contentsOfDirectoryAtPath:error:
+  59d55 contentsOfDirectoryAtURL:includingPropertiesForKeys:options:error:
+  59d98 copy
+  59d9d copy:
+  59da3 copyClicked:
+  59db0 copyWithZone:
+  59dbe couldBePaidUpgrade
+  59dd1 count
+  59dd7 count:
+  59dde countByEnumeratingWithState:objects:count:
+  59e09 createDirectoryAtURL:withIntermediateDirectories:attributes:error:
+  59e4c credentialForTrust:
+  59e60 currentContext
+  59e6f currentLocale
+  59e7d currentRunLoop
+  59e8c currentSession
+  59e9b currentThread
+  59ea9 currentlyVisibleInDock
+  59ec0 cursor
+  59ec7 customSupportRequestAppName
+  59ee3 customSupportRequestLicense
+  59eff customSupportRequestText
+  59f18 cut:
+  59f1d data
+  59f22 dataDetectorWithTypes:error:
+  59f3f dataFromBase64String
+  59f54 dataFromHexString
+  59f66 dataTaskWithRequest:
+  59f7b dataTaskWithRequest:completionHandler:
+  59fa2 dataTaskWithURL:completionHandler:
+  59fc5 dataToDownload
+  59fd4 dataUsingEncoding:
+  59fe7 dataUsingEncoding:allowLossyConversion:
+  5a00f dataWithBytes:length:
+  5a025 dataWithContentsOfFile:
+  5a03d dataWithContentsOfURL:
+  5a054 dataWithData:
+  5a062 dataWithJSONObject:options:error:
+  5a084 dataWithPropertyList:format:options:error:
+  5a0af date
+  5a0b4 dateByAddingComponents:toDate:options:
+  5a0db dateFormatter
+  5a0e9 dateValue
+  5a0f3 dateWithISO8601Date:
+  5a108 dateWithPreprocessorDate:
+  5a122 dateWithRFC822Date:
+  5a136 dateWithString:format:
+  5a14d dateWithString:format:localeIdentifier:
+  5a175 dateWithTimeIntervalSince1970:
+  5a194 dateWithTimeIntervalSinceNow:
+  5a1b2 dateWithUnformattedDate:
+  5a1cb deactivateWithCompletion:
+  5a1e5 debugDescription
+  5a1f6 debugLog
+  5a1ff decimalDigitCharacterSet
+  5a218 declareTypes:owner:
+  5a22c decodeExecutableArchitectures:
+  5a24b decodeObjectForKey:
+  5a25f decodeObjectOfClass:forKey:
+  5a27b defaultArray
+  5a288 defaultCenter
+  5a296 defaultComparator
+  5a2a8 defaultDict
+  5a2b4 defaultFloat
+  5a2c1 defaultInt
+  5a2cc defaultManager
+  5a2db defaultNamespaces
+  5a2ed defaultObject
+  5a2fb defaultSessionConfiguration
+  5a317 defaultString
+  5a325 defaultURL
+  5a330 definePrefix:forDefaultNamespace:
+  5a352 delegate
+  5a35b deleteCachedCodesignDate
+  5a374 deleteCachedCodesignKind
+  5a38d deleteCachedCodesignSignature
+  5a3ab deleteCachedDisplayName
+  5a3c3 deleteCachedExecutableArchitectures
+  5a3e7 deleteCachedIconData
+  5a3fc deleteCachedMinimumOS
+  5a412 delimiter
+  5a41c description
+  5a428 dictionary
+  5a433 dictionaryByRemovingKey:
+  5a44c dictionaryByRemovingKeys:
+  5a466 dictionaryByReplacingNSNullWithEmptyStrings
+  5a492 dictionaryBySettingValue:forKey:
+  5a4b3 dictionaryForKey:
+  5a4c5 dictionaryWithCapacity:
+  5a4dd dictionaryWithContentsOfURL:
+  5a4fa dictionaryWithDictionary:
+  5a514 dictionaryWithObjects:forKeys:count:
+  5a539 didChangeBundleID
+  5a54b didChangeMajorVersion:
+  5a562 didChangePath
+  5a570 didChangeSoftwareType
+  5a586 didFinishInitialNavigation
+  5a5a1 didFixupBundleID
+  5a5b2 didInstallPKG
+  5a5c0 directoryContents
+  5a5d2 directoryContentsAbsolute
+  5a5ec directoryContentsRecursive
+  5a607 directoryContentsRecursiveAbsolute
+  5a62a directorySize
+  5a638 disableScrolling
+  5a649 displayName
+  5a655 displayNameAtPath:
+  5a668 displayUserNotification:body:settings:
+  5a68f distantPast
+  5a69b distinguishableVersion
+  5a6b2 docDir
+  5a6b9 docURL
+  5a6c0 dockIcon
+  5a6c9 document
+  5a6d2 doesNotRecognizeSelector:
+  5a6ec dontshowClicked:
+  5a6fd doubleValue
+  5a709 download
+  5a712 downloadCaskfile:staging:withTimeout:maximumRetries:waitingTime:allowCache:
+  5a75e downloadCaskfileFromURL:withTimeout:maximumRetries:waitingTime:allowCache:
+  5a7a9 downloadFeedURL:userAgent:
+  5a7c4 downloadRequest:withTimeout:maximumRetries:waitingTime:validityChecker:
+  5a80c downloadSignatureDSA
+  5a821 downloadSize
+  5a82e downloadURL
+  5a83a downloadURL:withTimeout:maximumRetries:waitingTime:validityChecker:
+  5a87e downloadURLWithSecurePOST:timeout:
+  5a8a1 downloadURLWithSecurePOST:timeout:completionBlock:
+  5a8d4 downloadWithCurl
+  5a8e5 downloadWithTimeout:disableCache:
+  5a907 drawAtPoint:fromRect:operation:fraction:
+  5a930 drawRect:
+  5a93a dropBlock
+  5a944 dropReason
+  5a94f duplicateCount
+  5a95e duplicateInstallations
+  5a975 earlierDate:
+  5a982 effectiveAppearance
+  5a996 elementWithNode:
+  5a9a7 email
+  5a9ad empty
+  5a9b3 encodeObject:forKey:
+  5a9c8 encodeWithCoder:
+  5a9d9 endCountedProgress
+  5a9ec endEditing
+  5a9f7 endExtendedProgress:
+  5aa0c endProgress
+  5aa18 endSheet:
+  5aa22 ensureCachedDisplayName
+  5aa3a enumerateElementsWithCSS:usingBlock:
+  5aa5f enumerateElementsWithXPath:block:
+  5aa81 enumerateElementsWithXPath:usingBlock:
+  5aaa8 enumerateKeysAndObjectsUsingBlock:
+  5aacb enumerateMatchesInString:options:range:usingBlock:
+  5aafe enumerateObjectsUsingBlock:
+  5ab1a enumeratorAtPath:
+  5ab2c enumeratorAtURL:includingPropertiesForKeys:options:errorHandler:
+  5ab6d enumeratorWithXPathObject:
+  5ab88 environment
+  5ab94 equalsAny:
+  5ab9f errorWithDomain:code:userInfo:
+  5abbe escapedForHTML
+  5abcd escapedForXML
+  5abdb escapedTargetURL
+  5abec evaluateJavaScript:completionHandler:
+  5ac12 executableArchitectures
+  5ac2a executableArchitecturesForBundle:
+  5ac4c executableURL
+  5ac5a expanded
+  5ac63 expandedWithCareForSudo
+  5ac7b feedCache
+  5ac85 feedbackButton
+  5ac94 feedbackTextField
+  5aca6 fileCreationDate
+  5acb7 fileExists
+  5acc2 fileExistsAtPath:
+  5acd4 fileHandleForReading
+  5ace9 fileHasSymlinkInPath
+  5acfe fileIsAlias
+  5ad0a fileIsBundle
+  5ad17 fileIsQuarantined
+  5ad29 fileIsQuarantinedRV
+  5ad3d fileIsQuarantinedXA
+  5ad51 fileIsRegularFile
+  5ad63 fileIsRestricted
+  5ad74 fileIsSymlink
+  5ad82 fileLabels
+  5ad8d fileModificationDate
+  5ada2 fileOrDirectorySize
+  5adb6 fileSize
+  5adbf fileSizeBytes
+  5adcd fileSystemRepresentation
+  5ade6 fileURLWithPath:
+  5adf7 filesystemName
+  5ae06 fillRect:
+  5ae10 filterUsingPredicate:
+  5ae26 filterUsingPredicateString:
+  5ae42 filtered:
+  5ae4c filteredArrayUsingPredicate:
+  5ae69 filteredUsingPredicateString:
+  5ae87 finishDecoding
+  5ae96 firstChar
+  5aea0 firstChildWithCSS:
+  5aeb3 firstChildWithTag:
+  5aec6 firstChildWithTag:inNamespace:
+  5aee5 firstChildWithXPath:
+  5aefa firstMatchInString:options:range:
+  5af1c firstObject
+  5af28 fixupDownloadURLWithFeedURL:
+  5af45 flattenedArray
+  5af54 floatForKey:
+  5af61 floatValue
+  5af6c font
+  5af71 fontName
+  5af7a fontWithName:size:
+  5af8d forEach:
+  5af96 forceMajorVersionUpdate
+  5afae forcePreferredLanguage
+  5afc5 forceQuitRunningApps
+  5afda forceTerminate
+  5afe9 formIntersectionWithCharacterSet:
+  5b00b formUnionWithCharacterSet:
+  5b026 formattedPrice
+  5b035 formattedTimeFromTimeInterval:
+  5b054 formatterBlock
+  5b063 forwardInvocation:
+  5b076 fragment
+  5b07f frame
+  5b085 fullRange
+  5b08f functionResultByEvaluatingXPath:
+  5b0b0 generalPasteboard
+  5b0c2 getAppBVFromCaskfile:
+  5b0d8 getAppSVFromCaskfile:
+  5b0ee getAppcastURLFromCaskfile:
+  5b109 getAppnameFromCaskfile:
+  5b121 getBytes:length:
+  5b132 getBytes:maxLength:usedLength:encoding:options:range:remainingRange:
+  5b177 getCacheForCaskURL:
+  5b18b getCacheForFeedURL:
+  5b19f getCachedCaskfile:staging:
+  5b1ba getCaskURLForCaskname:staging:
+  5b1d9 getDiskSMARTAttributes:
+  5b1f1 getDiskSMARTStatus:
+  5b205 getDownloadSizeFromCaskfile:
+  5b222 getDownloadTokenFromCaskfile:
+  5b240 getDownloadTypeFromCaskfile:
+  5b25d getDownloadURLFromCaskfile:
+  5b279 getDownloadedFilenameFromCaskfile:
+  5b29c getFatArchitecturesWithFile:is64:isSwap:
+  5b2c5 getFileSystemRepresentation:maxLength:
+  5b2ec getGithubAtomFeedURLFromCaskfile:
+  5b30e getGlobalStanza:fromShot:
+  5b328 getIndexOfPointer:
+  5b33b getInfoString
+  5b349 getInstallPathFromCaskfile:
+  5b365 getMachOArchitectureForFile:is64:isSwap:
+  5b38e getOSRequirementFromCaskfile:
+  5b3ac getOSRequirementOfMatchingVariantFromCaskfile:
+  5b3db getPreferredLanguageFromCaskfile:
+  5b3fd getResourceValue:forKey:error:
+  5b41c getSHA256FromCaskfile:
+  5b433 getStanza:fromCaskfile:
+  5b44b getUnprocessedAppcastURLFromCaskfile:
+  5b471 getUnprocessedDownloadURLFromCaskfile:
+  5b498 getVariantOrGlobalStanza:fromShot:
+  5b4bb globalEventMonitor
+  5b4ce glyphRangeForTextContainer:
+  5b4ea guessArchitecturesForBundle:
+  5b507 handleWindowClosed
+  5b51a handleWindowOpened
+  5b52d happyButton
+  5b539 happyClicked:
+  5b547 happyView
+  5b551 hardwareToken
+  5b55f hardware_token
+  5b56e has32Bit
+  5b577 has64Bit
+  5b580 hasARM
+  5b587 hasAnyPrefix:
+  5b595 hasAnySuffix:
+  5b5a3 hasFullDiskAccess
+  5b5b5 hasHomepage
+  5b5c1 hasIgnoredUpdate
+  5b5d2 hasInstallerOrPKG
+  5b5e4 hasIntel
+  5b5ed hasPrefix:
+  5b5f8 hasSuffix:
+  5b603 hasUpdate
+  5b60d hash
+  5b612 haveAutomationPermissions:
+  5b62d haveNoVersionInformation
+  5b646 hexString
+  5b650 hideMASApps
+  5b65c hidePopover
+  5b668 hideUnsupportedApps
+  5b67c hideUpToDateApps
+  5b68d highlight:
+  5b698 homeURLInsideSandbox
+  5b6ad homeURLOutsideSandbox
+  5b6c3 host
+  5b6c8 humanReadableCopyright
+  5b6df icon
+  5b6e4 iconData
+  5b6ed iconForFile:
+  5b6fd ignoreLine
+  5b708 imageForResource:
+  5b71a imageNamed:
+  5b726 imageRepWithData:
+  5b738 increaseUsagesBy:allowRatingsWith:requestFeedbackWith:feedbackText:allowFeedbackNow:forceFeedbackNow:
+  5b79e index
+  5b7a4 indexOfObject:
+  5b7b3 indexOfObjectIdenticalTo:
+  5b7cd indexOfObjectPassingTest:
+  5b7e7 indexOfTabViewItem:
+  5b7fb indexSet
+  5b804 indexSetWithIndexesInRange:
+  5b820 indexesOfChildrenPassingTest:
+  5b83e infoDictionary
+  5b84d init
+  5b852 initByReferencingFile:
+  5b869 initForReadingFromData:error:
+  5b887 initWithAppInfos:
+  5b899 initWithBase64EncodedString:options:
+  5b8be initWithBytesNoCopy:length:encoding:freeWhenDone:
+  5b8f0 initWithCGImage:
+  5b901 initWithCalendarIdentifier:
+  5b91d initWithCapacity:
+  5b92f initWithCodableDictionary:
+  5b94a initWithCoder:
+  5b959 initWithColorIndex:
+  5b96d initWithContainerSize:
+  5b984 initWithContentRect:styleMask:backing:defer:
+  5b9b1 initWithContents:URL:bv:svs:
+  5b9ce initWithContentsOfFile:
+  5b9e6 initWithContentsOfURL:
+  5b9fd initWithDBDictionary:
+  5ba13 initWithData:
+  5ba21 initWithData:encoding:
+  5ba38 initWithDocument:
+  5ba4a initWithElement:
+  5ba5b initWithFeedData:
+  5ba6d initWithFeedURL:userAgent:
+  5ba88 initWithFireDate:interval:target:selector:userInfo:repeats:
+  5bac4 initWithFireDate:timerBlock:dropBlock:
+  5baeb initWithFormat:arguments:
+  5bb05 initWithFrame:
+  5bb14 initWithHTML:documentAttributes:
+  5bb35 initWithKey:ascending:
+  5bb4c initWithLocaleIdentifier:
+  5bb66 initWithMASDictionary:
+  5bb7d initWithSize:
+  5bb8b initWithSparkleFeedItem:
+  5bba4 initWithString:attributes:
+  5bbbf initWithTitle:
+  5bbce initWithTitle:action:keyEquivalent:
+  5bbf2 initWithType:
+  5bc00 initWithURL:options:documentAttributes:error:
+  5bc2e initWithWindowNibName:
+  5bc45 initialView
+  5bc51 initialize
+  5bc5c insertItem:atIndex:
+  5bc70 insertObject:atIndex:
+  5bc86 installedReleaseDate
+  5bc9b installedVersion
+  5bcac intValue
+  5bcb5 integerForKey:
+  5bcc4 integerValue
+  5bcd1 introText
+  5bcdb introTextField
+  5bcea invalidate
+  5bcf5 invalidateAndCancel
+  5bd09 invertedSet
+  5bd15 invocationWithMethodSignature:
+  5bd34 invoke
+  5bd3b invokeWithTarget:
+  5bd4d ipAddress:
+  5bd58 ipName
+  5bd5f is:sameAs:
+  5bd6a isAcrobatReaderAutoupdaterApp
+  5bd88 isAdobeAutoupdaterApp
+  5bd9e isBattleNetAutoupdaterApp
+  5bdb8 isBresinkAutoupdaterApp
+  5bdd0 isCaskfileOnlyContainingKnownStanzas:
+  5bdf6 isCaskfileValid:
+  5be07 isCharAtIndex:sameAs:
+  5be1d isConnectionWorking
+  5be31 isCurrentlyBusy:resultString:
+  5be4f isCurrentlyHighlighted
+  5be66 isCurrentlyRunning:
+  5be7a isDiscontinued
+  5be89 isEarlierThan:
+  5be98 isEligibleForAutoUpdate
+  5beb0 isEmbeddedUpdaterRunning:allowErrorReport:
+  5bedb isEpsonAutoupdaterApp
+  5bef1 isEqual:
+  5befa isEqualToNumber:
+  5bf0b isEqualToString:
+  5bf1c isFileURL
+  5bf26 isFloatNumber
+  5bf34 isFromAppStore
+  5bf43 isIncompatibleIcon:
+  5bf57 isIntegerNumberOnly
+  5bf6b isInteractive
+  5bf79 isKindOfClass:
+  5bf88 isLaterThan:
+  5bf95 isMemberOfClass:
+  5bfa6 isMicrosoftOffice365
+  5bfbb isMicrosoftOfficeApp
+  5bfd0 isMislabedVersion
+  5bfe2 isNumber
+  5bfeb isOnline
+  5bff4 isPlanar
+  5bffd isRateable
+  5c008 isRunning
+  5c012 isRunningFromDiskImage
+  5c029 isRunningUnderRosetta2
+  5c040 isSameAs:
+  5c04a isSteinbergAutoupdaterApp
+  5c064 isSystemVersionNewerThanOurSystemVersion:
+  5c08e isToontrackAutoupdaterApp
+  5c0a8 isUserAdmin
+  5c0b4 isValidEmail
+  5c0c1 isValidEmails
+  5c0cf isVersion:newerThan:
+  5c0e4 isVersion:olderThan:
+  5c0f9 isWavesaudioAutoupdaterApp
+  5c114 isXLNAudioAutoupdaterApp
+  5c12d itemsArray
+  5c138 iterateAppInfoInOrder:withBlock:
+  5c159 joinedWithCommas
+  5c16a joinedWithCommasAndSpaces
+  5c184 joinedWithDots
+  5c193 joinedWithNewlines
+  5c1a6 joinedWithSpaces
+  5c1b7 json
+  5c1bc keyPathsForValuesAffectingIsRateable
+  5c1e1 language
+  5c1ea lastChar
+  5c1f3 lastObject
+  5c1fe lastPathComponent
+  5c210 laterDate:
+  5c21b launch
+  5c222 layer
+  5c228 length
+  5c22f lengthFixed
+  5c23b lengthOfBytesUsingEncoding:
+  5c257 letterCharacterSet
+  5c26a licenseIsBusiness:
+  5c27d licenseIsPro:
+  5c28b licenseIsUpgrade:
+  5c29d licenseIsValidForAnyPreviousVersion:
+  5c2c2 licenseIsValidForAnyVersion:
+  5c2df licenseIsValidForDirectlyPreviousVersion:
+  5c309 licenseIsValidForThisVersion:
+  5c327 lineNumber
+  5c332 lines
+  5c338 literalString
+  5c346 loadNewestItemData
+  5c359 loadNibNamed:owner:topLevelObjects:
+  5c37d loadRequest:
+  5c38a localEventMonitor
+  5c39c localHTMLName
+  5c3aa localRTFName
+  5c3b7 localized
+  5c3c1 localizedDescription
+  5c3d6 localizedStringForKey:value:table:
+  5c3f9 lock
+  5c3fe lockFocus
+  5c408 longLongValue
+  5c416 longValue
+  5c420 lowercaseLetterCharacterSet
+  5c43c macAddress
+  5c447 macAppStoreURL
+  5c456 machineType
+  5c462 mainAppService
+  5c471 mainBundle
+  5c47c mainQueue
+  5c486 mainScreen
+  5c491 mainThread
+  5c49c makeKeyAndOrderFront:
+  5c4b2 map:
+  5c4b7 matchesInString:options:range:
+  5c4d6 menuTooltip
+  5c4e2 menubarIcon
+  5c4ee methodSignatureForSelector:
+  5c50a minimumOS
+  5c514 minimumOsVersion
+  5c525 minimumSystemVersion
+  5c53a minimumUsagesForRating
+  5c551 misspelledWords:
+  5c562 modifierFlags
+  5c570 mostFrequentObject
+  5c583 mouseDown:
+  5c58e mouseLocation
+  5c59c moveObjectAtIndex:toIndex:
+  5c5b7 mutableBytes
+  5c5c4 mutableCopy
+  5c5d0 mutableObject
+  5c5de mutableRequest
+  5c5ed name
+  5c5f2 namedImage
+  5c5fd namespace
+  5c607 navigationType
+  5c616 needsConfirmationAboutLibreofficeUpdates
+  5c63f needsConfirmationAboutMultilingualUpdates
+  5c669 newWith:
+  5c672 newWithSVS:BV:
+  5c681 newWithSVS:BV:DV:
+  5c693 newWithSVS:BV:DV:CT:
+  5c6a8 newestFilesystemName
+  5c6bd newestItemForAnyOS
+  5c6d0 newestItemForCurrentOS
+  5c6e7 newestReleaseDate
+  5c6f9 newestVersion
+  5c707 newlineCharacterSet
+  5c71b nextObject
+  5c726 nextResponder
+  5c734 nextSibling
+  5c740 normalizeSystemVersionToNewNotation:
+  5c765 notificationCenter
+  5c778 notnowButton
+  5c785 notnowClicked:
+  5c794 notsureButton
+  5c7a2 null
+  5c7a7 numberFromString:
+  5c7b9 numberOfPlanes
+  5c7c8 numberOfRanges
+  5c7d7 numberValue
+  5c7e3 numberWithDouble:
+  5c7f5 numberWithInt:
+  5c804 numberWithInteger:
+  5c817 numberWithUnsignedChar:
+  5c82f numberWithUnsignedInt:
+  5c846 numberWithUnsignedInteger:
+  5c861 numberWithUnsignedLongLong:
+  5c87d numberWithUnsignedShort:
+  5c896 numericValue
+  5c8a3 objectAtIndex:
+  5c8b2 objectAtIndexedSubscript:
+  5c8cc objectEnumerator
+  5c8dd objectForInfoDictionaryKey:
+  5c8f9 objectForKey:
+  5c907 objectForKey:ofForeignApp:
+  5c922 objectForKeyedSubscript:
+  5c93b observers
+  5c945 onScanDidBegin
+  5c954 onScanDidPrepare
+  5c965 onScanDidStartScanningApp
+  5c97f onScanDidStopScanningApp
+  5c998 onScanFailedToStart
+  5c9ac onUpdateDidStartUpdatingApp
+  5c9c8 onUpdateDidStopUpdatingAppWithError
+  5c9ec onUpdateDidUpdateAppToPercent
+  5ca0a open
+  5ca0f openApplicationAtURL:configuration:completionHandler:
+  5ca45 openOnlyClicksInBrowser
+  5ca5d openURL:
+  5ca66 openWindow:nibName:
+  5ca7a operatingSystemVersionString
+  5ca97 orderOut:
+  5caa1 orderedSet
+  5caac orderedSetWithArray:
+  5cac1 orderedSetWithOrderedSet:
+  5cadb originalBundleIdentifier
+  5caf4 originalConfigFileEntry
+  5cb0c otherLoggedInUsers
+  5cb1f packageUnreliablePreferGUIInstaller
+  5cb43 paddedWithSpaces:
+  5cb55 parent
+  5cb5c parentWindow
+  5cb69 parse:
+  5cb70 parseArguments
+  5cb7f parseItems:
+  5cb8b parsedDSVWithDelimiter:
+  5cba3 password
+  5cbac paste:
+  5cbb3 path
+  5cbb8 pathExtension
+  5cbc6 pathForResource:ofType:
+  5cbde pathToSelectAppsToUpdate
+  5cbf7 pathsMatchingPattern
+  5cc0c percentEncodedQuery
+  5cc20 performBlockingGET:
+  5cc34 performBlockingPOST:
+  5cc49 performBorderlessClose:
+  5cc61 performGET:
+  5cc6d performPOST:
+  5cc7a performSelector:
+  5cc8b performSelector:withObject:
+  5cca7 performSelector:withObject:withObject:
+  5ccce performTests
+  5ccdb permanentlyVisibleInDock
+  5ccf4 persistentDomainForName:
+  5cd0d pipe
+  5cd12 pixelsHigh
+  5cd1d pixelsWide
+  5cd28 pngIconDataForApp:
+  5cd3b pointSize
+  5cd45 pointerValue
+  5cd52 popUpContextMenu:withEvent:forView:
+  5cd76 popUpStatusItemMenu:
+  5cd8b port
+  5cd90 postNotificationName:object:
+  5cdad postNotificationName:object:userInfo:
+  5cdd3 postNotificationName:object:userInfo:deliverImmediately:
+  5ce0c predicateWithFormat:arguments:
+  5ce2b preferredLanguages
+  5ce3e preferredLanguages2Letter
+  5ce58 preferredLanguages3Letter
+  5ce72 prefsPath
+  5ce7c prefsURL
+  5ce85 previousDay
+  5ce91 privateFrameworksURL
+  5cea6 problemButton
+  5ceb4 problemsClicked:
+  5cec5 processIdentifier
+  5ced7 processInfo
+  5cee3 progress
+  5ceec propercaseString
+  5cefd propertyListWithData:options:format:error:
+  5cf28 punctuationCharacterSet
+  5cf40 purchaseActivateClicked:
+  5cf59 purchaseActivated
+  5cf6b purchaseDeactivateClicked:
+  5cf86 purchaseDetailsClicked:
+  5cf9e purchaseEmail
+  5cfac purchaseRecoverClicked:
+  5cfc4 query
+  5cfca quickUpdateEnabled
+  5cfdd quiet
+  5cfe3 quitRunningApp:pathsThatReceivedQuitEvent:
+  5d00e randomObject
+  5d01b rangeAtIndex:
+  5d029 rangeOfCharacterFromSet:
+  5d042 rangeOfCharacterFromSet:options:
+  5d063 rangeOfString:
+  5d072 rangeOfString:options:
+  5d089 rangeOfString:options:range:
+  5d0a6 rateappstoreButton
+  5d0b9 rateappstoreClicked:
+  5d0ce ratemacupdateButton
+  5d0e2 ratemacupdateClicked:
+  5d0f8 ratingWindowController
+  5d10f rawXMLString
+  5d11c readDataOfLength:
+  5d12e readFloat
+  5d138 realBundleIdentifier
+  5d14d realOriginalBundleIdentifier
+  5d16a reason
+  5d171 receiveSleepNote:
+  5d183 receiveWakeNote:
+  5d194 recoveredBundleVersion
+  5d1ab recoveredShortVersionString
+  5d1c7 refreshAuthentication
+  5d1dd regex
+  5d1e3 registerAndReturnError:
+  5d1fb registerDefaults:
+  5d20d regularExpressionWithPattern:options:error:
+  5d239 releaseNoteAmalgamateSinceBundleVersion:shortVersion:asHTMLFragment:withConfigFileEntry:
+  5d292 releaseNotes
+  5d29f releaseNotesLink
+  5d2b0 remoteHTMLURL
+  5d2be removeAllObjects
+  5d2cf removeCharactersInString:
+  5d2e9 removeChildWindow:
+  5d2fc removeContextHelpForObject:
+  5d318 removeFirstObject
+  5d32a removeItemAtPath:error:
+  5d342 removeItemAtURL:error:
+  5d359 removeLastObject
+  5d36a removeMonitor:
+  5d379 removeObject:
+  5d387 removeObjectAtIndex:
+  5d39c removeObjectForKey:
+  5d3b0 removeObjectIdenticalTo:
+  5d3c9 removeObjectPassingTest:
+  5d3e2 removeObjectsAtIndexes:
+  5d3fa removeObjectsInArray:
+  5d410 removeObserver:name:object:
+  5d42c removeStatusItem:
+  5d43e removed:
+  5d447 removedPrefix:
+  5d456 removedSuffix:
+  5d465 replaceBytesInRange:withBytes:length:
+  5d48b replaceCharactersInRange:withString:
+  5d4b0 replaced:with:
+  5d4bf representationUsingType:properties:
+  5d4e3 resDir
+  5d4ea resURL
+  5d4f1 resizedImage:
+  5d4ff resizedImageAccountingForScaleFactor:
+  5d525 resourcePath
+  5d532 resourceURL
+  5d53e resourceValuesForKeys:error:
+  5d55b respondsToSelector:
+  5d56f response
+  5d578 restartApp
+  5d583 resume
+  5d58a retain
+  5d591 retainCount
+  5d59d reverseArray
+  5d5aa reverseObjectEnumerator
+  5d5c2 reverseString
+  5d5d0 reverseTransformedValue:
+  5d5e9 rootElement
+  5d5f5 rot13
+  5d5fb runAsTask
+  5d605 runAsTaskWithProgressBlock:
+  5d621 runAsTaskWithProgressBlock:terminationStatus:
+  5d64f runModal
+  5d658 runUntilDate:
+  5d666 runningApplications
+  5d67a runningApplicationsWithBundleIdentifier:
+  5d6a3 runningProcesses
+  5d6b4 runsOnBattery
+  5d6c2 safeCharacterAtIndex:
+  5d6d8 safeObjectAtIndex:
+  5d6eb safeSlicingCharacterAtIndex:
+  5d708 safeSlicingObjectAtIndex:
+  5d722 save:
+  5d728 scanCharactersFromSet:intoString:
+  5d74a scanDate
+  5d753 scanString:intoString:
+  5d76a scanUpToCharactersFromSet:intoString:
+  5d790 scannerWithString:
+  5d7a3 scheduleTimer
+  5d7b1 scheme
+  5d7b8 scrollToAnchor
+  5d7c7 scrollWheel:
+  5d7d4 selectAll:
+  5d7df selectCurrentUpdateIntervalMenuItem:
+  5d804 selectModifiedApps
+  5d817 selectOutdatedApps
+  5d82a selectedMenuItemColor
+  5d840 selectedTabViewIndex
+  5d855 selectedTabViewItem
+  5d869 selector
+  5d872 self
+  5d877 sellerName
+  5d882 sellerUrl
+  5d88c sendAction:to:from:
+  5d8a0 sendEvent:
+  5d8ab sendQuitEvent:andWait:pathsThatReceivedQuitEvent:
+  5d8dd sendQuitEvent:pathsThatReceivedQuitEvent:
+  5d907 sendSupportRequestMail:
+  5d91f sender
+  5d926 sendfeedbackClicked:
+  5d93b serialNumber
+  5d948 serverTrust
+  5d954 sessionWithConfiguration:
+  5d96e sessionWithConfiguration:delegate:delegateQueue:
+  5d99f setAccessoryView:
+  5d9b1 setAction:
+  5d9bc setActiveSpaceChangeObserver:
+  5d9da setAlignment:
+  5d9e8 setAngryView:
+  5d9f6 setAnimates:
+  5da03 setAppIsWaitingForInstaller:
+  5da20 setApplicationIconImage:
+  5da39 setArgument:atIndex:
+  5da4e setArguments:
+  5da5c setAssociatedValue:
+  5da70 setAssociatedValue:forKey:
+  5da8b setAttributedString:
+  5daa0 setAttributedTitle:
+  5dab4 setAttributes:
+  5dac3 setAttributes:range:
+  5dad8 setAutoUpdateEnabled:
+  5daee setAverageUserRating:
+  5db04 setAverageUserRatingForCurrentVersion:
+  5db2b setBaseBid:
+  5db37 setBezeled:
+  5db43 setBlock:
+  5db4d setBundleIdentifier:
+  5db62 setBundleVersion:
+  5db74 setBv:
+  5db7b setCache:
+  5db85 setCandidates:
+  5db94 setCaskCache:
+  5dba2 setCaskfileContents:
+  5dbb7 setCharactersToBeSkipped:
+  5dbd1 setChildren:
+  5dbde setClickBlock:
+  5dbed setCloseBlock:
+  5dbfc setCollectionBehavior:
+  5dc13 setComparisonValue:
+  5dc27 setCompletionBlock:
+  5dc3b setContents:
+  5dc48 setContextHelp:forObject:
+  5dc62 setCountedProgress:message:
+  5dc7e setCreatesNewApplicationInstance:
+  5dca0 setCursor:
+  5dcab setDate:
+  5dcb4 setDateFormat:
+  5dcc3 setDateFormatter:
+  5dcd5 setDateStyle:
+  5dce3 setDateValue:
+  5dcf1 setDbCache:
+  5dcfd setDebugLog:
+  5dd0a setDefaultArray:
+  5dd1b setDefaultFloat:
+  5dd2c setDefaultInt:
+  5dd3b setDefaultNamespaces:
+  5dd51 setDefaultObject:
+  5dd63 setDefaultString:
+  5dd75 setDefaultURL:
+  5dd84 setDelegate:
+  5dd91 setDelimiter:
+  5dd9f setDidFinishInitialNavigation:
+  5ddbe setDidFixupBundleID:
+  5ddd3 setDidFixupVersion:
+  5dde7 setDisableScrolling:
+  5ddfc setDistinguishableVersion:
+  5de17 setDockIcon:
+  5de24 setDocument:
+  5de31 setDownloadSignatureDSA:
+  5de4a setDownloadSize:
+  5de5b setDrawsBackground:
+  5de6f setDropBlock:
+  5de7d setDropReason:
+  5de8c setDuplicateCount:
+  5de9f setEditable:
+  5deac setEnabled:
+  5deb8 setEscapedTargetURL:
+  5decd setExtendedProgressDetail:
+  5dee8 setExtendedProgressMessage:
+  5df04 setFeedCache:
+  5df12 setFeedURL:
+  5df1e setFeedbackButton:
+  5df31 setFeedbackTextField:
+  5df47 setFileSizeBytes:
+  5df59 setFileURL:
+  5df65 setFilesystemName:
+  5df78 setFloat:forKey:
+  5df89 setFont:
+  5df92 setForceLibreOfficeEnglishLanguage:
+  5dfb6 setForceMajorVersionUpdate:
+  5dfd2 setForcePreferredLanguage:
+  5dfed setForceQuitRunningApps:
+  5e006 setForceReplaceMASWithNonMASUpdate:
+  5e02a setFormattedPrice:
+  5e03d setFormatterBlock:
+  5e050 setFragment:
+  5e05d setGetInfoString:
+  5e06f setGlobalEventMonitor:
+  5e086 setHTTPBody:
+  5e093 setHTTPMethod:
+  5e0a2 setHappyView:
+  5e0b0 setHardware_token:
+  5e0c3 setHasUpdate:
+  5e0d1 setHaveNoVersionInformation:
+  5e0ee setHidden:
+  5e0f9 setHideUnsupportedApps:
+  5e111 setHideUpToDateApps:
+  5e126 setHost:
+  5e12f setHumanReadableCopyright:
+  5e14a setIcon:
+  5e153 setIgnoreLine:
+  5e162 setImage:
+  5e16c setImageInterpolation:
+  5e183 setIndeterminate:
+  5e195 setIndex:
+  5e19f setInformativeText:
+  5e1b3 setInitialFirstResponder:
+  5e1cd setInstalledReleaseDate:
+  5e1e6 setInstalledVersion:
+  5e1fb setInteger:forKey:
+  5e20e setInternal_status:
+  5e222 setIntroText:
+  5e230 setIntroTextField:
+  5e243 setIsCurrentlyHighlighted:
+  5e25e setIsMislabedVersion:
+  5e274 setItemsArray:
+  5e283 setJson:
+  5e28c setKeyEquivalent:
+  5e29e setLaunchPath:
+  5e2ad setLaunchesAtLogin:
+  5e2c1 setLength:
+  5e2cc setLineBreakMode:
+  5e2de setLineNumber:
+  5e2ed setLocalEventMonitor:
+  5e303 setLocalHTMLName:
+  5e315 setLocalRTFName:
+  5e326 setLocale:
+  5e331 setLock:
+  5e33a setMenu:
+  5e343 setMinimumOsVersion:
+  5e358 setMinimumSystemVersion:
+  5e371 setMinimumUsagesForRating:
+  5e38c setName:
+  5e395 setNamespace:
+  5e3a3 setNavigationDelegate:
+  5e3ba setNewestFilesystemName:
+  5e3d3 setNewestItemForAnyOS:
+  5e3ea setNewestItemForCurrentOS:
+  5e405 setNewestReleaseDate:
+  5e41b setNewestVersion:
+  5e42d setNotnowButton:
+  5e43e setNotsureButton:
+  5e450 setNumberFormatter:
+  5e464 setObject:atIndexedSubscript:
+  5e482 setObject:forKey:
+  5e494 setObject:forKeyedSubscript:
+  5e4b1 setObservers:
+  5e4bf setOnScanDidBegin:
+  5e4d2 setOnScanDidFinish:
+  5e4e6 setOnScanDidPrepare:
+  5e4fb setOnScanDidStartScanningApp:
+  5e519 setOnScanDidStopScanningApp:
+  5e536 setOnScanFailedToStart:
+  5e54e setOnUpdateDidStopUpdatingAppWithError:
+  5e576 setOnUpdateDidUpdateAppToPercent:
+  5e598 setOpenOnlyClicksInBrowser:
+  5e5b4 setOriginalBundleIdentifier:
+  5e5d1 setParent:
+  5e5dc setPassword:
+  5e5e9 setPath:
+  5e5f2 setPathToSelectAppsToUpdate:
+  5e60f setPercentEncodedQuery:
+  5e627 setPort:
+  5e630 setPreviousSibling:
+  5e644 setProblemButton:
+  5e656 setProgressMessage:
+  5e66a setPubDate:
+  5e676 setPurchaseActivated:
+  5e68c setPurchaseEmail:
+  5e69e setPurchaseEnabled:
+  5e6b2 setPurchaseLicense:
+  5e6c6 setQuery:
+  5e6d0 setQuickUpdateEnabled:
+  5e6e7 setQuiet:
+  5e6f1 setRateappstoreButton:
+  5e708 setRatemacupdateButton:
+  5e720 setRatingWindowController:
+  5e73b setRawXMLString:
+  5e74c setReadabilityHandler:
+  5e763 setRecoveredBundleVersion:
+  5e77e setRefusesFirstResponder:
+  5e798 setRegex:
+  5e7a2 setReleaseNotes:
+  5e7b3 setReleaseNotesLink:
+  5e7c8 setReleasedWhenClosed:
+  5e7df setRemoteHTMLURL:
+  5e7f1 setRequestCachePolicy:
+  5e808 setScanDate:
+  5e815 setScheme:
+  5e820 setScrollToAnchor:
+  5e833 setSelectModifiedApps:
+  5e84a setSelectOutdatedApps:
+  5e861 setSelectable:
+  5e870 setSelector:
+  5e87d setSellerName:
+  5e88c setSellerUrl:
+  5e89a setShortVersionString:
+  5e8b1 setShowsSuppressionButton:
+  5e8cc setSize:
+  5e8d5 setSoftwareType:
+  5e8e6 setSorryText:
+  5e8f4 setStandardError:
+  5e906 setStandardOutput:
+  5e919 setState:
+  5e923 setStatus:email:license:
+  5e93c setStatusItem:
+  5e94b setStatusItemMenu:
+  5e95e setStatusItemPopover:
+  5e974 setStored_email:
+  5e985 setStored_license:
+  5e998 setStored_status:
+  5e9aa setString:
+  5e9b5 setString:forType:
+  5e9c8 setStringEncoding:
+  5e9db setSubstitute:
+  5e9ea setSupportedForUpdating:
+  5ea03 setTags:
+  5ea0c setTarget:
+  5ea17 setTargetURL:
+  5ea25 setTemplate:
+  5ea32 setTemplateSetting:
+  5ea46 setTerminationHandler:
+  5ea5d setTimeStyle:
+  5ea6b setTimeZone:
+  5ea78 setTimeoutInterval:
+  5ea8c setTimer:
+  5ea96 setTimerBlock:
+  5eaa5 setTitle:
+  5eaaf setToChomp:
+  5eabb setToReplace:
+  5eac9 setTolerance:
+  5ead7 setToolTip:
+  5eae3 setTrackName:
+  5eaf1 setTrackViewUrl:
+  5eb02 setType:
+  5eb0b setURL:forKey:
+  5eb1a setURLCache:
+  5eb27 setUpdateAnyApps:
+  5eb39 setUpdateInfoCask:
+  5eb4c setUpdateInfoDB:
+  5eb5d setUpdateInfoMAS:
+  5eb6f setUpdateInfoSource:
+  5eb84 setUpdateInfoSparkle:
+  5eb9a setUser:
+  5eba3 setUserRatingCount:
+  5ebb7 setUserRatingCountForCurrentVersion:
+  5ebdc setValue:forHTTPHeaderField:
+  5ebf9 setValue:forKey:
+  5ec0a setValueTransformer:forName:
+  5ec27 setVersion:
+  5ec33 setVersionToCompare:
+  5ec48 setVersionTokenForCache:
+  5ec61 setVisibilityOption:
+  5ec76 setVisibilitySetting:
+  5ec8c setWithArray:
+  5ec9a setWithSet:
+  5eca6 setXmlNode:
+  5ecb2 setXmlXPath:
+  5ecbf setZoomFactor:
+  5ecce set_debugBits:
+  5ecdd set_debugOptionLogPopover:
+  5ecf8 sharedAppProxy
+  5ed07 sharedApplication
+  5ed19 sharedCache
+  5ed25 sharedFontManager
+  5ed37 sharedHelpManager
+  5ed49 sharedInstance
+  5ed58 sharedSession
+  5ed66 sharedSpellChecker
+  5ed79 sharedUserDefaultsController
+  5ed96 shortDateAndTimeString
+  5edad shortDateAndTimeStringPosix
+  5edc9 shortDateStringPosix
+  5edde shortTimeStringPosix
+  5edf3 shortVersionString
+  5ee06 shortened:
+  5ee11 shortenedLinewise:
+  5ee24 shouldAskUserAboutMultilingualCaskUpdate
+  5ee4d shouldIgnoreBVInFeed
+  5ee62 shouldSwitchFeedBVandSVS
+  5ee7b showClicked:
+  5ee88 showContextHelpForObject:locationHint:
+  5eeaf showLicenseActivationDialog:license:completion:
+  5eedf showPopoverWithAnimation:
+  5eef9 showRelativeToRect:ofView:preferredEdge:
+  5ef22 showWindow:
+  5ef2e size
+  5ef33 sizeUsingFont:maxWidth:
+  5ef4b sizeWithAttributes:
+  5ef5f sleepForTimeInterval:
+  5ef75 slicingCharacterAtIndex:
+  5ef8e slicingObjectAtIndex:
+  5efa4 slicingSubarrayFromIndex:
+  5efbe slicingSubarrayToIndex:
+  5efd6 slicingSubstringFromIndex:
+  5eff1 slicingSubstringToIndex:
+  5f00a softwareType
+  5f017 softwareTypeName
+  5f028 softwareTypePrefix
+  5f03b sorryText
+  5f045 sorted
+  5f04c sortedArrayByKey:
+  5f05e sortedArrayByKey:ascending:
+  5f07a sortedArrayByKey:insensitive:
+  5f098 sortedArrayUsingComparator:
+  5f0b4 sortedArrayUsingDescriptors:
+  5f0d1 sortedArrayUsingSelector:
+  5f0eb split:
+  5f0f2 splitBeforeFull:
+  5f103 splitBeforeNull:
+  5f114 splitVersionString:
+  5f128 standardUserDefaults
+  5f13d startMoveObservation
+  5f152 startObserving:withFileLevelEvents:
+  5f176 startScanWithFlags:
+  5f18a state
+  5f190 status
+  5f197 statusCode
+  5f1a2 statusItem
+  5f1ad statusItemMenu
+  5f1bc statusItemPopover
+  5f1ce statusItemWithLength:
+  5f1e4 stopAnimation:
+  5f1f3 stopObserving:
+  5f202 stored_email
+  5f20f stored_license
+  5f21e stored_lsad
+  5f22a stored_status
+  5f238 string
+  5f23f stringByAddingPercentEncodingWithAllowedCharacters:
+  5f273 stringByAppendingFormat:
+  5f28c stringByAppendingString:
+  5f2a5 stringByDeduplicatingSuccessiveIdenticalLines
+  5f2d3 stringByDeletingCharactersInSet:
+  5f2f4 stringByDeletingLastPathComponent
+  5f316 stringByDeletingPathExtension
+  5f334 stringByExpandingTildeInPath
+  5f351 stringByReplacingCharactersInRange:withString:
+  5f380 stringByReplacingMatchesInString:options:range:withTemplate:
+  5f3bd stringByReplacingMultipleStrings:
+  5f3df stringByReplacingOccurrencesOfString:withString:
+  5f410 stringByReplacingOccurrencesOfString:withString:options:range:
+  5f44f stringByResolvingSymlinksInPathFixed
+  5f474 stringByStrippingAfter:
+  5f48c stringByStrippingPrefix:
+  5f4a5 stringByStrippingPrefix:andSuffix:
+  5f4c8 stringByStrippingSuffix:
+  5f4e1 stringByTrimmingCharactersInSet:
+  5f502 stringByTrimmingLeadingCharactersInSet:
+  5f52a stringByTrimmingTrailingCharactersInSet:
+  5f553 stringEncoding
+  5f562 stringEncodingForData:encodingOptions:convertedString:usedLossyConversion:
+  5f5ad stringForKey:
+  5f5bb stringForKey:ofForeignApp:
+  5f5d6 stringForObjectValue:
+  5f5ec stringRepresentation
+  5f601 stringRepresentationLong
+  5f61a stringUTF8
+  5f625 stringUsingDateStyle:timeStyle:locale:
+  5f64c stringUsingFormat:
+  5f65f stringUsingFormat:timeZone:
+  5f67b stringValue
+  5f687 stringWithCString:encoding:
+  5f6a3 stringWithCapacity:
+  5f6b7 stringWithCharacters:length:
+  5f6d4 stringWithFormat:
+  5f6e6 stringWithString:
+  5f6f8 stringWithUTF8String:
+  5f70e strippedOfNewlines
+  5f721 strippedOfWhitespace
+  5f736 subarrayFromIndex:
+  5f749 subarrayToIndex:
+  5f75a subarrayWithRange:
+  5f76d subdataWithRange:
+  5f77f substitute
+  5f78a substringFromIndex:
+  5f79e substringToIndex:
+  5f7b0 substringWithRange:
+  5f7c4 substringWithRegexp:
+  5f7d9 subviews
+  5f7e2 superclass
+  5f7ed supportedForUpdating
+  5f802 supportsSecureCoding
+  5f817 suppressionButton
+  5f829 synchronize
+  5f835 systemFontOfSize:
+  5f847 systemFontOfSize:weight:
+  5f860 tags
+  5f865 tail:
+  5f86b target
+  5f872 targetURL
+  5f87c terminate
+  5f886 terminate:
+  5f891 terminationStatus
+  5f8a3 textStorage
+  5f8af tick
+  5f8b4 timeIntervalSince1970
+  5f8ca timeIntervalSinceDate:
+  5f8e1 timeZoneForSecondsFromGMT:
+  5f8fc timer
+  5f902 timer:
+  5f909 timerBlock
+  5f914 title
+  5f91a titlecaseStringWithLowercaseWords:andUppercaseWords:
+  5f94f toReplace
+  5f959 tomorrow
+  5f962 trackName
+  5f96c trackViewUrl
+  5f979 transformedValue:
+  5f98b transformedValueClass
+  5f9a1 trimQuotations
+  5f9b0 trimmedOfWhitespace
+  5f9c4 trimmedOfWhitespaceAndNewlines
+  5f9e3 type
+  5f9e8 typeOfCharacter:
+  5f9f9 unarchivedObjectOfClass:fromData:error:
+  5fa21 unarchivedObjectOfClasses:fromData:error:
+  5fa4b undo:
+  5fa51 unescaped
+  5fa5b uniqueFile
+  5fa66 unlock
+  5fa6d unlockFocus
+  5fa79 unregisterAndReturnError:
+  5fa93 unsignedLongLongValue
+  5faa9 updateAnyApps
+  5fab7 updateAppAtPath:withFlags:
+  5fad2 updateExplanation
+  5fae4 updateInfoCask
+  5faf3 updateInfoDB
+  5fb00 updateInfoMAS
+  5fb0e updateInfoSource
+  5fb1f updateInfoSparkle
+  5fb31 updateType
+  5fb3c uptime
+  5fb43 useCredential:forAuthenticationChallenge:
+  5fb6d usedRectForTextContainer:
+  5fb87 user
+  5fb8c userInfo
+  5fb95 userNotificationCenter:didReceiveNotificationResponse:withCompletionHandler:
+  5fbe2 userNotificationCenter:openSettingsForNotification:
+  5fc16 userNotificationCenter:willPresentNotification:withCompletionHandler:
+  5fc5c userRatingCountForCurrentVersion
+  5fc7d valueForAttribute:
+  5fc90 valueForAttribute:inNamespace:
+  5fcaf valueForKey:
+  5fcbc valueWithPointer:
+  5fcce versionStringDistinguishableFrom:
+  5fcf0 versionToCompare
+  5fd01 versionTokenForCache
+  5fd16 view
+  5fd1b viewWillDraw
+  5fd28 viewWithClass:
+  5fd37 viewWithTag:
+  5fd44 visibilityOption
+  5fd55 visibilitySetting
+  5fd67 visibleInMenubar
+  5fd78 visitConnectionTestWebsite
+  5fd93 waitUntilExitWithTimeout:
+  5fdad watch:
+  5fdb4 watchForPurchaseWithToken:retries:
+  5fdd7 webView:authenticationChallenge:shouldAllowDeprecatedTLS:
+  5fe11 webView:decidePolicyForNavigationAction:decisionHandler:
+  5fe4a webView:decidePolicyForNavigationAction:preferences:decisionHandler:
+  5fe8f webView:decidePolicyForNavigationResponse:decisionHandler:
+  5feca webView:didCommitNavigation:
+  5fee7 webView:didFailNavigation:withError:
+  5ff0c webView:didFailProvisionalNavigation:withError:
+  5ff3c webView:didFinishNavigation:
+  5ff59 webView:didReceiveAuthenticationChallenge:completionHandler:
+  5ff96 webView:didReceiveServerRedirectForProvisionalNavigation:
+  5ffd0 webView:didStartProvisionalNavigation:
+  5fff7 webView:navigationAction:didBecomeDownload:
+  60023 webView:navigationResponse:didBecomeDownload:
+  60051 webViewWebContentProcessDidTerminate:
+  60077 welcomeOrExpireDemo:welcomeText:expiryText:
+  600a3 whitespaceAndNewlineCharacterSet
+  600c4 whitespaceCharacterSet
+  600db window
+  600e2 windowDidLoad
+  600f0 windowShouldClose:
+  60103 windowWillClose:
+  60114 words
+  6011a writeData:
+  60125 writeToFile:atomically:encoding:error:
+  6014c writeToFile:options:error:
+  60167 writeToURL:atomically:encoding:error:
+  6018d writeToURL:options:error:
+  601a7 xmlDocument
+  601b3 xmlXPath
+  601bc xmlXPathObjectPtrWithXPath:
+  601d8 xorWith:
+  601e1 yesterday
+  601eb zone
+  601f0 zoomFactor
+  60206 |ccnull|
+  6024c -[AppInfo initWithCodableDictionary:]
+  60272 AppInfo.m
+  6027c self.updateInfoMAS && !error
+  6029d self.updateInfoSparkle && !error
+  602c2 self.updateInfoCask && !error
+  602e4 self.updateInfoDB && !error
+  60300 -[AppInfo codableDictionary]
+  6031d self.installedVersion.versionTokenForCache
+  60348 %@|%@|%i|%@|%@|%@|%@|%i|%i|%@|%@|%@
+  60370 NOINFO
+  60377 MacAppStore
+  60383 SparkleFeed
+  6038f VersionedCask
+  6039d CaskDB
+  603a7 NoUpdateOrIgnored
+  603b9 UpdateAvailable
+  603c9 SpecialUpdateFromMAS2OOM
+  603e2 SpecialUpdateFromOOM2MAS
+  603fb Name: %@
+  60404 Installed Version: %@|%@
+  6041d Installed Version Date: %@
+  60438 Type: %@
+  60441 Newest Version: %@|%@
+  60457 Path: %@
+  60460 Bundle Identifier: %@
+  60476 Original Bundle Identifier: %@
+  60495 Update: %@
+  604a0 Supported: %i
+  604ae Mac App Store URL: %@
+  604c4 Scan Date: %@
+  604d2 IgnoreLine: %@
+  604e1 yyyy-MM-dd'T'HH:mm
+  604f4 com.adobe.
+  604ff adobe.
+  60506 com.microsoft.Word
+  60519 com.microsoft.Excel
+  6052d com.microsoft.Outlook
+  60543 com.microsoft.Powerpoint
+  6055c com.microsoft.onenote.mac
+  60576 ~/Library/Group Containers/UBF8T346G9.Office/com.microsoft.Office365.plist
+  605c1 ~/Library/Group Containers/UBF8T346G9.Office/com.microsoft.e0E2OUQxNUY1LTAxOUQtNDQwNS04QkJELTAxQTI5M0JBOTk4O.plist
+  60634 ~/Library/Group Containers/UBF8T346G9.Office/e0E2OUQxNUY1LTAxOUQtNDQwNS04QkJELTAxQTI5M0JBOTk4O
+  60693 ~/Library/Group Containers/UBF8T346G9.Office/com.microsoft.Office365V2.plist
+  606e0 ~/Library/Group Containers/UBF8T346G9.Office/com.microsoft.O4kTOBJ0M5ITQxATLEJkQ40SNwQDNtQUOxATL1YUNxQUO2E0e.plist
+  60753 ~/Library/Group Containers/UBF8T346G9.Office/O4kTOBJ0M5ITQxATLEJkQ40SNwQDNtQUOxATL1YUNxQUO2E0e
+  607b2 ~/Library/Group Containers/UBF8T346G9.Office/Licenses
+  607e8 com.adobe.Reader
+  607f9 com.adobe.Acrobat.Pro
+  6080f com.WavesAudio.
+  6081f |av|com.WavesAudio.
+  60833 com.xlnaudio.
+  60841 com.bresink.
+  6084e com.toontrack.
+  6085d com.steinberg.
+  6086c net.steinberg.
+  6087b com.blizzard.
+  60889 unity.Blizzard Entertainment.
+  608a7 com.epson.
+  608b2 _MUT|%@_asked
+  608c4 org.libreoffice.script
+  608db /Contents/Resources/registry/res/
+  608fd B16@?0@"NSString"8
+  60910 en-US
+  6091b %@ %@ %i %@ INFO: %@
+  60930 -[AppInfo realBundleIdentifier]
+  60950 /Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Data Model/AppInfo.m
+  609a9 [bid characterAtIndex:3] == '|'
+  609c9 ![bid hasPrefix:@"|"]
+  609df -[AppInfo realOriginalBundleIdentifier]
+  60a0f Screen Saver
+  60a1c Metadata Importer
+  60a2e Preference Pane
+  60a3e Color Picker
+  60a4b Audio Unit plugin
+  60a5d VST plugin
+  60a68 QuickLook plugin
+  60a79 Input Method
+  60a86 Service
+  60a8e Internet Plugin
+  60a9e Dictionary
+  60aa9 Kernel Extension
+  60aba iOS App
+  60ac2 Avid Audio Plugin
+  60ad4 Audio HAL Driver
+  60ae5 Filesystem Plugin
+  60af7 Mail Bundle
+  60b03 Keyboard Layout
+  60b13 Hidden App
+  60b1e Script
+  60b25 MIDI Driver
+  60b31 FxPlug
+  60b38 Java VM
+  60b40 CoreMediaIO plugin
+  60b53 Aperture Plugin
+  60b63 Adobe Plugin
+  60b70 CLAP Plugin
+  60b7c -[AppInfo softwareTypeName]
+  60b9a package-unreliable-prefer-gui-installer
+  60bc2 SAU|%@
+  60bc9 SQU|%@
+  60bd0 EA|%@|%@
+  60bd9 -[AppInfo executableArchitectures]
+  60bfc executableArchitectures == nil || [executableArchitectures isKindOfClass:NSNumber.class]
+  60c55 MI|%@|%@
+  60c5e -[AppInfo minimumOS]
+  60c73 !minimumOS || [minimumOS isKindOfClass:NSString.class]
+  60caa DN|%@
+  60cb0 -[AppInfo displayName]
+  60cc7 !displayName || [displayName isKindOfClass:NSString.class]
+  60d02 ID|%@
+  60d08 -[AppInfo iconData]
+  60d1c !iconData || [iconData isKindOfClass:NSData.class]
+  60d4f CS|%@
+  60d55 -[AppInfo codesignKind]
+  60d6d codeSignatureKind == nil || [codeSignatureKind isKindOfClass:NSNumber.class]
+  60dba SD|%@|%@
+  60dc3 SI|%@|%@
+  60dcc -[AppInfo codesignSignature]
+  60de9 !codeSignatureSignature || [codeSignatureSignature isKindOfClass:NSString.class]
+  60e3a -[AppInfo ensureCachedDisplayName]
+  60e5d displayName.length
+  60e70 .app
+  60e75 averageUserRating
+  60e87 averageUserRatingForCurrentVersion
+  60eaa fileSizeBytes
+  60eb8 formattedPrice
+  60ec7 minimumOsVersion
+  60ed8 releaseNotes
+  60ee5 sellerName
+  60ef0 sellerUrl
+  60efa trackName
+  60f04 trackViewUrl
+  60f11 userRatingCount
+  60f21 userRatingCountForCurrentVersion
+  60f58 https:
+  60f5f macappstore:
+  60f6c DuplicateCount
+  60f7b (null)
+  60f82 -[VersionNumber compareToVersion:]
+  60fa5 ![@"(null)" isEqualToString:_svs]
+  60fc7 ![@"(null)" isEqualToString:_bv]
+  60fe8 ![@"(null)" isEqualToString:_distinguishableVersion]
+  6101d ![@"(null)" isEqualToString:otherVersionNumber.svs]
+  61051 ![@"(null)" isEqualToString:otherVersionNumber.bv]
+  61084 ![@"(null)" isEqualToString:otherVersionNumber.distinguishableVersion]
+  610cb %@ (%@)
+  610d5 +[VersionNumber newWithSVS:BV:DV:]
+  610f8 ![@"(null)" isEqualToString:v.svs]
+  6111b ![@"(null)" isEqualToString:v.bv]
+  6113d ![@"(null)" isEqualToString:v.distinguishableVersion]
+  61173 +[VersionNumber newWithSVS:BV:DV:CT:]
+  61199 ![@"(null)" isEqualToString:v.versionTokenForCache]
+  611cd %@|%@|%@
+  611d6 %@ has been moved, but applications should never be moved while they are running.
+  61228 Restart %@
+  61233 v24@?0@"NSRunningApplication"8@"NSError"16
+  6125e %@ could not restart itself. Please do so yourself.
+  61292 Quit
+  61297 v8@?0
+  6129d Info: move detection triggered, offering to restart app
+  612d7 Info: volume rename detection triggered, offering to restart app
+  6131a BrokenAppValue
+  61329 CFBundleShortVersionString
+  61344 CFBundleGetInfoString
+  6135a CFBundleVersion
+  6136a CFBundleName
+  61377 NSHumanReadableCopyright
+  61390 LSMinimumSystemVersion
+  613a7 RelaunchQuittedAppsAfterUpdate
+  613c6 SavedV3PurchaseLicense
+  613dd LastFullScans
+  613eb Usage : %@ list [--hide-uptodate-apps] [--hide-mas-apps] [--hide-unsupported-apps] [--json] [--quiet]
+  61452 Usage : %@ scan [--outdated] [--modified] [--quiet]
+  61487 Usage : %@ update [--quiet] [UPDATE_OPTIONS] <path_to_app...>
+  614c7 UPDATE_OPTIONS:
+  614d8 	%-40s%s
+  614e2 --force-quit-running-apps
+  614fc proceed updating even if an app is running by automatially quitting it
+  61543 --force-major-version-update
+  61560 proceed updating even if this is likely a major upgrade
+  61598 --force-replace-mas-with-nonmas-update
+  615bf proceed updating even if the installed version is from the Mac App Store
+  61608 --force-preferred-language
+  61623 proceed updating apps with different language downloads with the system language version
+  6167c --force-libreoffice-english-language
+  616a1 proceed updating LibreOffice with the english version
+  616d7 --list
+  616de list
+  616e3 --scan
+  616ea scan
+  616ef --update
+  616f8 update
+  616ff --selfupdate
+  6170c selfupdate
+  61717 --hide-uptodate-apps
+  6172c --hide-mas-apps
+  6173c --hide-unsupported-apps
+  61754 --json
+  6175b --quiet
+  61763 --outdated
+  6176e --modified
+  61779 JMURLButton clicked but no data!
+  6179a Show URL in Tooltip
+  617ae Open URL in Browser
+  617c2 Copy URL to Clipboard
+  617d8 -DEMO
+  617de -TRYOUT
+  617e6 SMAppService.mainAppService.status: %ld  %@  %li
+  61817 corelib_usages
+  61826 -[LoginItemManager launchesAtLogin]
+  6184a JMLoginItemManager.m
+  6185f ((0) || ((0) && (info)))
+  61878 Error %li registering mainAppService: %@ - %@ - %@
+  618ab -[LoginItemManager setLaunchesAtLogin:]
+  618d3 Error %li unregistering mainAppService: %@ - %@
+  61903 B16@?0@"AppInfo"8
+  61915 q24@?0@"AppInfo"8@"AppInfo"16
+  61933 [FATAL] Didn't find saved file!
+  61953 [FATAL] File likely corrupt!!
+  61971 [FATAL] Found duplicate entries!!
+  61993 com.bombich.ccc
+  619a3 Contents/MacOS/ccc
+  619b9 running
+  619c1 CCC can not be updated as it is currently performing backup tasks - please try again after the tasks has finished or use the built-in updater.
+  61a50 /private/tmp/%@.Sparkle.pid
+  61a6c ShipIt
+  61a73 Autoupdate
+  61a7e opera_autoupdate
+  61a8f org.sparkle-project.Downloader
+  61aae org.sparkle-project.Downloader.xpc
+  61ad1 org.sparkle-project.InstallerLauncher
+  61af7 org.sparkle-project.InstallerLauncher.xpc
+  61b21 org.sparkle-project.InstallerStatus
+  61b45 org.sparkle-project.InstallerStatus.xpc
+  61b6d org.sparkle-project.InstallerConnection
+  61b95 Installer.xpc
+  61ba3 Downloader.xpc
+  61bb2 com.sweetpproductions.CookieApp
+  61bd2 com.DigiDNA.iMazing2Mac
+  61bea com.charliemonroe.Downie-4
+  61c05 com.cocoatech.PathFinder
+  61c1e com.flexibits.cardhop.mac
+  61c38 com.operasoftware.Opera
+  61c50 com.fiplab.memoryclean3
+  61c68 com.dashlane.Dashlane
+  61c7e com.tinyspeck.slackmacgap
+  61c98 com.flexibits.fantastical2.mac
+  61cb7 org.mozilla.firefox
+  61ccb com.stclairsoft.DefaultFolderX5
+  61ceb com.lastpass.lastpassmacdesktop
+  61d0b com.brave.Browser
+  61d1d /Contents/Frameworks/Squirrel.framework/Versions/A/Squirrel
+  61d59 main thread violation: %@
+  61d73 +[AppQuitHelper quitRunningApp:pathsThatReceivedQuitEvent:]
+  61daf AppQuitHelper.m
+  61dbf (([NSThread currentThread] == [NSThread mainThread]) || (([NSThread currentThread] == [NSThread mainThread]) && (makeString(@"main thread violation: %@", [NSThread.callStackSymbols joined:@"|"]))))
+  61e85 App Running
+  61e91 The app %@ cannot be updated while it is currently running.
+  61ece You can try to let MacUpdater quit it automatically,
+  61f03 you can quit it manually and press 'Try Again'
+  61f32 or cancel the update altogether.
+  61f53 com.spotify.client
+  61f6a NOTE: if you actively use 'Spotify' we recommend not updating it with MacUpdater. It will update itself continuously without asking for confirmation anyway. Furthermore, updating through MacUpdater is not guaranteed to succeed because their only available official download actually hands out a random version of the app. We recommend selecting 'Spotify' and selecting 'Ignore this App'.
+  620ee Quit & Update '%@'
+  62101 Try Again
+  6210b Cancel
+  62112 Re-launch apps that have been Quit after the Update
+  62146 app has stopped, dismiss the alert automatically
+  62177 QuitRunningApp: modal started
+  62195 QuitRunningApp: modal ended
+  621b1 QUITINFO: quitting app %@
+  621cb QUITINFO: after  %.1fs app %@ still running: %i
+  621fb AppTranslocation
+  6220c Info: quitting app for update: %@ (%@)
+  62233 com.1password.1password
+  6224b com.getdropbox.dropbox
+  62262 com.DigiDNA.iMazing2Mac.Mini
+  6227f com.bombich.cccdashboard
+  62298 com.objective-see.lulu.app
+  622b3 com.objective-see.lulu.extension
+  622d4 B16@?0@"NSRunningApplication"8
+  622f8 An error ocurred whilst serializing the file tags: %@
+  6232e An error ocurred whilst setting the file tags: errno %d
+  62366 com.apple.FinderInfo
+  6237b An error ocurred reading the xattr com.apple.FinderInfo: errno %d
+  623bd An error occurred whilst setting the xattrcom.apple.FinderInfo: errno %d
+  62406 An error occurred reading the file tags: errno %d
+  62438 An error ocurred serializing the file tags: %@
+  62467 com.apple.metadata:_kMDItemUserTags
+  6248b $(CFBundleIdentifier)
+  624a1 document.getElementById('%@').scrollIntoView(true);
+  624d5 v24@?0@"NSString"8@"NSError"16
+  624f4 about:blank
+  62500 document.documentElement.style.zoom = "%.4f"
+  6252d v24@?0@8@"NSError"16
+  62542 CCProgressDetailInfo
+  62557 CCProgressSheet
+  62567 CCProgressIndicator
+  6257b CCCountedProgressDetailInfo
+  62597 CCCountedProgressSheet
+  625ae CCCountedProgressIndicator
+  625c9 CCExtendedProgressDetailInfo1
+  625e7 CCExtendedProgressDetailInfo2
+  62605 CCExtendedProgressSheet
+  6261d CCExtendedProgressIndicator
+  62639 Error: Image To Resize is Invalid
+  6265b v16@?0q8
+  62664 CoreCode_NSControl_BlockAction
+  62683 Warning: font with name '%@' is damaged and can not be instantiated.
+  626c8 corelib_%@_usages
+  626da corelib_%@_asked
+  626eb corelib_askdate
+  626fb corelib_dontaskagain
+  62710 [USAGES_ASKREVIEW]
+  62723 [APPNAME]
+  6272d Warning: this version will expire
+  6274f Sorry, this test-version has expired
+  6277b minimumUsagesForRating
+  62792 Base.lproj
+  6279d %@.nib
+  627a4 Error: openWindow:nibName:(%@) failed %i
+  627cd -[JMApplicationDelegate openWindow:nibName:]
+  627fa JMApplicationDelegate.m
+  62812 (*window).delegate == (id <NSWindowDelegate>)self
+  62844 *window
+  6284c SUFeedURL
+  62856 sparkle:version="
+  6286a sparkle:shortVersionString="
+  62887 Update Available
+  62898 An Update is available! You have version '%@ (%i)' but the newest version is '%@ (%i)'. Please use our 'MacUpdater' to update to the newest version - it can also update your other apps!
+  62952 Open MacUpdater Homepage
+  6296b https://www.corecode.io/macupdater/
+  6298f No Update Available
+  629a3 This app is fully up-to-date.
+  629c1 Cool
+  629c6 Update Check Failed
+  629da The update-check failed - please check your internet connection and try again.
+  62a29 /usr/bin/whoami
+  62a39 /usr/bin/who
+  62a46 console
+  62a4e @"NSString"16@?0@"NSString"8
+  62a6b ~/Library/Application Support/App Store/updatejournal.plist
+  62aa7 autoInstalledUpdates
+  62ac0 itunes.apple.com/
+  62ad2 sysctl.proc_translated
+  62ae9 Error:    sysctl.proctranslated returned %i
+  62b15 /Volumes/%@/
+  62b22 /Volumes/%@ 
+  62b2f %@ %i %i %@
+  62b3b +[JMHostInformation isRunningFromDiskImage]
+  62b67 JMHostInformation.m
+  62b7b ((fiq||cqc) || ((fiq||cqc) && (info)))
+  62ba2 +[JMHostInformation isRunningTranslocatedOrReadonly]
+  62bd7 isReadonly
+  62be2 com.apple.systemuiserver
+  62bfb com.apple.systemevents
+  62c12 com.apple.finder
+  62c23 admin
+  62c29 /Applications/Growl.app
+  62c41 ~/Library/PreferencePanes/Growl.prefPane/Contents/Resources/GrowlHelperApp.app
+  62c90 /Library/PreferencePanes/Growl.prefPane/Contents/Resources/GrowlHelperApp.app
+  62cde IOPlatformExpertDevice
+  62cf5 IOPlatformSerialNumber
+  62d0c IOPlatformUUID
+  62d1b Error:    FindEthernetInterfaces returned 0x%08x
+  62d4c Error:    GetMACAddress returned 0x%08x
+  62d79 getifaddrs
+  62d8b 127.0.0.1
+  62d95 ~/Library/Safari/CloudTabs.db
+  62db3 ~/Library/Safari/Bookmarks.plist
+  62dd4 /Library/Application Support/com.apple.TCC/TCC.db
+  62e06 /Library/Preferences/com.apple.TimeMachine.plist
+  62e37 Error: SCDynamicStoreCopyLocalHostName == NULL, %i
+  62e6a %@.local
+  62e73 Error: SCDynamicStoreCreate == NULL, %i
+  62e9b hw.model
+  62ea4 /dev/disk
+  62eb0 DiskNumber
+  62ebb DiskName
+  62ec4 , %@
+  62ec9 Power Source State
+  62edc Battery Power
+  62eea Error: S.M.A.R.T. check downgraded result for disk%i from VERIFIED to UNKNOWN because some error(%i) occurred.
+  62f59 IOEthernetInterface
+  62f6d Error:    IOServiceMatching returned a NULL dictionary.
+  62fa5 Error:    CFDictionaryCreateMutable returned a NULL dictionary.
+  62fe5 IOPrimaryInterface
+  62ff8 IOPropertyMatch
+  63008 Error:    IOServiceGetMatchingServices returned %d
+  6303b IOService
+  63045 Error:    IORegistryEntryGetParentEntry returned 0x%08x
+  6307d IOMACAddress
+  6308a disk%i
+  63091 IOBlockStorageDevice
+  630a6 SMART Capable
+  630b4 IOUserClientClass
+  630c6 ATASMARTUserClient
+  630d9 NVMe SMART Capable
+  630ec getSMARTAttributesForDisk
+  63106 attributes
+  63111 currentValue
+  6311e worstValue
+  63129 rawValue
+  63132 threshold
+  6313c isPrefail
+  63146 isOnline
+  6314f yyyy-MM-dd
+  6315e https://macupdater-backend.com/files/casks_automatic%@/%@.rb
+  6319b https://macupdater-backend.com/files/casks_manual%@/%@.rb
+  631d5 vers
+  631da v_sv
+  631df v_bv
+  631e4 hash
+  631e9 link
+  631ee mios
+  631f3 lang
+  631f8 arch
+  631fd size
+  63202 date
+  63207 file
+  6320c type
+  63211 path
+  63216 comm
+  6321b feed
+  63220 feed-agent
+  6322b feed-contains
+  63239 feed-update
+  63245 feed-change-blacklisted
+  6325d feed-change-greylisted
+  63274 feed-contains-blacklisted
+  6328e feed-contains-stuck
+  632a2 autoupdate-version-unavailable
+  632c1 autoupdate-download-unavailable
+  632e1 feed-useless-change-and-contains-blacklisted
+  6330e feed-useless-change-blacklisted-and-contains-ineffective
+  63347 feed-size-too-big
+  63359 feed-skip-github-release-check
+  63378 feed-include-unstable-in-github-release-check
+  633a6 autoupdate-versioned-enabled
+  633c3 autoupdate-enabled
+  633d6 autoupdate-disabled
+  633ea package-will-remove-previous-installations
+  63415 package-will-remove-some-installations
+  6343c autoupdate-onlydate
+  63450 autoupdate-onlysize
+  63464 toolchain-copy-sv-from-installer
+  63485 toolchain-copy-bv-from-installer
+  634a6 autoupdate-codesignature-invalid-ok
+  634ca autoupdate-change-without-higher-versions-ok
+  634f7 revs
+  634fc exception during caskfile-parsing %@ %@
+  63524 +[CaskHelper isCaskfileOnlyContainingKnownStanzas:]
+  63558 /Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Helpers/CaskHelper.m
+  635b4 EXCEPTION
+  635be B16@?0@"NSData"8
+  635d7 +[CaskHelper _getMatchingVersionDict:]
+  635fe CaskHelper.m
+  6360b !(availableLocaleVersions.count && availableOSVersions.count > 1)
+  6364f q24@?0@"NSDictionary"8@"NSDictionary"16
+  63677 variants.count <= 1
+  6368f installer
+  6369c +[CaskHelper getAppnameFromCaskfile:]
+  636c2 .TOKEN
+  636c9 +[CaskHelper getDownloadedFilenameFromCaskfile:]
+  636fa +[CaskHelper getInstallPathFromCaskfile:]
+  63724 +[CaskHelper getSHA256FromCaskfile:]
+  63749 +[CaskHelper getDownloadTokenFromCaskfile:]
+  63775 +[CaskHelper getDownloadSizeFromCaskfile:]
+  637a0 +[CaskHelper getAppSVFromCaskfile:]
+  637c4 +[CaskHelper getAppBVFromCaskfile:]
+  637e8 +[CaskHelper getStanza:fromCaskfile:]
+  6380e +[CaskHelper getUnprocessedDownloadURLFromCaskfile:]
+  63843 +[CaskHelper getDownloadURLFromCaskfile:]
+  6386d +[CaskHelper getUnprocessedAppcastURLFromCaskfile:]
+  638c1 +[CaskHelper getAppcastURLFromCaskfile:]
+  638ea https://github.com/
+  638fe /releases/
+  63909 /releases.atom
+  63918 +[CaskHelper getOSRequirementFromCaskfile:]
+  63947   "%@":"%@",
+  6395d   "%@": [
+  63968     {
+  63972       "%@":"%@",
+  63984       "%@":%@,
+  63994 +[CaskHelper _shotfileDictToPrettyJSON:]
+  639be     }
+  639c6     },
+  639ce   ],
+  639d4 __NSCFBoolean
+  639e2 [((NSNumber *)value) intValue] == 1
+  63a06   "%@":true,
+  63a14   "%@":%@,
+  63a23 :latest
+  63a2b ![str containsString:@":latest"]
+  63a4c :no_check
+  63a56 ![str containsString:@":no_check"]
+  63a79 #{version
+  63a87 Error: CaskHelper->replaceVersionInString: Parsing error. Bad input!
+  63acd .split(
+  63ad5 .csv
+  63ada .chars
+  63ae1 .sub(
+  63ae7 .tr(
+  63aec .delete(
+  63af5 .chomp
+  63afc .after_colon
+  63b09 .before_colon
+  63b17 .major_minor_patch
+  63b2a .major_minor
+  63b37 .minor_patch
+  63b44 .major
+  63b4b .minor
+  63b52 .patch
+  63b59 .dots_to_underscores
+  63b6e .dots_to_hyphens
+  63b7f .no_hyphens
+  63b8b .no_dots
+  63b94 .hyphens_to_dots
+  63ba5 .after_comma
+  63bb2 .before_comma
+  63bc0 .downcase
+  63bca .first
+  63bd1 .last
+  63bd7 #{version%@}
+  63be4 Error: CaskHelperV1 failed to apply modifiers: %@  %@  %@
+  63c22 Error: CaskHelper->parseArguments: Parsing error. Bad input!
+  63c5f Error: CaskHelper->applyModifiers: he first modifier must take a string!
+  63ca9 Error: CaskHelper->applyModifiers: The last modifier must output a string!
+  63cf5 Error: CaskHelper->applyModifiers: Unable to convert between types! Incorrect modifier array ordering!
+  63d68 %@.%@
+  63d6e %@.%@.%@
+  63d79 -[Meddle refreshAuthentication]
+  63d99 Meddle.m
+  63da2 -[Meddle refreshAuthentication]_block_invoke_2
+  63dd1 /Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Helpers/Meddle.m
+  63e26 [Meddle _isValidEmailAddress:email]
+  63e4a Error: license authentication failed with error: %li for: %@
+  63e87 refreshAuthentication | unknown_error: %@ %@
+  63eb4 v20@?0B8@"NSError"12
+  63ecd %@%@FAKEFAKE
+  63eda %@ %@ %i %@
+  63ee6 -[Meddle hardwareToken]
+  63efe fakeToken.length == kTokenLength
+  63f1f -[Meddle setStatus:email:license:]
+  63f42 new_email.length && new_license.length
+  63f69 [Meddle _isValidEmailAddress:new_email]
+  63f91 -[Meddle setStatus:email:license:]_block_invoke
+  63fc1 MacUpdater License Problem: the e-mail address associated with your license-code is missing - please enter your e-mail address:
+  64041 -[Meddle _authenticateEmail:license:completion:]
+  64072 /default/%@-authenticate
+  6408b meddle
+  64092 license_code=%@&hardware_token=%@
+  640b4 server error
+  640c1 -[Meddle _authenticateEmail:license:completion:]_block_invoke
+  640ff ![responseString containsString:@"server error"]
+  64130 success
+  64138 failure
+  64140 info
+  64145 not_authenticated
+  64157 no_connection_to_server
+  6416f Astaro Web Gateway
+  64182 Zscaler
+  6418a qustodio
+  64193 Qustodio
+  6419c mwg-internal
+  641a9 McAfee Web Gateway
+  641bc blockByNetFree
+  641cb NetFree
+  641d3 Damaged Internet Access
+  641eb MacUpdater cannot operate because you've installed '%@' which is blocking MacUpdater's internet connection. Please ask your system administator to make sure that MacUpdater can access the internet without interference from '%@'.
+  642d0 {"message":"Forbidden"}
+  642e8 -[Meddle _authenticateEmail:license:completion:]_block_invoke_2
+  64328 unknown_error
+  64336 data
+  6433b known_error
+  64347 v16@?0@"NSData"8
+  64358 -[Meddle activateEmail:license:completion:]
+  64384 /default/%@-activate
+  64399 -[Meddle activateEmail:license:completion:]_block_invoke
+  643d2 exhaust
+  643da activations_exhausted
+  643f0 allowed
+  643fc failure-unabletoadd
+  64410 database_failure
+  64421 authentication_failure
+  64438 -[Meddle activateEmail:license:completion:]_block_invoke_2
+  64473 -[Meddle deactivateWithCompletion:]
+  64497 no_valid_license_to_deactivate_found
+  644bc /default/%@-deactivate
+  644d3 -[Meddle deactivateWithCompletion:]_block_invoke
+  64504 activation_not_removed
+  6451b -[Meddle deactivateWithCompletion:]_block_invoke_2
+  6454e corelib_stattracking_exception
+  6456d privilegedInstallHelperBuggy
+  6458a NSNavLastRootBacktraceDiag
+  645a5 hdhkbcddfvlmwz
+  645b4 NSWindow Frame SuperframeExceptionCodec
+  645dc RUM4REItNkFEM%@
+  645ec %@hdhkbcddfvlmwz
+  645fd -[Meddle showLicenseActivationDialog:license:completion:]
+  64637 MacUpdater License Activation
+  64655 Please enter your license-code and your e-mail address.
+  6468d Activate License
+  6469e Your e-mail address:
+  646b3 Your license-code:
+  646c6 user_aborted
+  646d3 abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-
+  64713 invalid_email
+  64721 old_upgradable_license
+  64738 old_unupgradable_license
+  64751 unknown_format
+  64760 /default/%@-newuser
+  64774 client_reference_id=%@
+  6478b -[Meddle watchForPurchaseWithToken:retries:]_block_invoke
+  647c5 license_code
+  647d2 customer_email
+  647e1 v28@?0B8@"NSString"12@"NSError"20
+  64803 License Activated
+  64815 Your license was successfully activated
+  6483d watchForPurchaseWithToken unexpected error: failure
+  64871 failure1
+  6487a failure2
+  64883 %@|%@|%@|%@|%@|%@
+  64897 hello-world
+  648a3 https://%@/default/%@-connectioncheck
+  648c9 %@.execute-api.%@.amazonaws.com
+  648e9 vou1zw5r2a
+  648f4 eu-central-1
+  64919 abcdefghijklmnopqrstuvwxyz0123456789-
+  64947 ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-
+  64970 -[JMRTFView viewWillDraw]_block_invoke
+  64997 JMRTFView.m
+  649a3 rtfStr
+  649aa Error: localRTFName not set on JMRTFView
+  649d3 v16@?0@"NSString"8
+  649e6 v20@?0@"NSString"8B16
+  649fc v24@?0@"NSString"8@"NSNumber"16
+  64a1c v24@?0@"NSString"8@"NSString"16
+  64a3c 8C5D172C-14E0-4CBA-8693-15DFFDE3D2A2
+  64a61 v16@?0@"NSNotification"8
+  64a7a 1A07E0D0-D98D-4F7B-85E1-EEF98052A3FB
+  64a9f 5F78E929-3EE9-4ED7-BA9E-F4A7A4BBBC97
+  64ac4 851B77D7-CFAF-4559-ABB5-1AB4388FD754
+  64ae9 B3E4291B-3B26-4E3C-A611-5EBA05F5371A
+  64b0e 0F543E0C-72DB-4830-91E2-7B4299E51592
+  64b33 A79A622E-0CA4-42C7-89AE-89B7FD7A1252
+  64b58 14BC2D3F-1EDD-4888-A047-0DA0634D27AC
+  64b7d 0350912C-1D2F-47A9-88BD-475052991CBA
+  64ba2 97D042FC-7E7B-4B83-B566-25973E714B70
+  64bc7 33CF0C51-0B3F-47D7-83EF-70D643505FC5
+  64bec 00BCDEF1-8C58-4577-8E01-95428C13EEE1
+  64c11 A5600C5F-F9AB-4814-A753-D70AF2B5F3CB
+  64c36 52C66D55-5C33-484C-8A9A-2CE332C8159F
+  64c5b 7CDBCBD1-6672-48C9-8711-B8420D798151
+  64c80 7EEC5BD4-0FEE-450E-AAC7-1662617E5E0B
+  64ca5 62A2B515-3ADA-4F56-BDBD-CFEC306D544F
+  64cca 47F939A0-CA7E-4570-8EA7-D604E2445F45
+  64cef 0ED331D7-9F3D-45E9-9E11-7D1DC6BEBF2F
+  64d14 AC681AA8-D972-4CE1-85A4-3622BFF2D033
+  64d39 6D2B5A85-4C08-4F31-B72F-985AAA3B0C6A
+  64d5e 5C818CCC-16BF-4D81-B9BF-6E5B2D749AFF
+  64d83 93893E45-8743-489A-88D9-7FA937845606
+  64da8 JMVisibilityManagerValue
+  64dc1 JMVisibilityManagerOptionValue
+  64de0 VisibilitySettingDidChangeNotification
+  64e07 VisibilityAlertWindowDidResignNotification
+  64e32 VisibilityShiftLeftClickNotification
+  64e57 debugOptionLogPopover
+  64e6d dark
+  64e72 -[VisibilityManager setMenubarIcon:]_block_invoke
+  64ea4 JMVisibilityManager.m
+  64eba buttonView
+  64ec5 gotclick%i%i%i%i%i %p %p %i %@
+  64ee4 %p %p %@
+  64eed ((self.statusItem.button) || ((self.statusItem.button) && (info)))
+  64f30 -[VisibilityManager setMenubarIcon:]_block_invoke_5
+  64f64 ((finishedBit) || ((finishedBit) && (makeString(@"CLICKFAILED (LOG:%@) (BITS:%@)", self.debugLog, [self _debugBitString]))))
+  64fe1 _NSAlertPanel
+  64fef @"NSEvent"16@?0@"NSEvent"8
+  6500a v16@?0@"NSEvent"8
+  6501c -[VisibilityManager showPopoverWithAnimation:]
+  6504b %@ %@
+  65051 %i%i%i%i%i%i%i%i
+  65062 com.ono.error
+  6507c following-sibling::*[1]/self::
+  6509d following-sibling::
+  650b1 descendant::
+  650be #.[]
+  650c3 %@[@id = '%@']
+  650d2 %@[contains(concat(' ',normalize-space(@class),' '),' %@ ')]
+  6510f [@%@]
+  65115 v32@?0@"NSString"8Q16^B24
+  65133 en_US_POSIX
+  6513f yyyy-MM-dd'T'HH:mm:ssZ
+  65156 v32@?0@"ONOXMLElement"8Q16^B24
+  65175 B24@?0^{_xmlNode=^vi*^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlDoc}^{_xmlNs}*^{_xmlAttr}^{_xmlNs}^vSS}8^B16
+  651f4 \#([\w-_]+)
+  65200 \.([^\.]+)
+  6520b \[(\w+)\]
+  65215 Contents/MacOS
+  65226 savedAppInfo3.plist
+  6523a com.corecode.MacUpdater
+  65259 i20@?0i8r*12
+  65266 ERROR: MacUpdater's command-line tool only works when you have the 'Pro' or 'Business' license!
+  652c6 Please provide options!
+  652de Incorrect options!
+  652f1 One or more paths you provided were invalid!
+  6531e main
+  65323 main.m
+  6532a parseResponse != nil && "Options parser succeeded but response is nil!!"
+  65373 This option hasn't been implemented yet! Sorry!
+  653a3 MacUpdater
+  653ae name
+  653b3 bundleidentifier_macupdater
+  653cf bundleidentifier_original
+  653e9 installed_path
+  653f8 auto_updatable
+  65407 installed_version
+  65419 newest_version
+  65428 outdated
+  65431 v16@?0@"AppInfo"8
+  65443 apps
+  65448 scan_time
+  65452 Last Scan Date : %s
+  65468 %s v%s (%s)
+  65475 Update to v%s pending
+  6548b Up-to-date
+  65496 Scan did start scanning '%s' app...
+  654bb Scan did stop scanning '%s' app...(updates available)
+  654f2 Scan did stop scanning '%s' app... 
+  65517 Matches for %s
+  65527 Skipping app at '%s' because it is running. To auto-quit running apps, pass the flag
+  6557d Unable to quit app, so this app will be skipped: %s 
+  655b3 The app is currently running but is quit according to your flags: %s 
+  655fa Error : Cannot update app at '%s'. Couldn't locate app at given path!
+  65641 Error : Cannot update app at '%s'. App not supported!
+  65678 App at '%s' is up-to-date!
+  65694   Update failed w/ error :
+  656af     %s
+  656b8 Updating '%s'...
+  656ca Contents of given file failed validation!
+  656f4 No file exists at the given path!
+  65716 Given file was corrupt!
+  6572e Done Scanning.
+  6573d Scanning only outdated apps...
+  6575c Scanning only modified apps...
+  6577b Could not open MacUpdater.app!!
+  6579b Cannot proceed with update because your mac appears offline!
+  657d8 Updating...
+  657e4 Done updating.
+  657f3 Could not open MacUpdater.app!
+  65812 Waiting for MacUpdater.app to open...
+  65838 Unable to initialize update! Failed to parse kSavedInfoFile!!
+  65876 the SELFUPDATE function is not yet implemented!
+  658a6  __  __                  _    _               _           _
+  658e2 |  \/  |                | |  | |             | |         | |
+  6591f | \  / |   __ _    ___  | |  | |  _ __     __| |   __ _  | |_    ___   _ __
+  6596b | |\/| |  / _` |  / __| | |  | | | '_ \   / _` |  / _` | | __|  / _ \ | '__|
+  659b8 | |  | | | (_| | | (__  | |__| | | |_) | | (_| | | (_| | | |_  |  __/ | |
+  65a02 |_|  |_|  \__,_|  \___|  \____/  | .__/   \__,_|  \__,_|  \__|  \___| |_|
+  65a4c                                  | |
+  65a71                                  |_|
+  65a96 Scan failed to start!
+  65aac Scan did prepare...
+  65ac0 Scan did begin...
+  65ad2 Scan did stop!
+  65ae1   Update started...
+  65af5   Update success!
+  65b0a .0.0
+  65b82 10.16
+  65b8b 10.17
+  65b94 10.18
+  65b9d 10.19
+  65ba6 10.20
+  65baf 10.21
+  65bb8 +[JMSUOSVersionComparator isSystemVersionNewerThanOurSystemVersion:]
+  65bfd JMSUStandardVersionComparator.m
+  65c1d ourOSVersionWith11String
+  65c38 channel
+  65c40 beta
+  65c45 isBetaBuild
+  65c51 alpha
+  65c57 prerelease
+  65c62 preview
+  65c71 private
+  65c7d internal
+  65c86 Info: dismissing feed item that has a beta tag: %@
+  65cb9 title
+  65cbf stable
+  65cc6 native
+  65ccd default
+  65cd5 release
+  65cdd Warning: unknown feed channel: '%@' %@
+  65d04 pubDate
+  65d0c releaseNotesLink
+  65d1d description
+  65d29 markdownDescription
+  65d3d enclosure
+  65d4a marker
+  65d51 windows
+  65d59 linux
+  65d5f Info: dismissing feed item as enclosure that has a beta tag: %@
+  65d9f version
+  65da7 Info: dismissing feed item as the first enclosure that has windows or linux binary: %@
+  65dfe length
+  65e05 dsaSignature
+  65e12 edSignature
+  65e1e shortVersionString
+  65e31 minimumSystemVersion
+  65e49 q24@?0@"ONOXMLElement"8@"ONOXMLElement"16
+  65e73 .dmg
+  65e78 .zip
+  65e7d text/javascript, text/html, application/xml, */*
+  65eae Accept
+  65eb5 User-Agent
+  65ec0 Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)
+  65ef0 <rss
+  65ef5 </rss
+  65efb Fatal Error: download of feed yielded exception %@ %@
+  65f31 feedURL, exception.description
+  65f50 </channel>
+  65f5b <beta>
+  65f62 ERRORERRORERROR: feed contains <beta> tag: %@
+  65f90 <channel>
+  65f9a MORECHANNELWARNING_%@
+  65fb0 Warning: feed has more than one channel, please double check if just using the first one is what we want: %@ or remove the feed. THIS WARNING WILL APPEAR JUST ONCE so better not ignore it
+  6606c unparsable
+  66077 errorType, feedURL, error, @(data.length)
+  660a1 ERROR: SparkleFeedParser crashed trying to parse the feed: '%@'
+  660e1 SparkleFeedParser did not find any items in feed '%@'
+  66117 noitems
+  6611f errorType, feedURL, @(data.length), feedstr, bt
+  6614f site.pkg
+  66158 Error: SparkleFeedParser did not find suspicious viruslike URL in feed '%@'
+  661a4 Error: SparkleFeedParser did not find any comparable version number in feed '%@'
+  661f5 noversionsnumber
+  66206 errorType, feedURL , _newestItemForAnyOS.pubDate, _newestItemForAnyOS.downloadURL, @(_itemsArray.count), @(data.length), feedstr
+  66287 Error: SparkleFeedParser did not find any version compatible with current OS in feed '%@'
+  662e1 anycompatible
+  662ef errorType, feedURL, _newestItemForAnyOS.pubDate, _newestItemForAnyOS.downloadURL, @(_itemsArray.count), @(data.length)
+  66366 item
+  6636b q24@?0@"SparkleFeedItem"8@"SparkleFeedItem"16
+  663a0 &gt;
+  663a5 &lt;
+  663ac <html><style>body {overflow-wrap: break-word; font-family: -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; font-size: 13px;line-height:1.5;} font.blue { color:blue } font.red {color:red} font.indigo {color:indigo} @media (prefers-color-scheme: dark) {body { color: #dedede; background: #242527;} font.blue {color:#81b4f9} font.red {color:#e48070} font.indigo {color:#a39bf3} a {color: #6191e7} a:hover {color: #8dabe0}}</style><body>%@</body></html>
+  6657f <script type='text/javascript'>var fr%i = document.getElementById('frame%i');var doc%i = document.getElementById('frame%i').contentWindow.document;doc%i.open();doc%i.write('%@');doc%i.close();fr%i.height = 0;fr%i.height = (doc%i.body.scrollHeight + 10) + 'px';setInterval(function(){ fr%i.height = (doc%i.body.scrollHeight) + 'px'; }, 100); </script>
+  666de <h3 class='header'>%@ %@</h3><iframe style='overflow:hidden;' scrolling='no' frameborder='0' id='frame%i'></iframe><br>
+  66756 (%@)
+  6675b <html><style>body {overflow-wrap: break-word; font-family: -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; font-size: 13px;line-height:1.5;} font.blue { color:blue } font.red {color:red} font.indigo {color:indigo} @media (prefers-color-scheme: dark) {body { color: #dedede; background: #242527;} font.blue {color:#81b4f9} font.red {color:#e48070} font.indigo {color:#a39bf3} a {color: #6191e7} a:hover {color: #8dabe0}}</style><body>%@%@%@</body></html>
+  66932 SFPE_%@
+  6693a  %@ %@ %@ %@
+  66947 Date: %@ Version: %@ Exception:%@
+  66969 corelib_exception_info
+  66980 -[CoreLib init]
+  66990 CoreLib.m
+  6699e This application can not be launched because its 'Application Support' folder is not a folder but a file. Please remove the file '%@' and re-launch this app.
+  66a3c This application can not be launched because the 'Application Support' can not be created at the path '%@'.
+  66aa8 Error: %@
+  66ab5 ~/Library/Preferences/%@.plist
+  66ad4 ~/Library/Logs/DiagnosticReports/
+  66af6 self BEGINSWITH[cd] %@ AND (self ENDSWITH '.crash' OR self ENDSWITH '.ips')
+  66b42 @16@?0@"NSString"8
+  66b55 /Library/Logs/DiagnosticReports/
+  66b76 /System/Library/
+  66b87 -[CoreLib homeURLOutsideSandbox]
+  66bab Preferences (BASE64): %@
+  66bc4 crash
+  66bca DSC_%@
+  66bd1 Crash Reports: 
+  66be5 FeedbackEmail
+  66bf3 feedback@corecode.io
+  66c0c JMHostInformation
+  66c1e ARM (Native)
+  66c2b <Insert Support Request Here>
+  66c49 %@ v%@ (%i) Support Request
+  66c6b P.S: Hardware: %@ [%@] Software: %@ Admin: %i UDID: %@
+  66ca8 RECIPIENT: %@
+  66cb7 SUBJECT: %@
+  66cc4 CONTENT: %@
+  66cd0 mailto:%@?subject=%@&body=%@
+  66ced s%@?subject=%@ Beta Versions&body=Hello
+  66d15 I would like to test upcoming beta versions of %@.
+  66d4d VendorProductPage
+  66d5f %@%@/
+  66d65 https://www.corecode.io/
+  66d7e StoreProductPage
+  66d8f https
+  66d95 macappstore
+  66da1 &at=1000lwks
+  66dae AlternativetoProductPage
+  66dc7 MacupdaternetProductPage
+  66de0 FilehorseProductPage
+  66df5 alert_feedback %@ %@
+  66e11  You can contact our support with detailed information so that we can fix this problem.
+  66e6a Information: %@
+  66e7a mailto:%@?subject=%@ v%@ (%i) Problem Report&body=Hello
+  66eb2 A %@ error in %@ occurred (%@).
+  66ed8 P.S. Details: %@
+  66eeb P.P.S: Hardware: %@ Software: %@ UDID: %@ Admin: %i
+  66f20 Preferences: %@
+  66f31 fatal
+  66f37 Fatal Error
+  66f43 Error
+  66f49 Send to support
+  66f59 Continue
+  66f62 _alert_input
+  66f6f buttons
+  66f77 result
+  66f7e Alert Input: %@@
+  66f8f Alert Input: finished %li
+  66fa9 alert_customicon
+  66fba Alert: %@ - %@
+  66fc9 Alert: finished %li
+  66fdd Fatal: your disk is full - please never let that happen again
+  6701b Emergency
+  67025 Alert
+  6702b Critical
+  67034 Warning
+  6703c Notice
+  67043 Info
+  67048 Debug
+  6704e _cc_log_tologfile
+  67060 level < 8
+  6706a MMM dd
+  67071 %@ %@  %@[%i] <%@>: %@
+  67089 could not open create data from string '%@' for log
+  670be [91m%s
+  670ca warning
+  670d3 [93m%s
+  670e3 CoreLib_nevercheckcrashes
+  670fd 2007 01 01
+  67108 yyyy dd MM
+  67113 CoreLib_lastcrashdate
+  67129 **********
+  67134 gpusGenerateCrashLog
+  67149 "bug_type":"309"
+  6715a Crashed Thread
+  67169 KERN_MEMORY_ERROR
+  6717b EXC_CORPSE_NOTIFY
+  6718d Bus error: 10
+  6719b Namespace SIGNAL, Code 0xa
+  671b6 exc handler
+  671c2  Crash Report
+  671d0 It seems like %@ has crashed recently. Please consider sending the crash-log to help fix this problem. Also, make sure you are using the latest version by using the built-in update mechanism since most reported crashes are already fixed in the latest version.
+  672d4 Send
+  672d9 Never
+  672df /InputManagers/
+  672ef .DS_Store
+  672f9  %@ 
+  672fe %@ v%@ (%i) Crash Report (License code: %@)
+  6732a Unfortunately %@ has crashed!
+  67349 --%@--
+  67352 Input Managers: %@
+  67366 Crash Log (%d):
+  67377 **********
+  67385 User Defaults:
+  67395 **********
+  673a4 Darkmode: %i
+  673b1 Please fill in additional details here
+  673d8 Warning: %@ was unable to open the URL.
+  67400 Warning: shared user defaults controller could not commit editing
+  67442 -[JMCorrectTimer scheduleTimer]
+  67462 JMCorrectTimer.m
+  67473 self.timer && self.dropBlock && self.timerBlock
+  674a3 -[JMCorrectTimer timer:]
+  674bc -[JMCorrectTimer receiveSleepNote:]
+  674e0 Error: JMCorrectTimer: receiveWakeNote but timer
+  67511 -[JMCorrectTimer receiveWakeNote:]
+  67534 self.dropBlock
+  67543 [%p %p %p %p] Error: old URLSession got didReceiveData - high CPU strain? %lu %lu %@
+  67598 [%p %p %p %p] Error: old URLSession got didCompleteWithError / error  - high CPU strain? %lu %@
+  675f8 [%p %p %p %p] Error: old URLSession got didCompleteWithError - high CPU strain? %lu %@
+  6764f CoreCodeAssociatedValue
+  6766a %@, 
+  6766f Error: JSON write fails! input %@ data %@ err %@
+  676a0 Error: XML write fails! input %@ data %@ err %@
+  676d3 i16@?0@"NSString"8
+  676e6 Error: task argument size approaching or above limit, spawn will fail
+  6772c v16@?0@"NSFileHandle"8
+  67743 Error: got exception %@ while trying to perform task %@
+  6777b Info: sleeping in order to be able to get terminationStatus for: %@
+  677bf Error: task is still running, avoiding to try to obtain terminationStatus for: %@
+  67811 Error: got exception '%@' while trying to get terminationStatus for: %@
+  67859 -[NSArray(CoreCode) runAsTaskWithProgressBlock:terminationStatus:]_block_invoke
+  678a9 Foundation+CoreCode.m
+  678bf sema
+  678c4 v16@?0@"NSTask"8
+  678d5 Error: task is still running, avoiding to try to obtain terminationStatus %@
+  67922 B32@?0@8Q16^B24
+  67935 -[NSString(CoreCode) pathsMatchingPattern]
+  67960 [self count:@"**"] == 1
+  67978 -[NSString(CoreCode) characterSet]
+  6799e Error: non-ascii string problem
+  679be Error: there is no named image with name: %@
+  679eb /etc/
+  679f1 /tmp/
+  679f7 /var/
+  679fd /private
+  67a06 @"%@"
+  67a0c -[NSString(CoreCode) fileSize]
+  67a2b fileManager
+  67a3a -[NSString(CoreCode) isFloatNumber]_block_invoke
+  67a6b TEST
+  67a70 -[NSString(CoreCode) isWriteablePath]
+  67a96 abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!#$%&'*+-/=?^_`{|}~.
+  67ae9 abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-.
+  67b2a -[NSString(CoreCode) isValidEmail]_block_invoke
+  67b5a localValid
+  67b65 domainValid
+  67b71 -[NSString(CoreCode) directoryContents]
+  67b99 -[NSString(CoreCode) directoryContentsRecursive]
+  67bca -[NSString(CoreCode) directoryContentsRecursiveAbsolute]
+  67c03 -[NSString(CoreCode) uniqueFile]
+  67c24 %@-%i.%@
+  67c2d Error: can not write null data to file %@
+  67c57 Error: writing data to file has failed (file: %@ data: %lu error: %@)
+  67c9d -[NSString(CoreCode) fileExists]
+  67cbe -[NSString(CoreCode) resourcePath]
+  67ce1 bundle
+  67ce8 -[NSString(CoreCode) resourceURL]
+  67d0d %@%@
+  67d12 HOME
+  67d17 k9BBV15zFYi44YyB
+  67d28 -[NSString(CoreCode) stringByReplacingMultipleStrings:]
+  67d60 ![self containsString:@"k9BBV15zFYi44YyB"]
+  67d8b (\W)%@(\W)
+  67d96 $1%@$2
+  67d9d (\W)%@(\Z)
+  67da8 $1%@
+  67dad ([^:,;,-]\s)%@(\s)
+  67e06 e.g.
+  67e0b i.e.
+  67e17 down
+  67e1c from
+  67e21 into
+  67e26 like
+  67e2b near
+  67e30 onto
+  67e35 over
+  67e3a than
+  67e3f with
+  67e44 upon
+  67e49 %02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x
+  67e9a %02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x
+  67f1b -[NSString(CoreCode) replaced:with:]
+  67f40 str2
+  67f45 -[NSString(CoreCode) defaultArray]
+  67f68 userDefaults
+  67f75 -[NSString(CoreCode) setDefaultArray:]
+  67f9c -[NSString(CoreCode) defaultDict]
+  67fbe -[NSString(CoreCode) setDefaultDict:]
+  67fe4 -[NSString(CoreCode) defaultObject]
+  68008 -[NSString(CoreCode) setDefaultObject:]
+  68030 -[NSString(CoreCode) defaultString]
+  68054 -[NSString(CoreCode) defaultURL]
+  68075 -[NSString(CoreCode) setDefaultURL:]
+  6809a -[NSString(CoreCode) defaultInt]
+  680bb -[NSString(CoreCode) setDefaultInt:]
+  680e0 -[NSString(CoreCode) defaultFloat]
+  68103 -[NSString(CoreCode) setDefaultFloat:]
+  6812a Error: can not convert string to data!
+  68151 &amp;
+  68157 &quot;
+  6815e &#39;
+  68164 &Agrave;
+  6816d &Aacute;
+  68176 &Acirc;
+  6817e &Atilde;
+  68187 &Auml;
+  6818e &Aring;
+  68196 &AElig;
+  6819e &Ccedil;
+  681a7 &Egrave;
+  681b0 &Eacute;
+  681b9 &Ecirc;
+  681c1 &Euml;
+  681c8 &Igrave;
+  681d1 &Iacute;
+  681da &Icirc;
+  681e2 &Iuml;
+  681e9 &ETH;
+  681ef &Ntilde;
+  681f8 &Ograve;
+  68201 &Oacute;
+  6820a &Ocirc;
+  68212 &Otilde;
+  6821b &Ouml;
+  68222 &Oslash;
+  6822b &Ugrave;
+  68234 &Uacute;
+  6823d &Ucirc;
+  68245 &Uuml;
+  6824c &Yacute;
+  68255 &THORN;
+  6825d &szlig;
+  68265 &agrave;
+  6826e &aacute;
+  68277 &acirc;
+  6827f &atilde;
+  68288 &auml;
+  6828f &aring;
+  68297 &aelig;
+  6829f &ccedil;
+  682a8 &egrave;
+  682b1 &eacute;
+  682ba &ecirc;
+  682c2 &euml;
+  682c9 &igrave;
+  682d2 &iacute;
+  682db &icirc;
+  682e3 &iuml;
+  682ea &eth;
+  682f0 &ntilde;
+  682f9 &ograve;
+  68302 &oacute;
+  6830b &ocirc;
+  68313 &otilde;
+  6831c &ouml;
+  68323 &oslash;
+  6832c &ugrave;
+  68335 &uacute;
+  6833e &ucirc;
+  68346 &uuml;
+  6834d &yacute;
+  68356 &thorn;
+  6835e &yuml;
+  68365 flags
+  6836b CCDirectoryObserving
+  68380 -[NSString(CoreCode) startObserving:withFileLevelEvents:]
+  683ba self.fileURL.fileIsDirectory || self.fileURL.fileIsBundle
+  683f4 %02x
+  683f9 NoFile
+  68400 com.apple.quarantine
+  68415 -[NSURL(CoreCode) directoryContents]
+  6843a -[NSURL(CoreCode) directoryContentsRecursive]
+  68468 B24@?0@"NSURL"8@"NSError"16
+  68484 -[NSURL(CoreCode) fileExists]
+  684a2 -[NSURL(CoreCode) directorySize]
+  684c3 -[NSURL(CoreCode) isWriteablePath]
+  684e6 /usr/bin/curl
+  684fd +[NSURL(CoreCode) URLWithHost:path:query:user:password:fragment:scheme:port:]
+  6854b [path hasPrefix:@"/"]
+  68561 ![query containsString:@"k9BBV15zFYi44YyB"]
+  68591 v32@?0@"NSData"8@"NSURLResponse"16@"NSError"24
+  685c0 POST
+  685c5 application/x-www-form-urlencoded
+  685e7 Content-Type
+  685f6 Error: used fallback conversion %li data %@ => %lu / %@
+  6862e Error: could not create string from data %@
+  6865a %02lx
+  68660 Error: JSON read fails! input %@ dict %@ err %@
+  68690 Error: JSON read fails! input is class %@ instead of array
+  686cb Error: JSON read fails! input is class %@ instead of dictionary
+  6870b v32@?0@"NSTextCheckingResult"8Q16^B24
+  68731 MMM d yyyy
+  6873c EEE, dd MMM yyyy HH:mm:ss ZZZ
+  6875a yyyy-MM-dd'T'HH:mm:ss'Z'
+  68773 %im %is
+  68782 %@ : %@, 
+  6878c %@:%@
+  68792 Basic %@
+  6879b Authorization
+  68c69 -unsupportedLiteralObject: %@-
+  68c88 unichar %i: %@
+  68c98 @(%@)
+  68c9e Error: stringForKey:ofForeignApp: called with nil bundleID
+  68cd9 Error: objectForKey:ofForeignApp: called with nil bundleID
+  68d14 icon-appstore
+  68d22 icon-alternativeto
+  68d35 icon-macupdater
+  68d45 icon-filehorse
+  68d54 JMRatingWindow
+  68d63     Rate on AlternativeTo
+  68d7d     Rate on FileHorse
+  68d93 Confirmation
+  68da0 %@ asks for your feedback only rarely and at maximum only once per app-version. Are you sure you want to turn this off completely?
+  68e23 Turn off feedback dialog
+  68e3c persistentCache.dict
+  68e51 -[JMPersistentCache init]
+  68e6b JMPersistentCache.m
+  68e7f self.cache
+  68e8a Error: JMPersistentCache cannot read file at path %@
+  68ebf Error: JMPersistentCache cannot encode cach with error %@
+  68ef9 -[JMPersistentCache save:]
+  68f14 Error: JMPersistentCache cannot write file %@ with error %@
+  68f50 ((err2.code == NSFileWriteOutOfSpaceError || err2.code == NSFileWriteNoPermissionError || err2.code == NSFileNoSuchFileError || underlyingError.code == 23) || ((err2.code == NSFileWriteOutOfSpaceError || err2.code == NSFileWriteNoPermissionError || err2.code == NSFileNoSuchFileError || underlyingError.code == 23) && (err2.description)))
+  690a3 v32@?0@8@16^B24
+  690b3 CFBundleIconFile
+  690c4 .icns
+  690ca info1 %f %@ %@ 
+  690da +[IconHelper pngIconDataForApp:]
+  690fb /Users/julian/Documents/CoreCode/ShippingApps/MacUpdater/MacUpdater/Helpers/IconHelper.m
+  69154 info2 %f %@ %@ 
+  69164 /Contents/Info.plist
+  69179 pngIconDataForApp %@ %i %@
+  69194 cgRef
+  6919a +[IconHelper isIncompatibleIcon:]
+  691bc fmt == 0 || fmt == NSBitmapFormatAlphaNonpremultiplied || fmt == NSBitmapFormatFloatingPointSamples
+  69220 GOT INCOMPATIBLE image: planar %i,samplesPerPixel %li,bitsPerPixel %li,bytesPerRow %li,bytesPerPlane %li,numberOfPlanes %li,bitmapFormat %lu %@
+  692b0 label
+  692b6 value
+  692bc zrgfrapelcc?
+  692c9 kCFAllocatorNull
+  692da CFDataCreateWithBytesNoCopy
+  692f6 CFPropertyListCreateWithData
+  69313 CFPropertyListCreateFromXMLData
+  69333 CFStringCreateWithCStringNoCopy
+  69353 CFDictionaryGetValue
+  69368 CFGetTypeID
+  69374 CFStringGetTypeID
+  69386 CFStringGetCString
+  69399 CFRelease
+  693a3 /System/Library/CoreServices/SystemVersion.plist
+  693d4 ProductVersion
+  693e3 %d.%d.%d
+  693ec AppInfo
+  693f7 UpdateInfoMAS
+  69405 NSSecureCoding
+  69414 NSCoding
+  6941f UpdateInfoSparkle
+  69433 UpdateInfoCask
+  69444 UpdateInfoDB
+  69453 VersionNumber
+  69461 JMAppVolumeRenamedObserver
+  6947e JMAppMovedHandler
+  69490 HTTPCleaning
+  6949d StupidDeveloperFixup
+  694b2 CGIInfoHelper
+  694c0 NetworkCacheManager
+  694d6 MUCLIOptParser
+  694e5 MUCLIOptParserResponse
+  694fc MUCLIOptParserListResponse
+  69517 MUCLIOptParserScanResponse
+  69532 MUCLIOptParserUpdateResponse
+  69551 MUCLIOptParserSelfupdateResponse
+  69572 JMURLButton
+  6957e LoginItemManager
+  6958f MUCLIAppInfoReader
+  695a2 AppQuitHelper
+  695b0 TagColor
+  695b9 TagColors
+  695c3 JMWKWebView
+  695cf WKNavigationDelegate
+  695e4 NSObject
+  695ef KeyedColorUnarchiveFromData
+  6960b InvalidEmailValueTransformer
+  69628 ValidEmailValueTransformer
+  69643 EmptyArrayValueTransformer
+  6965e NonemptyArrayValueTransformer
+  6967c BaseValueTransformer
+  69691 OddValueTransformer
+  696a5 EvenValueTransformer
+  696ba NumericComparisonValueTransformer
+  696dc SmallerthanValueTransformer
+  696f8 LargerthanValueTransformer
+  69713 EqualtoValueTransformer
+  6972b DifferenttoValueTransformer
+  69747 Smallerthan0ValueTransformer
+  69764 Largerthan0ValueTransformer
+  69780 Equalto0ValueTransformer
+  69799 Differentto0ValueTransformer
+  697b6 Smallerthan1ValueTransformer
+  697d3 Largerthan1ValueTransformer
+  697ef Equalto1ValueTransformer
+  69808 Differentto1ValueTransformer
+  69825 Smallerthan2ValueTransformer
+  69842 Largerthan2ValueTransformer
+  6985e Equalto2ValueTransformer
+  69877 Differentto2ValueTransformer
+  69894 Smallerthan3ValueTransformer
+  698b1 Largerthan3ValueTransformer
+  698cd Equalto3ValueTransformer
+  698e6 Differentto3ValueTransformer
+  69903 Smallerthan4ValueTransformer
+  69920 Largerthan4ValueTransformer
+  6993c Equalto4ValueTransformer
+  69955 Differentto4ValueTransformer
+  69972 Smallerthan5ValueTransformer
+  6998f Largerthan5ValueTransformer
+  699ab Equalto5ValueTransformer
+  699c4 Differentto5ValueTransformer
+  699e1 Smallerthan6ValueTransformer
+  699fe Largerthan6ValueTransformer
+  69a1a Equalto6ValueTransformer
+  69a33 Differentto6ValueTransformer
+  69a50 Smallerthan7ValueTransformer
+  69a6d Largerthan7ValueTransformer
+  69a89 Equalto7ValueTransformer
+  69aa2 Differentto7ValueTransformer
+  69abf Smallerthan8ValueTransformer
+  69adc Largerthan8ValueTransformer
+  69af8 Equalto8ValueTransformer
+  69b11 Differentto8ValueTransformer
+  69b2e Smallerthan9ValueTransformer
+  69b4b Largerthan9ValueTransformer
+  69b67 Equalto9ValueTransformer
+  69b80 Differentto9ValueTransformer
+  69b9d Smallerthan10ValueTransformer
+  69bbb Largerthan10ValueTransformer
+  69bd8 Equalto10ValueTransformer
+  69bf2 Differentto10ValueTransformer
+  69c10 Smallerthan11ValueTransformer
+  69c2e Largerthan11ValueTransformer
+  69c4b Equalto11ValueTransformer
+  69c65 Differentto11ValueTransformer
+  69c83 Smallerthan12ValueTransformer
+  69ca1 Largerthan12ValueTransformer
+  69cbe Equalto12ValueTransformer
+  69cd8 Differentto12ValueTransformer
+  69cf6 Smallerthan13ValueTransformer
+  69d14 Largerthan13ValueTransformer
+  69d31 Equalto13ValueTransformer
+  69d4b Differentto13ValueTransformer
+  69d69 Smallerthan14ValueTransformer
+  69d87 Largerthan14ValueTransformer
+  69da4 Equalto14ValueTransformer
+  69dbe Differentto14ValueTransformer
+  69ddc Smallerthan15ValueTransformer
+  69dfa Largerthan15ValueTransformer
+  69e17 Equalto15ValueTransformer
+  69e31 Differentto15ValueTransformer
+  69e4f Smallerthan16ValueTransformer
+  69e6d Largerthan16ValueTransformer
+  69e8a Equalto16ValueTransformer
+  69ea4 Differentto16ValueTransformer
+  69ec2 Smallerthan17ValueTransformer
+  69ee0 Largerthan17ValueTransformer
+  69efd Equalto17ValueTransformer
+  69f17 Differentto17ValueTransformer
+  69f35 Smallerthan18ValueTransformer
+  69f53 Largerthan18ValueTransformer
+  69f70 Equalto18ValueTransformer
+  69f8a Differentto18ValueTransformer
+  69fa8 Smallerthan19ValueTransformer
+  69fc6 Largerthan19ValueTransformer
+  69fe3 Equalto19ValueTransformer
+  69ffd Differentto19ValueTransformer
+  6a01b Smallerthan20ValueTransformer
+  6a039 Largerthan20ValueTransformer
+  6a056 Equalto20ValueTransformer
+  6a070 Differentto20ValueTransformer
+  6a08e Smallerthan21ValueTransformer
+  6a0ac Largerthan21ValueTransformer
+  6a0c9 Equalto21ValueTransformer
+  6a0e3 Differentto21ValueTransformer
+  6a101 Smallerthan22ValueTransformer
+  6a11f Largerthan22ValueTransformer
+  6a13c Equalto22ValueTransformer
+  6a156 Differentto22ValueTransformer
+  6a174 Smallerthan23ValueTransformer
+  6a192 Largerthan23ValueTransformer
+  6a1af Equalto23ValueTransformer
+  6a1c9 Differentto23ValueTransformer
+  6a1e7 Smallerthan24ValueTransformer
+  6a205 Largerthan24ValueTransformer
+  6a222 Equalto24ValueTransformer
+  6a23c Differentto24ValueTransformer
+  6a25a Smallerthan25ValueTransformer
+  6a278 Largerthan25ValueTransformer
+  6a295 Equalto25ValueTransformer
+  6a2af Differentto25ValueTransformer
+  6a2cd Smallerthan26ValueTransformer
+  6a2eb Largerthan26ValueTransformer
+  6a308 Equalto26ValueTransformer
+  6a322 Differentto26ValueTransformer
+  6a340 Smallerthan27ValueTransformer
+  6a35e Largerthan27ValueTransformer
+  6a37b Equalto27ValueTransformer
+  6a395 Differentto27ValueTransformer
+  6a3b3 Smallerthan28ValueTransformer
+  6a3d1 Largerthan28ValueTransformer
+  6a3ee Equalto28ValueTransformer
+  6a408 Differentto28ValueTransformer
+  6a426 Smallerthan29ValueTransformer
+  6a444 Largerthan29ValueTransformer
+  6a461 Equalto29ValueTransformer
+  6a47b Differentto29ValueTransformer
+  6a499 Smallerthan30ValueTransformer
+  6a4b7 Largerthan30ValueTransformer
+  6a4d4 Equalto30ValueTransformer
+  6a4ee Differentto30ValueTransformer
+  6a50c Smallerthan31ValueTransformer
+  6a52a Largerthan31ValueTransformer
+  6a547 Equalto31ValueTransformer
+  6a561 Differentto31ValueTransformer
+  6a57f Smallerthan32ValueTransformer
+  6a59d Largerthan32ValueTransformer
+  6a5ba Equalto32ValueTransformer
+  6a5d4 Differentto32ValueTransformer
+  6a5f2 Smallerthan33ValueTransformer
+  6a610 Largerthan33ValueTransformer
+  6a62d Equalto33ValueTransformer
+  6a647 Differentto33ValueTransformer
+  6a665 Smallerthan34ValueTransformer
+  6a683 Largerthan34ValueTransformer
+  6a6a0 Equalto34ValueTransformer
+  6a6ba Differentto34ValueTransformer
+  6a6d8 Smallerthan35ValueTransformer
+  6a6f6 Largerthan35ValueTransformer
+  6a713 Equalto35ValueTransformer
+  6a72d Differentto35ValueTransformer
+  6a74b Smallerthan36ValueTransformer
+  6a769 Largerthan36ValueTransformer
+  6a786 Equalto36ValueTransformer
+  6a7a0 Differentto36ValueTransformer
+  6a7be Smallerthan37ValueTransformer
+  6a7dc Largerthan37ValueTransformer
+  6a7f9 Equalto37ValueTransformer
+  6a813 Differentto37ValueTransformer
+  6a831 Smallerthan38ValueTransformer
+  6a84f Largerthan38ValueTransformer
+  6a86c Equalto38ValueTransformer
+  6a886 Differentto38ValueTransformer
+  6a8a4 Smallerthan39ValueTransformer
+  6a8c2 Largerthan39ValueTransformer
+  6a8df Equalto39ValueTransformer
+  6a8f9 Differentto39ValueTransformer
+  6a917 Smallerthan40ValueTransformer
+  6a935 Largerthan40ValueTransformer
+  6a952 Equalto40ValueTransformer
+  6a96c Differentto40ValueTransformer
+  6a98a Smallerthan41ValueTransformer
+  6a9a8 Largerthan41ValueTransformer
+  6a9c5 Equalto41ValueTransformer
+  6a9df Differentto41ValueTransformer
+  6a9fd Smallerthan42ValueTransformer
+  6aa1b Largerthan42ValueTransformer
+  6aa38 Equalto42ValueTransformer
+  6aa52 Differentto42ValueTransformer
+  6aa70 Smallerthan43ValueTransformer
+  6aa8e Largerthan43ValueTransformer
+  6aaab Equalto43ValueTransformer
+  6aac5 Differentto43ValueTransformer
+  6aae3 Smallerthan44ValueTransformer
+  6ab01 Largerthan44ValueTransformer
+  6ab1e Equalto44ValueTransformer
+  6ab38 Differentto44ValueTransformer
+  6ab56 Smallerthan45ValueTransformer
+  6ab74 Largerthan45ValueTransformer
+  6ab91 Equalto45ValueTransformer
+  6abab Differentto45ValueTransformer
+  6abc9 Smallerthan46ValueTransformer
+  6abe7 Largerthan46ValueTransformer
+  6ac04 Equalto46ValueTransformer
+  6ac1e Differentto46ValueTransformer
+  6ac3c Smallerthan47ValueTransformer
+  6ac5a Largerthan47ValueTransformer
+  6ac77 Equalto47ValueTransformer
+  6ac91 Differentto47ValueTransformer
+  6acaf Smallerthan48ValueTransformer
+  6accd Largerthan48ValueTransformer
+  6acea Equalto48ValueTransformer
+  6ad04 Differentto48ValueTransformer
+  6ad22 Smallerthan49ValueTransformer
+  6ad40 Largerthan49ValueTransformer
+  6ad5d Equalto49ValueTransformer
+  6ad77 Differentto49ValueTransformer
+  6ad95 Smallerthan50ValueTransformer
+  6adb3 Largerthan50ValueTransformer
+  6add0 Equalto50ValueTransformer
+  6adea Differentto50ValueTransformer
+  6ae08 Smallerthan51ValueTransformer
+  6ae26 Largerthan51ValueTransformer
+  6ae43 Equalto51ValueTransformer
+  6ae5d Differentto51ValueTransformer
+  6ae7b Smallerthan52ValueTransformer
+  6ae99 Largerthan52ValueTransformer
+  6aeb6 Equalto52ValueTransformer
+  6aed0 Differentto52ValueTransformer
+  6aeee Smallerthan53ValueTransformer
+  6af0c Largerthan53ValueTransformer
+  6af29 Equalto53ValueTransformer
+  6af43 Differentto53ValueTransformer
+  6af61 Smallerthan54ValueTransformer
+  6af7f Largerthan54ValueTransformer
+  6af9c Equalto54ValueTransformer
+  6afb6 Differentto54ValueTransformer
+  6afd4 Smallerthan55ValueTransformer
+  6aff2 Largerthan55ValueTransformer
+  6b00f Equalto55ValueTransformer
+  6b029 Differentto55ValueTransformer
+  6b047 Smallerthan56ValueTransformer
+  6b065 Largerthan56ValueTransformer
+  6b082 Equalto56ValueTransformer
+  6b09c Differentto56ValueTransformer
+  6b0ba Smallerthan57ValueTransformer
+  6b0d8 Largerthan57ValueTransformer
+  6b0f5 Equalto57ValueTransformer
+  6b10f Differentto57ValueTransformer
+  6b12d Smallerthan58ValueTransformer
+  6b14b Largerthan58ValueTransformer
+  6b168 Equalto58ValueTransformer
+  6b182 Differentto58ValueTransformer
+  6b1a0 Smallerthan59ValueTransformer
+  6b1be Largerthan59ValueTransformer
+  6b1db Equalto59ValueTransformer
+  6b1f5 Differentto59ValueTransformer
+  6b213 Smallerthan60ValueTransformer
+  6b231 Largerthan60ValueTransformer
+  6b24e Equalto60ValueTransformer
+  6b268 Differentto60ValueTransformer
+  6b286 Smallerthan61ValueTransformer
+  6b2a4 Largerthan61ValueTransformer
+  6b2c1 Equalto61ValueTransformer
+  6b2db Differentto61ValueTransformer
+  6b2f9 Smallerthan62ValueTransformer
+  6b317 Largerthan62ValueTransformer
+  6b334 Equalto62ValueTransformer
+  6b34e Differentto62ValueTransformer
+  6b36c Smallerthan63ValueTransformer
+  6b38a Largerthan63ValueTransformer
+  6b3a7 Equalto63ValueTransformer
+  6b3c1 Differentto63ValueTransformer
+  6b3df Smallerthan64ValueTransformer
+  6b3fd Largerthan64ValueTransformer
+  6b41a Equalto64ValueTransformer
+  6b434 Differentto64ValueTransformer
+  6b452 Smallerthan65ValueTransformer
+  6b470 Largerthan65ValueTransformer
+  6b48d Equalto65ValueTransformer
+  6b4a7 Differentto65ValueTransformer
+  6b4c5 Smallerthan66ValueTransformer
+  6b4e3 Largerthan66ValueTransformer
+  6b500 Equalto66ValueTransformer
+  6b51a Differentto66ValueTransformer
+  6b538 Smallerthan67ValueTransformer
+  6b556 Largerthan67ValueTransformer
+  6b573 Equalto67ValueTransformer
+  6b58d Differentto67ValueTransformer
+  6b5ab Smallerthan68ValueTransformer
+  6b5c9 Largerthan68ValueTransformer
+  6b5e6 Equalto68ValueTransformer
+  6b600 Differentto68ValueTransformer
+  6b61e Smallerthan69ValueTransformer
+  6b63c Largerthan69ValueTransformer
+  6b659 Equalto69ValueTransformer
+  6b673 Differentto69ValueTransformer
+  6b691 Smallerthan70ValueTransformer
+  6b6af Largerthan70ValueTransformer
+  6b6cc Equalto70ValueTransformer
+  6b6e6 Differentto70ValueTransformer
+  6b704 Smallerthan71ValueTransformer
+  6b722 Largerthan71ValueTransformer
+  6b73f Equalto71ValueTransformer
+  6b759 Differentto71ValueTransformer
+  6b777 Smallerthan72ValueTransformer
+  6b795 Largerthan72ValueTransformer
+  6b7b2 Equalto72ValueTransformer
+  6b7cc Differentto72ValueTransformer
+  6b7ea Smallerthan73ValueTransformer
+  6b808 Largerthan73ValueTransformer
+  6b825 Equalto73ValueTransformer
+  6b83f Differentto73ValueTransformer
+  6b85d Smallerthan74ValueTransformer
+  6b87b Largerthan74ValueTransformer
+  6b898 Equalto74ValueTransformer
+  6b8b2 Differentto74ValueTransformer
+  6b8d0 Smallerthan75ValueTransformer
+  6b8ee Largerthan75ValueTransformer
+  6b90b Equalto75ValueTransformer
+  6b925 Differentto75ValueTransformer
+  6b943 Smallerthan76ValueTransformer
+  6b961 Largerthan76ValueTransformer
+  6b97e Equalto76ValueTransformer
+  6b998 Differentto76ValueTransformer
+  6b9b6 Smallerthan77ValueTransformer
+  6b9d4 Largerthan77ValueTransformer
+  6b9f1 Equalto77ValueTransformer
+  6ba0b Differentto77ValueTransformer
+  6ba29 Smallerthan78ValueTransformer
+  6ba47 Largerthan78ValueTransformer
+  6ba64 Equalto78ValueTransformer
+  6ba7e Differentto78ValueTransformer
+  6ba9c Smallerthan79ValueTransformer
+  6baba Largerthan79ValueTransformer
+  6bad7 Equalto79ValueTransformer
+  6baf1 Differentto79ValueTransformer
+  6bb0f Smallerthan80ValueTransformer
+  6bb2d Largerthan80ValueTransformer
+  6bb4a Equalto80ValueTransformer
+  6bb64 Differentto80ValueTransformer
+  6bb82 Smallerthan81ValueTransformer
+  6bba0 Largerthan81ValueTransformer
+  6bbbd Equalto81ValueTransformer
+  6bbd7 Differentto81ValueTransformer
+  6bbf5 Smallerthan82ValueTransformer
+  6bc13 Largerthan82ValueTransformer
+  6bc30 Equalto82ValueTransformer
+  6bc4a Differentto82ValueTransformer
+  6bc68 Smallerthan83ValueTransformer
+  6bc86 Largerthan83ValueTransformer
+  6bca3 Equalto83ValueTransformer
+  6bcbd Differentto83ValueTransformer
+  6bcdb Smallerthan84ValueTransformer
+  6bcf9 Largerthan84ValueTransformer
+  6bd16 Equalto84ValueTransformer
+  6bd30 Differentto84ValueTransformer
+  6bd4e Smallerthan85ValueTransformer
+  6bd6c Largerthan85ValueTransformer
+  6bd89 Equalto85ValueTransformer
+  6bda3 Differentto85ValueTransformer
+  6bdc1 Smallerthan86ValueTransformer
+  6bddf Largerthan86ValueTransformer
+  6bdfc Equalto86ValueTransformer
+  6be16 Differentto86ValueTransformer
+  6be34 Smallerthan87ValueTransformer
+  6be52 Largerthan87ValueTransformer
+  6be6f Equalto87ValueTransformer
+  6be89 Differentto87ValueTransformer
+  6bea7 Smallerthan88ValueTransformer
+  6bec5 Largerthan88ValueTransformer
+  6bee2 Equalto88ValueTransformer
+  6befc Differentto88ValueTransformer
+  6bf1a Smallerthan89ValueTransformer
+  6bf38 Largerthan89ValueTransformer
+  6bf55 Equalto89ValueTransformer
+  6bf6f Differentto89ValueTransformer
+  6bf8d Smallerthan90ValueTransformer
+  6bfab Largerthan90ValueTransformer
+  6bfc8 Equalto90ValueTransformer
+  6bfe2 Differentto90ValueTransformer
+  6c000 Smallerthan91ValueTransformer
+  6c01e Largerthan91ValueTransformer
+  6c03b Equalto91ValueTransformer
+  6c055 Differentto91ValueTransformer
+  6c073 Smallerthan92ValueTransformer
+  6c091 Largerthan92ValueTransformer
+  6c0ae Equalto92ValueTransformer
+  6c0c8 Differentto92ValueTransformer
+  6c0e6 Smallerthan93ValueTransformer
+  6c104 Largerthan93ValueTransformer
+  6c121 Equalto93ValueTransformer
+  6c13b Differentto93ValueTransformer
+  6c159 Smallerthan94ValueTransformer
+  6c177 Largerthan94ValueTransformer
+  6c194 Equalto94ValueTransformer
+  6c1ae Differentto94ValueTransformer
+  6c1cc Smallerthan95ValueTransformer
+  6c1ea Largerthan95ValueTransformer
+  6c207 Equalto95ValueTransformer
+  6c221 Differentto95ValueTransformer
+  6c23f Smallerthan96ValueTransformer
+  6c25d Largerthan96ValueTransformer
+  6c27a Equalto96ValueTransformer
+  6c294 Differentto96ValueTransformer
+  6c2b2 Smallerthan97ValueTransformer
+  6c2d0 Largerthan97ValueTransformer
+  6c2ed Equalto97ValueTransformer
+  6c307 Differentto97ValueTransformer
+  6c325 Smallerthan98ValueTransformer
+  6c343 Largerthan98ValueTransformer
+  6c360 Equalto98ValueTransformer
+  6c37a Differentto98ValueTransformer
+  6c398 Smallerthan99ValueTransformer
+  6c3b6 Largerthan99ValueTransformer
+  6c3d3 Equalto99ValueTransformer
+  6c3ed Differentto99ValueTransformer
+  6c40b CoreCode
+  6c414 NSView_ClassSelection
+  6c42a NSTextField_AutoFontsize
+  6c443 BlockWrapper
+  6c450 NSControl_BlockAction
+  6c466 JMBlockFormatter
+  6c477 JMFontPopUpButtonCell
+  6c48d JMFontMenu
+  6c498 AppUpdateOperation
+  6c4b1 JMApplicationDelegate
+  6c4ca JMHostInformation
+  6c4dc CaskHelper
+  6c4e7 SubModifier
+  6c4f3 StringToStringVersionModifier
+  6c511 VersionModifier
+  6c523 SplitModifier
+  6c531 StringToArrayVersionModifier
+  6c54e CSVModifier
+  6c55a CharModifier
+  6c567 TrModifier
+  6c572 DeleteModifier
+  6c581 ChompModifier
+  6c58f AfterColonModifier
+  6c5a2 BeforeColonModifier
+  6c5b6 MajorModifier
+  6c5c4 MinorModifier
+  6c5d2 MajorMinorModifier
+  6c5e5 MajorMinorPatchModifier
+  6c5fd MinorPatchModifier
+  6c610 PatchModifier
+  6c61e DotsToUnderscoresModifier
+  6c638 DotsToHyphensModifier
+  6c64e NoHyphensModifier
+  6c660 NoDotsModifier
+  6c66f HyphensToDotsModifier
+  6c685 AfterCommaModifier
+  6c698 BeforeCommaModifier
+  6c6ac DowncaseModifier
+  6c6bd FirstModifier
+  6c6cb ArrayToStringVersionModifier
+  6c6e8 LastModifier
+  6c6f5 AtIndexModifier
+  6c705 Meddle
+  6c70e LicenseHelper
+  6c71c JMRTFView
+  6c726 UserNotificationHelper
+  6c73d UNUserNotificationCenterDelegate
+  6c75e MUCLIAppProxy
+  6c76e VisibilityManager
+  6c783 ONOXPathEnumerator
+  6c796 NSFastEnumeration
+  6c7a8 ONOXPathFunctionResult
+  6c7bf ONOXMLDocument
+  6c7ce ONOSearching
+  6c7db NSCopying
+  6c7e9 ONOXMLElement
+  6c7fa BundleArchitectureHelper
+  6c813 JMSUStandardVersionComparator
+  6c831 JMSUSpecialVersionComparator
+  6c84e JMSUOSVersionComparator
+  6c866 SparkleFeedItem
+  6c876 SparkleFeedParser
+  6c888 CoreLib
+  6c890 FakeAlertWindow
+  6c8a0 JMClickableImageView
+  6c8b5 JMEditableBorderlessWindow
+  6c8d0 JMEmailSender
+  6c8de JMCorrectTimer
+  6c8ef HTTPRetryingDownloader
+  6c906 NSURLSessionDelegate
+  6c91b JMRatingWindowController
+  6c936 JMPersistentCache
+  6c948 JMDocklessApplication
+  6c95e IconHelper
+  6c969 HTTPSecurePOST
+  6c97b @24@0:8@16
+  6c986 @16@0:8
+  6c98e B16@0:8
+  6c996 v20@0:8B16
+  6c9a1 C16@0:8
+  6c9a9 v16@0:8
+  6c9b1 v20@0:8C16
+  6c9bc v24@0:8@16
+  6c9c7 i16@0:8
+  6c9d5 @"NSString"
+  6c9e1 @"NSURL"
+  6c9ea @"VersionNumber"
+  6c9fb @"NSDate"
+  6ca05 @"UpdateInfoMAS"
+  6ca16 @"UpdateInfoSparkle"
+  6ca2b @"UpdateInfoCask"
+  6ca3d @"UpdateInfoDB"
+  6ca4d @"NSArray"
+  6ca58 @"NSNumber"
+  6ca64 @"ConfigFileEntry"
+  6ca77 v24@0:8@"NSCoder"16
+  6ca8b @24@0:8@"NSCoder"16
+  6ca9f @48@0:8@16@24@32@40
+  6cab3 @32@0:8@16@24
+  6cac1 @40@0:8@16@24@32
+  6cad2 q24@0:8@16
+  6cadd B24@0:8@16
+  6cae8 @"NSMutableDictionary"
+  6caff @36@0:8r^*16i24^i28
+  6cb13 @20@0:8i16
+  6cb1e v20@0:8i16
+  6cb29 @48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16
+  6cb53 @32@0:8@16^i24
+  6cb62 v28@0:8i16@?20
+  6cb71 @"NSMutableArray"
+  6cb83 B32@0:8@16^@24
+  6cb92 B28@0:8@16B24
+  6cba0 B32@0:8@16@24
+  6cbae v32@0:8@16@24
+  6cbbc B36@0:8@16f24@28
+  6cbcd @24@0:8Q16
+  6cbd8 Q16@0:8
+  6cbe2 r*16@0:8
+  6cbeb #16@0:8
+  6cbf3 @24@0:8:16
+  6cbfe @32@0:8:16@24
+  6cc0c @40@0:8:16@24@32
+  6cc1d B24@0:8#16
+  6cc28 B24@0:8:16
+  6cc33 Vv16@0:8
+  6cc3c ^{_NSZone=}16@0:8
+  6cc4e B24@0:8@"Protocol"16
+  6cc63 @"NSString"16@0:8
+  6cc75 v40@0:8@16@24@?32
+  6cc87 v48@0:8@16@24@32@?40
+  6cc9c v40@0:8@16@24@32
+  6ccad v40@0:8@"WKWebView"16@"WKNavigationAction"24@?<v@?q>32
+  6cce4 v48@0:8@"WKWebView"16@"WKNavigationAction"24@"WKWebpagePreferences"32@?<v@?q@"WKWebpagePreferences">40
+  6cd4b v40@0:8@"WKWebView"16@"WKNavigationResponse"24@?<v@?q>32
+  6cd84 v32@0:8@"WKWebView"16@"WKNavigation"24
+  6cdab v40@0:8@"WKWebView"16@"WKNavigation"24@"NSError"32
+  6cdde v40@0:8@"WKWebView"16@"NSURLAuthenticationChallenge"24@?<v@?q@"NSURLCredential">32
+  6ce31 v24@0:8@"WKWebView"16
+  6ce47 v40@0:8@"WKWebView"16@"NSURLAuthenticationChallenge"24@?<v@?B>32
+  6ce88 v40@0:8@"WKWebView"16@"WKNavigationAction"24@"WKDownload"32
+  6cec4 v40@0:8@"WKWebView"16@"WKNavigationResponse"24@"WKDownload"32
+  6cf02 q16@0:8
+  6cf0a v24@0:8q16
+  6cf17 @32@0:8{CGSize=dd}16
+  6cf2c v32@0:8d16@24
+  6cf3a @24@0:8#16
+  6cf45 @24@0:8q16
+  6cf50 @?16@0:8
+  6cf59 v24@0:8@?16
+  6cf68 v32@0:8@16q24
+  6cf76 @"<AppUpdateOperationDelegate>"
+  6cf96 @"AppInfo"
+  6cfa1 @"NSProgress"
+  6cfaf v36@0:8i16@20@28
+  6cfc0 v44@0:8i16i20i24@28B36B40
+  6cfda v28@0:8r*16C24
+  6cfe9 v32@0:8^@16@24
+  6cff8 @"JMRatingWindowController"
+  6d014 d16@0:8
+  6d01c B20@0:8B16
+  6d027 @20@0:8B16
+  6d032 v48@0:8@16@24@32@40
+  6d046 C20@0:8i16
+  6d051 @28@0:8@16i24
+  6d05f @52@0:8@16i24d28i36d40B48
+  6d079 @48@0:8@16d24i32d36B44
+  6d090 B32@0:8Q16@24
+  6d09e @"<VersionModifier>"24@0:8@"NSString"16
+  6d0c6 @"NSString"24@0:8@"NSString"16
+  6d0e5 @"NSArray"24@0:8@"NSString"16
+  6d103 @"NSString"24@0:8@"NSArray"16
+  6d121 v36@0:8C16@20@28
+  6d132 v28@0:8@16i24
+  6d140 @"<MeddleDelegate>"
+  6d154 v40@0:8@"UNUserNotificationCenter"16@"UNNotification"24@?<v@?Q>32
+  6d196 v40@0:8@"UNUserNotificationCenter"16@"UNNotificationResponse"24@?<v@?>32
+  6d1df v32@0:8@"UNUserNotificationCenter"16@"UNNotification"24
+  6d217 v18@0:8{MUCLIAppProxyScanFlags=BB}16
+  6d23c v32@0:8@16^{MUCLIAppProxyUpdateFlags=BBBBBB}24
+  6d26b B20@0:8C16
+  6d276 I16@0:8
+  6d27e v20@0:8I16
+  6d289 @"NSImage"
+  6d296 @"NSMenu"
+  6d2a0 @"NSPopover"
+  6d2ad @"NSStatusItem"
+  6d2bf Q40@0:8^{?=Q^@^Q[5Q]}16^@24Q32
+  6d2de ^{_xmlXPathObject=i^{_xmlNodeSet}id*^vi^vi}16@0:8
+  6d310 v24@0:8^{_xmlXPathObject=i^{_xmlNodeSet}id*^vi^vi}16
+  6d345 v24@0:8Q16
+  6d350 ^{_xmlXPathObject=i^{_xmlNodeSet}id*^vi^vi}
+  6d37c @"ONOXMLDocument"
+  6d38e @40@0:8@16Q24^@32
+  6d3a0 @32@0:8@16^@24
+  6d3af v32@0:8@16@?24
+  6d3be @"<NSFastEnumeration>"24@0:8@"NSString"16
+  6d3e8 @"ONOXPathFunctionResult"24@0:8@"NSString"16
+  6d415 v32@0:8@"NSString"16@?<v@?@"ONOXMLElement">24
+  6d443 v32@0:8@"NSString"16@?<v@?@"ONOXMLElement"Q^B>24
+  6d474 @"ONOXMLElement"24@0:8@"NSString"16
+  6d498 @24@0:8^{_NSZone=}16
+  6d4ad @24@0:8^{_xmlDoc=^vi*^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlDoc}ii^{_xmlDtd}^{_xmlDtd}^{_xmlNs}**^v^v*i^{_xmlDict}^vii}16
+  6d53d @24@0:8^{_xmlNode=^vi*^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlDoc}^{_xmlNs}*^{_xmlAttr}^{_xmlNs}^vSS}16
+  6d5ba @24@0:8^{_xmlXPathObject=i^{_xmlNodeSet}id*^vi^vi}16
+  6d5ef ^{_xmlDoc=^vi*^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlDoc}ii^{_xmlDtd}^{_xmlDtd}^{_xmlNs}**^v^v*i^{_xmlDict}^vii}16@0:8
+  6d67c v24@0:8^{_xmlDoc=^vi*^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlDoc}ii^{_xmlDtd}^{_xmlDtd}^{_xmlNs}**^v^v*i^{_xmlDict}^vii}16
+  6d70c @"ONOXMLElement"
+  6d71d @"NSNumberFormatter"
+  6d732 @"NSDateFormatter"
+  6d745 ^{_xmlDoc=^vi*^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlDoc}ii^{_xmlDtd}^{_xmlDtd}^{_xmlNs}**^v^v*i^{_xmlDict}^vii}
+  6d7cc @24@0:8@?16
+  6d7d8 ^{_xmlXPathObject=i^{_xmlNodeSet}id*^vi^vi}24@0:8@16
+  6d80d ^{_xmlNode=^vi*^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlDoc}^{_xmlNs}*^{_xmlAttr}^{_xmlNs}^vSS}16@0:8
+  6d887 v24@0:8^{_xmlNode=^vi*^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlDoc}^{_xmlNs}*^{_xmlAttr}^{_xmlNs}^vSS}16
+  6d904 @"NSDictionary"
+  6d914 ^{_xmlNode=^vi*^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlNode}^{_xmlDoc}^{_xmlNs}*^{_xmlAttr}^{_xmlNs}^vSS}
+  6d988 i24@0:8@16
+  6d993 @32@0:8^{__sFILE=*iiss{__sbuf=*i}i^v^?^?^?^?{__sbuf=*i}^{__sFILEX}i[3C][1C]{__sbuf=*i}iq}16B24B28
+  6d9f5 q32@0:8@16@24
+  6da03 @44@0:8@16@24B32@36
+  6da17 @"SparkleFeedItem"
+  6da2a v48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16
+  6da54 @40@0:8@16@?24@?32
+  6da67 @"NSTimer"
+  6da72 v32@0:8@"NSURLSession"16@"NSError"24
+  6da97 v40@0:8@"NSURLSession"16@"NSURLAuthenticationChallenge"24@?<v@?q@"NSURLCredential">32
+  6daed v24@0:8@"NSURLSession"16
+  6db06 @52@0:8@16d24i32d36@?44
+  6db1e @"NSObject<OS_dispatch_semaphore>"
+  6db41 @"NSMutableData"
+  6db52 @"NSURLSession"
+  6db62 {_NSRange=QQ}16@0:8
+  6db76 {?={?=qq}{?=qq}{?=qq}}24@0:8@?16
+  6db97 {?=qqq}24@0:8@?16
+  6dba9 @32@0:8@16Q24
+  6dbb7 @28@0:8@16B24
+  6dbc5 q24@0:8@?16
+  6dbd1 @24@0:8^q16
+  6dbdd @32@0:8@?16^q24
+  6dbed v32@0:8Q16Q24
+  6dbfb q24@0:8^v16
+  6dc07 B24@0:8^v16
+  6dc13 {CGSize=dd}32@0:8@16d24
+  6dc2b S24@0:8Q16
+  6dc36 S24@0:8q16
+  6dc41 S16@0:8
+  6dc49 Q24@0:8@16
+  6dc54 f16@0:8
+  6dc5c v20@0:8f16
+  6dc67 @28@0:8@?16B24
+  6dc76 @24@0:8d16
+  6dc81 @80@0:8@16@24@32@40@48@56@64@72
+  6dca1 @40@0:8Q16Q24@32
+  6dcb2 @32@0:8Q16Q24
+  6dcc0 @24@0:8r*16
+  6dccc @28@0:8d16B24
+  6dcda B24@0:8d16
+  6dce5 @"NSTextField"
+  6dcf4 @"NSView"
+  6dcfe @"NSButton"
+  6dd0a @"NSTextFieldCell"
+  6dd1d B24@0:8^@16
+  6dd29 @"NSLock"
+  6dd33 v40@0:8@16d24@?32
+  6dd45 @32@0:8@16d24
+  6dde4 `&`A
+  6de66 '49Z
+  6de80 (knN
+  6ef58 %{public}s
+  ac659 _AEDeterminePermissionToAutomateTarget
+  ac680 _CC_SHA1
+  ac689 _CC_SHA256
+  ac694 _CFArrayCreate
+  ac6a3 _CFArrayGetCount
+  ac6b4 _CFArrayGetValueAtIndex
+  ac6cc _CFBooleanGetValue
+  ac6df _CFDataGetBytes
+  ac6ef _CFDictionaryCreateMutable
+  ac70a _CFDictionaryGetValue
+  ac720 _CFDictionarySetValue
+  ac736 _CFEqual
+  ac73f _CFGetTypeID
+  ac74c _CFPreferencesCopyAppValue
+  ac767 _CFRelease
+  ac772 _CFRunLoopGetCurrent
+  ac787 _CFRunLoopRunInMode
+  ac79b _CFStringConvertEncodingToNSStringEncoding
+  ac7c6 _CFStringConvertIANACharSetNameToEncoding
+  ac7f0 _CFStringGetTypeID
+  ac803 _CFStringTokenizerCopyBestStringLanguage
+  ac82c _CFURLCopyResourcePropertyForKey
+  ac84d _CFURLCreateBookmarkDataFromFile
+  ac86e _CFURLCreateByResolvingBookmarkData
+  ac892 _CFUUIDGetConstantUUIDWithBytes
+  ac8b2 _CFUUIDGetUUIDBytes
+  ac8c6 _FSEventStreamCreate
+  ac8db _FSEventStreamInvalidate
+  ac8f4 _FSEventStreamRelease
+  ac90a _FSEventStreamScheduleWithRunLoop
+  ac92c _FSEventStreamStart
+  ac940 _FSEventStreamStop
+  ac953 _IOBSDNameMatching
+  ac966 _IOCreatePlugInInterfaceForService
+  ac989 _IODestroyPlugInInterface
+  ac9a3 _IOIteratorNext
+  ac9b3 _IOObjectConformsTo
+  ac9c7 _IOObjectRelease
+  ac9d8 _IOPSCopyPowerSourcesInfo
+  ac9f2 _IOPSCopyPowerSourcesList
+  aca0c _IOPSGetPowerSourceDescription
+  aca2b _IORegistryEntryCreateCFProperty
+  aca4c _IORegistryEntryGetParentEntry
+  aca6b _IOServiceGetMatchingService
+  aca88 _IOServiceGetMatchingServices
+  acaa6 _IOServiceMatching
+  acab9 _NSApp
+  acac0 _NSAppearanceNameDarkAqua
+  acada _NSCalendarIdentifierGregorian
+  acaf9 _NSCalibratedRGBColorSpace
+  acb14 _NSClassFromString
+  acb27 _NSCocoaErrorDomain
+  acb3b _NSDefaultRunLoopMode
+  acb51 _NSFileModificationDate
+  acb69 _NSFileSize
+  acb75 _NSFontAttributeName
+  acb8a _NSFontWeightLight
+  acb9d _NSForegroundColorAttributeName
+  acbbd _NSHomeDirectory
+  acbce _NSKeyedArchiveRootObjectKey
+  acbeb _NSLinkAttributeName
+  acc00 _NSLocaleDecimalSeparator
+  acc1a _NSLocaleGroupingSeparator
+  acc35 _NSLocaleLanguageCode
+  acc4b _NSLocalizedFailureReasonErrorKey
+  acc6d _NSPasteboardTypeString
+  acc85 _NSSearchPathForDirectoriesInDomains
+  accaa _NSSetUncaughtExceptionHandler
+  accc9 _NSStringEncodingDetectionSuggestedEncodingsKey
+  accf9 _NSStringFromClass
+  acd0c _NSStringFromSelector
+  acd22 _NSURLContentModificationDateKey
+  acd43 _NSURLCreationDateKey
+  acd59 _NSURLFileSizeKey
+  acd6b _NSURLIsDirectoryKey
+  acd80 _NSURLIsPackageKey
+  acd93 _NSURLIsRegularFileKey
+  acdaa _NSURLQuarantinePropertiesKey
+  acdc8 _NSUnderlineStyleAttributeName
+  acde7 _NSUnderlyingErrorKey
+  acdfd _NSWindowDidResignKeyNotification
+  ace1f _NSWorkspaceActiveSpaceDidChangeNotification
+  ace4c _NSWorkspaceDidRenameVolumeNotification
+  ace74 _NSWorkspaceDidWakeNotification
+  ace94 _NSWorkspaceVolumeOldURLKey
+  aceb0 _NSWorkspaceVolumeURLKey
+  acec9 _NSWorkspaceWillSleepNotification
+  aceeb _NSZeroPoint
+  acef8 _OBJC_EHTYPE_$_NSException
+  acf13 _OBJC_EHTYPE_id
+  acf23 _SCDynamicStoreCopyLocalHostName
+  acf44 _SCDynamicStoreCreate
+  acf5a _SCNetworkReachabilityCreateWithAddress
+  acf82 _SCNetworkReachabilityGetFlags
+  acfa1 _SecCertificateCopyValues
+  acfbb _SecPolicyCreateSSL
+  acfcf _SecTrustCopyCertificateChain
+  acfed _SecTrustEvaluateWithError
+  ad008 _SecTrustSetPolicies
+  ad01d _TransformProcessType
+  ad033 __Block_object_assign
+  ad049 __Block_object_dispose
+  ad060 __NSConcreteStackBlock
+  ad077 __Unwind_Resume
+  ad087 ___NSArray0__struct
+  ad09b ___NSDictionary0__struct
+  ad0b4 ___assert_rtn
+  ad0c2 ___chkstk_darwin
+  ad0d3 ___error
+  ad0dc ___objc_personality_v0
+  ad0f3 ___stack_chk_fail
+  ad105 ___stack_chk_guard
+  ad118 ___stderrp
+  ad123 ___stdoutp
+  ad12e __availability_version_check
+  ad14b __dispatch_main_q
+  ad15d __os_log_default
+  ad16e __os_log_impl
+  ad17c _bzero
+  ad183 _calloc
+  ad18b _close
+  ad192 _difftime
+  ad19c _dispatch_after
+  ad1ac _dispatch_async
+  ad1bc _dispatch_get_global_queue
+  ad1d7 _dispatch_once
+  ad1e6 _dispatch_once_f
+  ad1f7 _dispatch_semaphore_create
+  ad212 _dispatch_semaphore_signal
+  ad22d _dispatch_semaphore_wait
+  ad246 _dispatch_sync
+  ad255 _dispatch_time
+  ad264 _dlsym
+  ad26b _exit
+  ad271 _fclose
+  ad279 _fcntl
+  ad280 _fopen
+  ad287 _fprintf
+  ad290 _fread
+  ad297 _free
+  ad29d _freeifaddrs
+  ad2aa _fseek
+  ad2b1 _ftell
+  ad2b8 _getgrnam
+  ad2c2 _getifaddrs
+  ad2ce _getpwuid
+  ad2d8 _getuid
+  ad2e0 _getxattr
+  ad2ea _htmlReadMemory
+  ad2fa _inet_ntop
+  ad305 _kCFAllocatorDefault
+  ad31a _kCFAllocatorSystemDefault
+  ad335 _kCFBooleanFalse
+  ad346 _kCFBooleanTrue
+  ad356 _kCFRunLoopDefaultMode
+  ad36d _kCFTypeDictionaryKeyCallBacks
+  ad38c _kCFTypeDictionaryValueCallBacks
+  ad3ad _kCFURLIsAliasFileKey
+  ad3c3 _kCFURLIsSymbolicLinkKey
+  ad3dc _kIOMainPortDefault
+  ad3f0 _kSecOIDCommonName
+  ad403 _kSecOIDOrganizationName
+  ad41c _kSecOIDX509V1IssuerName
+  ad435 _kSecPropertyKeyValue
+  ad44b _lstat
+  ad452 _malloc
+  ad45a _memcpy
+  ad462 _objc_alloc
+  ad46e _objc_alloc_init
+  ad47f _objc_autorelease
+  ad491 _objc_autoreleasePoolPop
+  ad4aa _objc_autoreleasePoolPush
+  ad4c4 _objc_autoreleaseReturnValue
+  ad4e1 _objc_begin_catch
+  ad4f3 _objc_copyWeak
+  ad502 _objc_destroyWeak
+  ad514 _objc_end_catch
+  ad524 _objc_enumerationMutation
+  ad53e _objc_getAssociatedObject
+  ad558 _objc_getProperty
+  ad56a _objc_initWeak
+  ad579 _objc_loadWeakRetained
+  ad590 _objc_msgSend
+  ad59e _objc_msgSendSuper2
+  ad5b2 _objc_opt_class
+  ad5c2 _objc_opt_isKindOfClass
+  ad5da _objc_opt_new
+  ad5e8 _objc_opt_respondsToSelector
+  ad605 _objc_opt_self
+  ad614 _objc_release
+  ad622 _objc_retain
+  ad62f _objc_retainAutorelease
+  ad647 _objc_retainAutoreleaseReturnValue
+  ad66a _objc_retainAutoreleasedReturnValue
+  ad68e _objc_retainBlock
+  ad6a0 _objc_setAssociatedObject
+  ad6ba _objc_setProperty_atomic
+  ad6d3 _objc_setProperty_atomic_copy
+  ad6f1 _objc_setProperty_nonatomic_copy
+  ad712 _objc_storeStrong
+  ad724 _objc_storeWeak
+  ad734 _objc_sync_enter
+  ad745 _objc_sync_exit
+  ad755 _objc_unsafeClaimAutoreleasedReturnValue
+  ad77e _open
+  ad784 _os_log_type_enabled
+  ad799 _perror
+  ad7a1 _printf
+  ad7a9 _proc_listpids
+  ad7b8 _proc_pidpath
+  ad7c6 _putchar
+  ad7cf _puts
+  ad7d5 _random
+  ad7dd _read
+  ad7e3 _rewind
+  ad7eb _setxattr
+  ad7f5 _srandom
+  ad7fe _sscanf
+  ad806 _statfs
+  ad80e _strcmp
+  ad816 _strlen
+  ad81e _strtol
+  ad826 _sysctl
+  ad82e _sysctlbyname
+  ad83c _time
+  ad842 _usleep
+  ad84a _xmlBufferContent
+  ad85c _xmlBufferCreate
+  ad86d _xmlBufferFree
+  ad87c _xmlDocGetRootElement
+  ad892 _xmlFree
+  ad89b _xmlFreeDoc
+  ad8a7 _xmlGetLastError
+  ad8b8 _xmlGetLineNo
+  ad8c6 _xmlGetNsProp
+  ad8d4 _xmlGetProp
+  ad8e0 _xmlNodeDump
+  ad8ed _xmlNodeGetContent
+  ad900 _xmlReadMemory
+  ad90f _xmlResetError
+  ad91e _xmlResetLastError
+  ad931 _xmlXPathEvalExpression
+  ad949 _xmlXPathFreeContext
+  ad95e _xmlXPathFreeObject
+  ad972 _xmlXPathNewContext
+  ad986 _xmlXPathRegisterNs
+  ad99a __NSConcreteGlobalBlock
+  ad9b2 ___CFConstantStringClassReference
+  ad9d4 _OBJC_CLASS_$_NSConstantIntegerNumber
+  ad9fa _OBJC_CLASS_$_NSConstantArray
+  ada18 _OBJC_CLASS_$_NSConstantDictionary
+  ada3b _OBJC_CLASS_$_NSString
+  ada52 _OBJC_CLASS_$_NSNumber
+  ada69 _OBJC_CLASS_$_NSArray
+  ada7f _OBJC_CLASS_$_NSURL
+  ada93 _OBJC_CLASS_$_NSTabView
+  adaab _OBJC_CLASS_$_NSImage
+  adac1 _OBJC_CLASS_$_NSWindow
+  adad8 _OBJC_CLASS_$_NSView
+  adaed _OBJC_CLASS_$_NSTextField
+  adb07 _OBJC_CLASS_$_NSControl
+  adb1f _OBJC_CLASS_$_NSMutableArray
+  adb3c _OBJC_CLASS_$_NSPointerArray
+  adb59 _OBJC_CLASS_$_NSMutableString
+  adb77 _OBJC_CLASS_$_NSData
+  adb8c _OBJC_CLASS_$_NSDate
+  adba1 _OBJC_CLASS_$_NSDateFormatter
+  adbbf _OBJC_CLASS_$_NSDictionary
+  adbda _OBJC_CLASS_$_NSMutableDictionary
+  adbfc _OBJC_CLASS_$_NSMutableURLRequest
+  adc1e _OBJC_CLASS_$_NSURLRequest
+  adc39 _OBJC_CLASS_$_NSFileHandle
+  adc54 _OBJC_CLASS_$_NSLocale
+  adc6b _OBJC_CLASS_$_NSObject
+  adc82 _OBJC_CLASS_$_NSCharacterSet
+  adc9f _OBJC_CLASS_$_NSMutableCharacterSet
+  adcc3 _OBJC_CLASS_$_NSMutableOrderedSet
+  adce5 _OBJC_CLASS_$_NSOrderedSet
+  add00 _OBJC_CLASS_$_NSMutableSet
+  add1b _OBJC_CLASS_$_NSSet
+  add2f _OBJC_CLASS_$_NSTask
+  add44 _OBJC_CLASS_$_NSUserDefaults
+  add61 _OBJC_CLASS_$_NSKeyedUnarchiver
+  add81 _OBJC_CLASS_$_NSKeyedArchiver
+  add9f _OBJC_CLASS_$_NSTimeZone
+  addb8 _OBJC_CLASS_$_NSWorkspaceOpenConfiguration
+  adde3 _OBJC_CLASS_$_NSBundle
+  addfa _OBJC_CLASS_$_NSWorkspace
+  ade14 _OBJC_CLASS_$_NSFileManager
+  ade30 _OBJC_CLASS_$_NSMenu
+  ade45 _OBJC_CLASS_$_NSMenuItem
+  ade5e _OBJC_CLASS_$_NSHelpManager
+  ade7a _OBJC_CLASS_$_NSAttributedString
+  ade9b _OBJC_CLASS_$_NSEvent
+  adeb1 _OBJC_CLASS_$_NSPasteboard
+  adecc _OBJC_CLASS_$_SMAppService
+  adee7 _OBJC_CLASS_$_NSProcessInfo
+  adf03 _OBJC_CLASS_$_NSThread
+  adf1a _OBJC_CLASS_$_NSAlert
+  adf30 _OBJC_CLASS_$_NSRunLoop
+  adf48 _OBJC_CLASS_$_NSCache
+  adf5e _OBJC_CLASS_$_NSPropertyListSerialization
+  adf88 _OBJC_CLASS_$_NSMutableData
+  adfa4 _OBJC_CLASS_$_NSColor
+  adfba _OBJC_CLASS_$_NSValueTransformer
+  adfdb _OBJC_CLASS_$_NSGraphicsContext
+  adffb _OBJC_CLASS_$_NSScreen
+  ae012 _OBJC_CLASS_$_NSProgressIndicator
+  ae034 _OBJC_CLASS_$_NSFont
+  ae049 _OBJC_CLASS_$_NSAppleEventDescriptor
+  ae06e _OBJC_CLASS_$_NSRegularExpression
+  ae090 _OBJC_CLASS_$_NSNumberFormatter
+  ae0b0 _OBJC_CLASS_$_NSError
+  ae0c6 _OBJC_CLASS_$_NSDistributedNotificationCenter
+  ae0f4 _OBJC_CLASS_$_NSOperationQueue
+  ae113 _OBJC_CLASS_$_NSStatusBar
+  ae12d _OBJC_CLASS_$_NSNotificationCenter
+  ae150 _OBJC_CLASS_$_NSPanel
+  ae166 _OBJC_CLASS_$_NSApplication
+  ae182 _OBJC_CLASS_$_NSIndexSet
+  ae19b _OBJC_CLASS_$_NSMutableIndexSet
+  ae1bb _OBJC_CLASS_$_NSRunningApplication
+  ae1de _OBJC_CLASS_$_NSFontManager
+  ae1fa _OBJC_CLASS_$_NSPredicate
+  ae214 _OBJC_CLASS_$_NSValue
+  ae22a _OBJC_CLASS_$_NSSecureTextField
+  ae24a _OBJC_CLASS_$_NSTextContainer
+  ae268 _OBJC_CLASS_$_NSTextStorage
+  ae284 _OBJC_CLASS_$_NSLayoutManager
+  ae2a2 _OBJC_CLASS_$_NSInvocation
+  ae2bd _OBJC_CLASS_$_NSUserDefaultsController
+  ae2e4 _OBJC_CLASS_$_NSBezierPath
+  ae2ff _OBJC_CLASS_$_NSTimer
+  ae315 _OBJC_CLASS_$_NSURLSessionConfiguration
+  ae33d _OBJC_CLASS_$_NSURLSession
+  ae358 _OBJC_CLASS_$_NSHTTPURLResponse
+  ae378 _OBJC_CLASS_$_NSJSONSerialization
+  ae39a _OBJC_CLASS_$_NSSortDescriptor
+  ae3b9 _OBJC_CLASS_$_NSPipe
+  ae3ce _OBJC_CLASS_$_NSSpellChecker
+  ae3eb _OBJC_CLASS_$_NSMutableAttributedString
+  ae413 _OBJC_CLASS_$_NSNull
+  ae428 _OBJC_CLASS_$_NSScanner
+  ae440 _OBJC_CLASS_$_NSURLComponents
+  ae45e _OBJC_CLASS_$_NSDateComponents
+  ae47d _OBJC_CLASS_$_NSCalendar
+  ae496 _OBJC_CLASS_$_NSDataDetector
+  ae4b3 _OBJC_CLASS_$_NSLock
+  ae4c8 _OBJC_CLASS_$_NSBitmapImageRep
+  ae4e7 _OBJC_CLASS_$_NSURLCredential
+  ae505 __objc_empty_cache
+  ae518 _OBJC_METACLASS_$_NSObject
+  ae533 _OBJC_CLASS_$_NSButton
+  ae54a _OBJC_METACLASS_$_NSButton
+  ae565 _OBJC_CLASS_$_WKWebView
+  ae57d _OBJC_METACLASS_$_WKWebView
+  ae599 _OBJC_METACLASS_$_NSValueTransformer
+  ae5be _OBJC_METACLASS_$_NSFormatter
+  ae5dc _OBJC_CLASS_$_NSFormatter
+  ae5f6 _OBJC_METACLASS_$_NSPopUpButtonCell
+  ae61a _OBJC_CLASS_$_NSPopUpButtonCell
+  ae63a _OBJC_METACLASS_$_NSMenu
+  ae653 _OBJC_METACLASS_$_NSTextView
+  ae670 _OBJC_CLASS_$_NSTextView
+  ae689 _OBJC_CLASS_$_NSEnumerator
+  ae6a4 _OBJC_METACLASS_$_NSEnumerator
+  ae6c3 _OBJC_METACLASS_$_NSWindow
+  ae6de _OBJC_CLASS_$_NSImageView
+  ae6f8 _OBJC_METACLASS_$_NSImageView
+  ae716 _OBJC_CLASS_$_NSWindowController
+  ae737 _OBJC_METACLASS_$_NSWindowController
+  ae75c _OBJC_METACLASS_$_NSApplication
+  ae782 __mh_execute_header
+  ae921   $ 
+  ae997 LLLLH
+  ae9b3 |D|D|
+  aeb1f pD84
+  aeb29 \PL@
+  aec27 \|ll
+  aec2f tllttlt
+  aece7 4@,4
+  aed47 LLTTDpxx
+  aee30 D8888
+  aee37 <XDx
+  aee74 XXXXX
+  aee9b tLLHH(tht(L(
+  aeea8 (L((((
+  aeeb9 DDX|
+  aeecd P`<`8@
+  aeee2 |xDttH
+  aef35 dddl
+  aef58 HLL@
+  aefd9 (((((((((((((((((((((((((
+  aeff8 (((((
+  aeffe (((((((((((((((((((((((((((((
+  af01d (((((((((((((((((((((((((((((((((((((((((((((\
+  b0e64 __mh_execute_header
+  b0e78 _AEDeterminePermissionToAutomateTarget
+  b0e9f _CC_SHA1
+  b0ea8 _CC_SHA256
+  b0eb3 _CFArrayCreate
+  b0ec2 _CFArrayGetCount
+  b0ed3 _CFArrayGetValueAtIndex
+  b0eeb _CFBooleanGetValue
+  b0efe _CFDataGetBytes
+  b0f0e _CFDictionaryCreateMutable
+  b0f29 _CFDictionaryGetValue
+  b0f3f _CFDictionarySetValue
+  b0f55 _CFEqual
+  b0f5e _CFGetTypeID
+  b0f6b _CFPreferencesCopyAppValue
+  b0f86 _CFRelease
+  b0f91 _CFRunLoopGetCurrent
+  b0fa6 _CFRunLoopRunInMode
+  b0fba _CFStringConvertEncodingToNSStringEncoding
+  b0fe5 _CFStringConvertIANACharSetNameToEncoding
+  b100f _CFStringGetTypeID
+  b1022 _CFStringTokenizerCopyBestStringLanguage
+  b104b _CFURLCopyResourcePropertyForKey
+  b106c _CFURLCreateBookmarkDataFromFile
+  b108d _CFURLCreateByResolvingBookmarkData
+  b10b1 _CFUUIDGetConstantUUIDWithBytes
+  b10d1 _CFUUIDGetUUIDBytes
+  b10e5 _FSEventStreamCreate
+  b10fa _FSEventStreamInvalidate
+  b1113 _FSEventStreamRelease
+  b1129 _FSEventStreamScheduleWithRunLoop
+  b114b _FSEventStreamStart
+  b115f _FSEventStreamStop
+  b1172 _IOBSDNameMatching
+  b1185 _IOCreatePlugInInterfaceForService
+  b11a8 _IODestroyPlugInInterface
+  b11c2 _IOIteratorNext
+  b11d2 _IOObjectConformsTo
+  b11e6 _IOObjectRelease
+  b11f7 _IOPSCopyPowerSourcesInfo
+  b1211 _IOPSCopyPowerSourcesList
+  b122b _IOPSGetPowerSourceDescription
+  b124a _IORegistryEntryCreateCFProperty
+  b126b _IORegistryEntryGetParentEntry
+  b128a _IOServiceGetMatchingService
+  b12a7 _IOServiceGetMatchingServices
+  b12c5 _IOServiceMatching
+  b12d8 _NSApp
+  b12df _NSAppearanceNameDarkAqua
+  b12f9 _NSCalendarIdentifierGregorian
+  b1318 _NSCalibratedRGBColorSpace
+  b1333 _NSClassFromString
+  b1346 _NSCocoaErrorDomain
+  b135a _NSDefaultRunLoopMode
+  b1370 _NSFileModificationDate
+  b1388 _NSFileSize
+  b1394 _NSFontAttributeName
+  b13a9 _NSFontWeightLight
+  b13bc _NSForegroundColorAttributeName
+  b13dc _NSHomeDirectory
+  b13ed _NSKeyedArchiveRootObjectKey
+  b140a _NSLinkAttributeName
+  b141f _NSLocaleDecimalSeparator
+  b1439 _NSLocaleGroupingSeparator
+  b1454 _NSLocaleLanguageCode
+  b146a _NSLocalizedFailureReasonErrorKey
+  b148c _NSPasteboardTypeString
+  b14a4 _NSSearchPathForDirectoriesInDomains
+  b14c9 _NSSetUncaughtExceptionHandler
+  b14e8 _NSStringEncodingDetectionSuggestedEncodingsKey
+  b1518 _NSStringFromClass
+  b152b _NSStringFromSelector
+  b1541 _NSURLContentModificationDateKey
+  b1562 _NSURLCreationDateKey
+  b1578 _NSURLFileSizeKey
+  b158a _NSURLIsDirectoryKey
+  b159f _NSURLIsPackageKey
+  b15b2 _NSURLIsRegularFileKey
+  b15c9 _NSURLQuarantinePropertiesKey
+  b15e7 _NSUnderlineStyleAttributeName
+  b1606 _NSUnderlyingErrorKey
+  b161c _NSWindowDidResignKeyNotification
+  b163e _NSWorkspaceActiveSpaceDidChangeNotification
+  b166b _NSWorkspaceDidRenameVolumeNotification
+  b1693 _NSWorkspaceDidWakeNotification
+  b16b3 _NSWorkspaceVolumeOldURLKey
+  b16cf _NSWorkspaceVolumeURLKey
+  b16e8 _NSWorkspaceWillSleepNotification
+  b170a _NSZeroPoint
+  b1717 _OBJC_CLASS_$_NSAlert
+  b172d _OBJC_CLASS_$_NSAppleEventDescriptor
+  b1752 _OBJC_CLASS_$_NSApplication
+  b176e _OBJC_CLASS_$_NSArray
+  b1784 _OBJC_CLASS_$_NSAttributedString
+  b17a5 _OBJC_CLASS_$_NSBezierPath
+  b17c0 _OBJC_CLASS_$_NSBitmapImageRep
+  b17df _OBJC_CLASS_$_NSBundle
+  b17f6 _OBJC_CLASS_$_NSButton
+  b180d _OBJC_CLASS_$_NSCache
+  b1823 _OBJC_CLASS_$_NSCalendar
+  b183c _OBJC_CLASS_$_NSCharacterSet
+  b1859 _OBJC_CLASS_$_NSColor
+  b186f _OBJC_CLASS_$_NSConstantArray
+  b188d _OBJC_CLASS_$_NSConstantDictionary
+  b18b0 _OBJC_CLASS_$_NSConstantIntegerNumber
+  b18d6 _OBJC_CLASS_$_NSControl
+  b18ee _OBJC_CLASS_$_NSData
+  b1903 _OBJC_CLASS_$_NSDataDetector
+  b1920 _OBJC_CLASS_$_NSDate
+  b1935 _OBJC_CLASS_$_NSDateComponents
+  b1954 _OBJC_CLASS_$_NSDateFormatter
+  b1972 _OBJC_CLASS_$_NSDictionary
+  b198d _OBJC_CLASS_$_NSDistributedNotificationCenter
+  b19bb _OBJC_CLASS_$_NSEnumerator
+  b19d6 _OBJC_CLASS_$_NSError
+  b19ec _OBJC_CLASS_$_NSEvent
+  b1a02 _OBJC_CLASS_$_NSFileHandle
+  b1a1d _OBJC_CLASS_$_NSFileManager
+  b1a39 _OBJC_CLASS_$_NSFont
+  b1a4e _OBJC_CLASS_$_NSFontManager
+  b1a6a _OBJC_CLASS_$_NSFormatter
+  b1a84 _OBJC_CLASS_$_NSGraphicsContext
+  b1aa4 _OBJC_CLASS_$_NSHTTPURLResponse
+  b1ac4 _OBJC_CLASS_$_NSHelpManager
+  b1ae0 _OBJC_CLASS_$_NSImage
+  b1af6 _OBJC_CLASS_$_NSImageView
+  b1b10 _OBJC_CLASS_$_NSIndexSet
+  b1b29 _OBJC_CLASS_$_NSInvocation
+  b1b44 _OBJC_CLASS_$_NSJSONSerialization
+  b1b66 _OBJC_CLASS_$_NSKeyedArchiver
+  b1b84 _OBJC_CLASS_$_NSKeyedUnarchiver
+  b1ba4 _OBJC_CLASS_$_NSLayoutManager
+  b1bc2 _OBJC_CLASS_$_NSLocale
+  b1bd9 _OBJC_CLASS_$_NSLock
+  b1bee _OBJC_CLASS_$_NSMenu
+  b1c03 _OBJC_CLASS_$_NSMenuItem
+  b1c1c _OBJC_CLASS_$_NSMutableArray
+  b1c39 _OBJC_CLASS_$_NSMutableAttributedString
+  b1c61 _OBJC_CLASS_$_NSMutableCharacterSet
+  b1c85 _OBJC_CLASS_$_NSMutableData
+  b1ca1 _OBJC_CLASS_$_NSMutableDictionary
+  b1cc3 _OBJC_CLASS_$_NSMutableIndexSet
+  b1ce3 _OBJC_CLASS_$_NSMutableOrderedSet
+  b1d05 _OBJC_CLASS_$_NSMutableSet
+  b1d20 _OBJC_CLASS_$_NSMutableString
+  b1d3e _OBJC_CLASS_$_NSMutableURLRequest
+  b1d60 _OBJC_CLASS_$_NSNotificationCenter
+  b1d83 _OBJC_CLASS_$_NSNull
+  b1d98 _OBJC_CLASS_$_NSNumber
+  b1daf _OBJC_CLASS_$_NSNumberFormatter
+  b1dcf _OBJC_CLASS_$_NSObject
+  b1de6 _OBJC_CLASS_$_NSOperationQueue
+  b1e05 _OBJC_CLASS_$_NSOrderedSet
+  b1e20 _OBJC_CLASS_$_NSPanel
+  b1e36 _OBJC_CLASS_$_NSPasteboard
+  b1e51 _OBJC_CLASS_$_NSPipe
+  b1e66 _OBJC_CLASS_$_NSPointerArray
+  b1e83 _OBJC_CLASS_$_NSPopUpButtonCell
+  b1ea3 _OBJC_CLASS_$_NSPredicate
+  b1ebd _OBJC_CLASS_$_NSProcessInfo
+  b1ed9 _OBJC_CLASS_$_NSProgressIndicator
+  b1efb _OBJC_CLASS_$_NSPropertyListSerialization
+  b1f25 _OBJC_CLASS_$_NSRegularExpression
+  b1f47 _OBJC_CLASS_$_NSRunLoop
+  b1f5f _OBJC_CLASS_$_NSRunningApplication
+  b1f82 _OBJC_CLASS_$_NSScanner
+  b1f9a _OBJC_CLASS_$_NSScreen
+  b1fb1 _OBJC_CLASS_$_NSSecureTextField
+  b1fd1 _OBJC_CLASS_$_NSSet
+  b1fe5 _OBJC_CLASS_$_NSSortDescriptor
+  b2004 _OBJC_CLASS_$_NSSpellChecker
+  b2021 _OBJC_CLASS_$_NSStatusBar
+  b203b _OBJC_CLASS_$_NSString
+  b2052 _OBJC_CLASS_$_NSTabView
+  b206a _OBJC_CLASS_$_NSTask
+  b207f _OBJC_CLASS_$_NSTextContainer
+  b209d _OBJC_CLASS_$_NSTextField
+  b20b7 _OBJC_CLASS_$_NSTextStorage
+  b20d3 _OBJC_CLASS_$_NSTextView
+  b20ec _OBJC_CLASS_$_NSThread
+  b2103 _OBJC_CLASS_$_NSTimeZone
+  b211c _OBJC_CLASS_$_NSTimer
+  b2132 _OBJC_CLASS_$_NSURL
+  b2146 _OBJC_CLASS_$_NSURLComponents
+  b2164 _OBJC_CLASS_$_NSURLCredential
+  b2182 _OBJC_CLASS_$_NSURLRequest
+  b219d _OBJC_CLASS_$_NSURLSession
+  b21b8 _OBJC_CLASS_$_NSURLSessionConfiguration
+  b21e0 _OBJC_CLASS_$_NSUserDefaults
+  b21fd _OBJC_CLASS_$_NSUserDefaultsController
+  b2224 _OBJC_CLASS_$_NSValue
+  b223a _OBJC_CLASS_$_NSValueTransformer
+  b225b _OBJC_CLASS_$_NSView
+  b2270 _OBJC_CLASS_$_NSWindow
+  b2287 _OBJC_CLASS_$_NSWindowController
+  b22a8 _OBJC_CLASS_$_NSWorkspace
+  b22c2 _OBJC_CLASS_$_NSWorkspaceOpenConfiguration
+  b22ed _OBJC_CLASS_$_SMAppService
+  b2308 _OBJC_CLASS_$_WKWebView
+  b2320 _OBJC_EHTYPE_$_NSException
+  b233b _OBJC_EHTYPE_id
+  b234b _OBJC_METACLASS_$_NSApplication
+  b236b _OBJC_METACLASS_$_NSButton
+  b2386 _OBJC_METACLASS_$_NSEnumerator
+  b23a5 _OBJC_METACLASS_$_NSFormatter
+  b23c3 _OBJC_METACLASS_$_NSImageView
+  b23e1 _OBJC_METACLASS_$_NSMenu
+  b23fa _OBJC_METACLASS_$_NSObject
+  b2415 _OBJC_METACLASS_$_NSPopUpButtonCell
+  b2439 _OBJC_METACLASS_$_NSTextView
+  b2456 _OBJC_METACLASS_$_NSValueTransformer
+  b247b _OBJC_METACLASS_$_NSWindow
+  b2496 _OBJC_METACLASS_$_NSWindowController
+  b24bb _OBJC_METACLASS_$_WKWebView
+  b24d7 _SCDynamicStoreCopyLocalHostName
+  b24f8 _SCDynamicStoreCreate
+  b250e _SCNetworkReachabilityCreateWithAddress
+  b2536 _SCNetworkReachabilityGetFlags
+  b2555 _SecCertificateCopyValues
+  b256f _SecPolicyCreateSSL
+  b2583 _SecTrustCopyCertificateChain
+  b25a1 _SecTrustEvaluateWithError
+  b25bc _SecTrustSetPolicies
+  b25d1 _TransformProcessType
+  b25e7 __Block_object_assign
+  b25fd __Block_object_dispose
+  b2614 __NSConcreteGlobalBlock
+  b262c __NSConcreteStackBlock
+  b2643 __Unwind_Resume
+  b2653 ___CFConstantStringClassReference
+  b2675 ___NSArray0__struct
+  b2689 ___NSDictionary0__struct
+  b26a2 ___assert_rtn
+  b26b0 ___chkstk_darwin
+  b26c1 ___error
+  b26ca ___objc_personality_v0
+  b26e1 ___stack_chk_fail
+  b26f3 ___stack_chk_guard
+  b2706 ___stderrp
+  b2711 ___stdoutp
+  b271c __availability_version_check
+  b2739 __dispatch_main_q
+  b274b __objc_empty_cache
+  b275e __os_log_default
+  b276f __os_log_impl
+  b277d _bzero
+  b2784 _calloc
+  b278c _close
+  b2793 _difftime
+  b279d _dispatch_after
+  b27ad _dispatch_async
+  b27bd _dispatch_get_global_queue
+  b27d8 _dispatch_once
+  b27e7 _dispatch_once_f
+  b27f8 _dispatch_semaphore_create
+  b2813 _dispatch_semaphore_signal
+  b282e _dispatch_semaphore_wait
+  b2847 _dispatch_sync
+  b2856 _dispatch_time
+  b2865 _dlsym
+  b286c _exit
+  b2872 _fclose
+  b287a _fcntl
+  b2881 _fopen
+  b2888 _fprintf
+  b2891 _fread
+  b2898 _free
+  b289e _freeifaddrs
+  b28ab _fseek
+  b28b2 _ftell
+  b28b9 _getgrnam
+  b28c3 _getifaddrs
+  b28cf _getpwuid
+  b28d9 _getuid
+  b28e1 _getxattr
+  b28eb _htmlReadMemory
+  b28fb _inet_ntop
+  b2906 _kCFAllocatorDefault
+  b291b _kCFAllocatorSystemDefault
+  b2936 _kCFBooleanFalse
+  b2947 _kCFBooleanTrue
+  b2957 _kCFRunLoopDefaultMode
+  b296e _kCFTypeDictionaryKeyCallBacks
+  b298d _kCFTypeDictionaryValueCallBacks
+  b29ae _kCFURLIsAliasFileKey
+  b29c4 _kCFURLIsSymbolicLinkKey
+  b29dd _kIOMainPortDefault
+  b29f1 _kSecOIDCommonName
+  b2a04 _kSecOIDOrganizationName
+  b2a1d _kSecOIDX509V1IssuerName
+  b2a36 _kSecPropertyKeyValue
+  b2a4c _lstat
+  b2a53 _malloc
+  b2a5b _memcpy
+  b2a63 _objc_alloc
+  b2a6f _objc_alloc_init
+  b2a80 _objc_autorelease
+  b2a92 _objc_autoreleasePoolPop
+  b2aab _objc_autoreleasePoolPush
+  b2ac5 _objc_autoreleaseReturnValue
+  b2ae2 _objc_begin_catch
+  b2af4 _objc_copyWeak
+  b2b03 _objc_destroyWeak
+  b2b15 _objc_end_catch
+  b2b25 _objc_enumerationMutation
+  b2b3f _objc_getAssociatedObject
+  b2b59 _objc_getProperty
+  b2b6b _objc_initWeak
+  b2b7a _objc_loadWeakRetained
+  b2b91 _objc_msgSend
+  b2b9f _objc_msgSendSuper2
+  b2bb3 _objc_opt_class
+  b2bc3 _objc_opt_isKindOfClass
+  b2bdb _objc_opt_new
+  b2be9 _objc_opt_respondsToSelector
+  b2c06 _objc_opt_self
+  b2c15 _objc_release
+  b2c23 _objc_retain
+  b2c30 _objc_retainAutorelease
+  b2c48 _objc_retainAutoreleaseReturnValue
+  b2c6b _objc_retainAutoreleasedReturnValue
+  b2c8f _objc_retainBlock
+  b2ca1 _objc_setAssociatedObject
+  b2cbb _objc_setProperty_atomic
+  b2cd4 _objc_setProperty_atomic_copy
+  b2cf2 _objc_setProperty_nonatomic_copy
+  b2d13 _objc_storeStrong
+  b2d25 _objc_storeWeak
+  b2d35 _objc_sync_enter
+  b2d46 _objc_sync_exit
+  b2d56 _objc_unsafeClaimAutoreleasedReturnValue
+  b2d7f _open
+  b2d85 _os_log_type_enabled
+  b2d9a _perror
+  b2da2 _printf
+  b2daa _proc_listpids
+  b2db9 _proc_pidpath
+  b2dc7 _putchar
+  b2dd0 _puts
+  b2dd6 _random
+  b2dde _read
+  b2de4 _rewind
+  b2dec _setxattr
+  b2df6 _srandom
+  b2dff _sscanf
+  b2e07 _statfs
+  b2e0f _strcmp
+  b2e17 _strlen
+  b2e1f _strtol
+  b2e27 _sysctl
+  b2e2f _sysctlbyname
+  b2e3d _time
+  b2e43 _usleep
+  b2e4b _xmlBufferContent
+  b2e5d _xmlBufferCreate
+  b2e6e _xmlBufferFree
+  b2e7d _xmlDocGetRootElement
+  b2e93 _xmlFree
+  b2e9c _xmlFreeDoc
+  b2ea8 _xmlGetLastError
+  b2eb9 _xmlGetLineNo
+  b2ec7 _xmlGetNsProp
+  b2ed5 _xmlGetProp
+  b2ee1 _xmlNodeDump
+  b2eee _xmlNodeGetContent
+  b2f01 _xmlReadMemory
+  b2f10 _xmlResetError
+  b2f1f _xmlResetLastError
+  b2f32 _xmlXPathEvalExpression
+  b2f4a _xmlXPathFreeContext
+  b2f5f _xmlXPathFreeObject
+  b2f73 _xmlXPathNewContext
+  b2f87 _xmlXPathRegisterNs
+  b2f9b radr://5614542
+  b3044 macupdater_client-55554944a7e6ee899bf9311eb4fb65ca44cfd50b
+  b307f 9D78DG5ACV
+  b30a0 ,uN^F`
+  b318c \'/N
+  b325e a9#;
+  b329a [^8(!J
+  b338f jj^v/W
+  b342b w`%5jVya
+  b3476 $:bG
+  b34a2 :]:o
+  b34bd hYh	
+  b34fe vvyq
+  b3586 7f^f
+  b35d0 xDx3FsY
+  b364f d5kj
+  b365c #XHctn
+  b36e1 jfon
+  b3772 n2M)
+  b3793 m	DswZ_;
+  b37ca / jb
+  b382d `N_?
+  b3870 I's*m
+  b3896 zI){
+  b38f5 ?f12
+  b38fb _s0G
+  b3954 0uwj&
+  b39b7 o]%!
+  b39ce %gun
+  b39f2 (q7ZK
+  b3a42 h`%J[IC
+  b3a4a qznlVM
+  b3a9a pkn)
+  b3b20 /B)mFZ
+  b3b77 a H/
+  b3ba5 R=gy
+  b3bfe M<q%J
+  b3c4b :iSz
+  b3cfd Y;n\EC
+  b3d22 ,SYk\
+  b3d67 xLb	#
+  b3e0a P#(X
+  b3e16 CBR*
+  b3e32 N/};
+  b3e50 ^BhD
+  b3e8b R:Vy
+  b3e91 ')	E
+  b3eb4 Z*0!
+  b3ef2 _" M
+  b3efa "W<w
+  b3f56 85WN
+  b3f84 !)yu
+  b3f8c #J,Yf=
+  b4078 tRTUq5
+  b40b6 X=jD'
+  b40db >:OTi
+  b4124 u'vp
+  b4176 t`5:
+  b422d p">{
+  b4234 (D1.l
+  b4293 ORQ.
+  b429f 85qm
+  b4321 Wzva
+  b4359 Siic
+  b43dd thOXQE
+  b4458 a-~t
+  b446b bciC
+  b4491 IO**fh;
+  b44eb J/4{
+  b44fb ~brb
+  b4617 )$tU
+  b465b t}?V
+  b470a (dOk
+  b4711 eGCK
+  b479e ]:	B
+  b47ba akOW
+  b47fd :macupdater_client-55554944a7e6ee899bf9311eb4fb65ca44cfd50b
+  b48a6 subject.OU
+  b48ba 9D78DG5ACV
+  b48ce <?xml version="1.0" encoding="UTF-8"?>
+  b48f5 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+  b495c <plist version="1.0">
+  b4972 <dict>
+  b4979 	<key>com.apple.application-identifier</key>
+  b49a6 	<string></string>
+  b49b9 </dict>
+  b49c1 </plist>
+  b49dc  com.apple.application-identifier
+  b4a7f Apple Inc.1&0$
+  b4a94 Apple Certification Authority1
+  b4abc Apple Root CA0
+  b4acd 120201221215Z
+  b4adc 270201221215Z0y1-0+
+  b4af5 $Developer ID Certification Authority1&0$
+  b4b25 Apple Certification Authority1
+  b4b4d Apple Inc.1
+  b4bcf )xEii`k_
+  b4c5b 1? v(m
+  b4ce9 '0%0#
+  b4cf4 http://crl.apple.com/root.crl0
+  b4d47 B9tk
+  b4d6a P9jDt
+  b4d7a #q-_
+  b4ddb  "ror
+  b4e80 Apple Inc.1&0$
+  b4e95 Apple Certification Authority1
+  b4ebd Apple Root CA0
+  b4ece 060425214036Z
+  b4edd 350209214036Z0b1
+  b4f04 Apple Inc.1&0$
+  b4f19 Apple Certification Authority1
+  b4f41 Apple Root CA0
+  b4ff3 , op
+  b510e https://www.apple.com/appleca/0
+  b513f Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+  b52a7 =&g 
+  b52b7 Sj[d
+  b5303 uu!0
+  b532c 0y1-0+
+  b5338 $Developer ID Certification Authority1&0$
+  b5368 Apple Certification Authority1
+  b5390 Apple Inc.1
+  b53ab 221024114930Z
+  b53ba 270201221215Z0
+  b53dc 9D78DG5ACV1@0>
+  b53f0 7Developer ID Application: CoreCode Limited (9D78DG5ACV)1
+  b5433 9D78DG5ACV1
+  b5448 CoreCode Limited1
+  b551c %Lb6
+  b5543 iTZ!&
+  b5578 #}v&y
+  b55cf 40200
+  b55df $http://ocsp.apple.com/ocsp03-devid060
+  b563a Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.06
+  b56fa *http://www.apple.com/certificateauthority/0
+  b577e 20130114000000Z0
+  b5815 I$=0
+  b581e -+_%.
+  b5863 7R~h^ 
+  b58c4 0y1-0+
+  b58d0 $Developer ID Certification Authority1&0$
+  b5900 Apple Certification Authority1
+  b5928 Apple Inc.1
+  b5987 260107171833Z0/
+  b59d2 1/0-
+  b5a1a <?xml version="1.0" encoding="UTF-8"?>
+  b5a41 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+  b5aa8 <plist version="1.0">
+  b5abe <dict>
+  b5ac5 	<key>cdhashes</key>
+  b5ada 	<array>
+  b5ae3 		<data>
+  b5aec 		alAdmOVIc4/qSDL1TH0TKycKY3E=
+  b5b0b 		</data>
+  b5b15 	</array>
+  b5b1f </dict>
+  b5b27 </plist>
+  b5b75 hMJ 
+  b5b98 03(*
+  b5bed kv#y(_
+  b5ce1 20260107171833Z0
+  b5d2a 0|100.
+  b5d36 'Apple Timestamp Certification Authority1&0$
+  b5d69 Apple Certification Authority1
+  b5d91 Apple Inc.1
+  b5dac 260105174054Z
+  b5dbb 260216174053Z0A1
+  b5dd5 Timestamp Signer MA21
+  b5df4 Apple Inc.1
+  b5e9f -3Y]
+  b5f98 http://www.apple.com/appleca0
+  b5fc7 Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+  b609a ,0*0(
+  b60a4 "http://crl.apple.com/timestamp.crl0
+  b614a kndS
+  b616c .}FNk
+  b61c2 [uB~
+  b61d5 t(nEMO
+  b61f8 bC'd
+  b6219 }LWc
+  b624a Apple Inc.1&0$
+  b625f Apple Certification Authority1
+  b6287 Apple Root CA0
+  b6298 120405120244Z
+  b62a7 270405120244Z0|100.
+  b62c0 'Apple Timestamp Certification Authority1&0$
+  b62f3 Apple Certification Authority1
+  b631b Apple Inc.1
+  b6391 Im] 
+  b63f5 (ny_~
+  b6413 &By^
+  b643a t-D>
+  b6442 E~4u&
+  b64b7 '0%0#
+  b64c2 http://crl.apple.com/root.crl0
+  b6562 mzT_
+  b6599 Bsu|QC
+  b65db :m7(
+  b65e1 FeoU
+  b664e Apple Inc.1&0$
+  b6663 Apple Certification Authority1
+  b668b Apple Root CA0
+  b669c 060425214036Z
+  b66ab 350209214036Z0b1
+  b66d2 Apple Inc.1&0$
+  b66e7 Apple Certification Authority1
+  b670f Apple Root CA0
+  b67c1 , op
+  b68dc https://www.apple.com/appleca/0
+  b690d Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+  b6a75 =&g 
+  b6a85 Sj[d
+  b6ad1 uu!1
+  b6ae2 0|100.
+  b6aee 'Apple Timestamp Certification Authority1&0$
+  b6b21 Apple Certification Authority1
+  b6b49 Apple Inc.1
+  b6ba5 260107171833Z0#
+  b6c1a K	&c
+  b6c35 AQ4i'
+  b6c3c .a{>
+  b6cd0 j"k1
+  b6cdb *	C)

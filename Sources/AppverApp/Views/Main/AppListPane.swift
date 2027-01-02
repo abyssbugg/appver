@@ -541,8 +541,13 @@ struct AppTableRow: View {
     private var primary: Color { selected ? .white : UpdatestTheme.primaryText }
     private var secondary: Color { selected ? Color.white.opacity(0.82) : UpdatestTheme.secondaryText }
 
+    /// Compact rows (Updatest View → Compact Rows): single-line rows with
+    /// no release-notes snippet, even when notes exist.
+    private var isCompact: Bool { appState.preferences.compactListMode }
+
     private var notesSnippet: String? {
-        guard appState.preferences.showsListReleaseNotes,
+        guard !isCompact,
+              appState.preferences.showsListReleaseNotes,
               row.updateAvailable,
               let raw = row.check?.resolved?.releaseNotes?.trimmingCharacters(in: .whitespacesAndNewlines),
               !raw.isEmpty else { return nil }
@@ -561,14 +566,15 @@ struct AppTableRow: View {
     }
 
     private var rowHeight: CGFloat {
-        notesSnippet == nil ? UpdatestTheme.rowHeight : 86
+        if isCompact { return UpdatestTheme.compactRowHeight }
+        return notesSnippet == nil ? UpdatestTheme.rowHeight : 86
     }
 
     var body: some View {
         HStack(spacing: 0) {
             Color.clear.frame(width: 19, height: 1)
             VStack(spacing: 2) {
-                AppIconView(path: row.app.path, size: 30)
+                AppIconView(path: row.app.path, size: isCompact ? 22 : 30)
                 Circle()
                     .fill(row.isRunning ? (selected ? Color.white : UpdatestTheme.secondaryText) : Color.clear)
                     .frame(width: 4, height: 4)
@@ -699,6 +705,29 @@ struct AppTableRow: View {
         }
     }
 
+    /// Stage ring for the in-flight install (Updatest parity): a circular
+    /// progress ring driven by StageFractions, with the stage label beside
+    /// it. Falls back to an indeterminate spinner before the first stage
+    /// event arrives.
+    @ViewBuilder
+    private var installProgressRing: some View {
+        if let event = appState.installProgress {
+            HStack(spacing: 6) {
+                ProgressView(value: event.fraction, total: 1.0)
+                    .progressViewStyle(CircularProgressViewStyle())
+                    .controlSize(.small)
+                    .frame(width: 18, height: 18)
+                Text(event.label)
+                    .font(.system(size: 11, weight: .medium))
+                    .foregroundStyle(selected ? UpdatestTheme.accent : Color.white)
+                    .lineLimit(1)
+            }
+            .frame(minWidth: 84, minHeight: 28)
+        } else {
+            ProgressView().controlSize(.small)
+        }
+    }
+
     private var updateHelp: String {
         appState.isHomebrewManagedUpdate(row)
             ? "Update through Homebrew"
@@ -708,8 +737,9 @@ struct AppTableRow: View {
     @ViewBuilder
     private var actionButton: some View {
         if appState.canUpdate(row) {
-            if appState.installInFlightBundleID == row.app.bundleIdentifier
-                || appState.isQueuedOrRunning(bundleID: row.app.bundleIdentifier)
+            if appState.installInFlightBundleID == row.app.bundleIdentifier {
+                installProgressRing
+            } else if appState.isQueuedOrRunning(bundleID: row.app.bundleIdentifier)
                 || appState.homebrewActionInFlight != nil {
                 ProgressView().controlSize(.small)
             } else {

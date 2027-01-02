@@ -17,6 +17,12 @@ public struct VendorAPITarget: Sendable, Hashable {
     public let repo: String
     public let channel: VendorReleaseChannel
     public let assetExtensions: [String]
+    /// Non-GitHub public JSON release feed (e.g. Discord's
+    /// `discord.com/api/updates/darwin`). When set, the source fetches this
+    /// URL instead of GitHub Releases and parses its tolerant schema
+    /// (see `DiscordRelease`); the claim stays info-only — the feed may not
+    /// carry a sha256, and `InstallPlanner` refuses install without one.
+    public let releaseFeedURL: String?
 
     public init(
         bundleIdentifiers: [String],
@@ -24,7 +30,8 @@ public struct VendorAPITarget: Sendable, Hashable {
         owner: String,
         repo: String,
         channel: VendorReleaseChannel,
-        assetExtensions: [String] = ["dmg", "zip"]
+        assetExtensions: [String] = ["dmg", "zip"],
+        releaseFeedURL: String? = nil
     ) {
         self.bundleIdentifiers = bundleIdentifiers
         self.namePrefixes = namePrefixes
@@ -32,6 +39,7 @@ public struct VendorAPITarget: Sendable, Hashable {
         self.repo = repo
         self.channel = channel
         self.assetExtensions = assetExtensions
+        self.releaseFeedURL = releaseFeedURL
     }
 
     public func matches(_ app: InstalledApp) -> Bool {
@@ -63,6 +71,17 @@ public enum VendorAPITargets {
             owner: "pingdotgg",
             repo: "t3code",
             channel: .auto),
+        // Discord's macOS client publishes through discord.com/api/updates
+        // (Updatest parity). Its feed schema is not public documentation, so
+        // the parser is defensive: any unrecognized shape is an honest miss.
+        // GitHub owner/repo are unused for this target.
+        VendorAPITarget(
+            bundleIdentifiers: ["com.hnc.Discord"],
+            namePrefixes: ["Discord"],
+            owner: "",
+            repo: "",
+            channel: .stable,
+            releaseFeedURL: "https://discord.com/api/updates/darwin"),
     ]
 }
 
@@ -89,6 +108,9 @@ public struct VendorAPISource: UpdateSource {
 
     public func fetchUpdateInfo(for app: InstalledApp) async throws -> UpdateInfo? {
         guard let target = targets.first(where: { $0.matches(app) }) else { return nil }
+        if let feed = target.releaseFeedURL {
+            return try await fetchReleaseFeed(for: app, target: target, feedURL: feed)
+        }
         let urlString = "https://api.github.com/repos/\(target.owner)/\(target.repo)/releases?per_page=30"
         guard let url = URL(string: urlString) else { return nil }
         var request = URLRequest(url: url)
@@ -190,6 +212,75 @@ public struct VendorAPISource: UpdateSource {
             return (chosen.name, chosen.url)
         }
         return nil
+    }
+
+    /// Non-GitHub public JSON release feed (Discord). The schema is not
+    /// public documentation, so parsing is defensive: known field names are
+    /// tried in order, unknown shapes are an honest miss (nil), never a
+    /// guessed claim. The claim carries a sha256 only when the feed supplies
+    /// one verbatim — otherwise it stays info-only and `InstallPlanner`
+    /// refuses to install it (the Electron `.unknown` discipline).
+    private func fetchReleaseFeed(
+        for app: InstalledApp, target: VendorAPITarget, feedURL: String
+    ) async throws -> UpdateInfo? {
+        guard let url = URL(string: feedURL), url.scheme?.lowercased() == "https" else { return nil }
+        var request = URLRequest(url: url)
+        request.setValue(Self.userAgent, forHTTPHeaderField: "User-Agent")
+        let (data, response) = try await session.data(for: request, delegate: HTTPSOnlyRedirectDelegate())
+        guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
+            return nil
+        }
+        guard let feed = try? JSONSerialization.jsonObject(with: data) as? [String: Any] else {
+            return nil
+        }
+        guard let version = Self.stringValue(feed["version"] ?? feed["release"])
+            ?? Self.stringValue(feed["latest_version"]),
+              AppVersion(version).isParseable else { return nil }
+        var downloadURL: URL?
+        if let rawURL = Self.stringValue(feed["download_url"] ?? feed["url"] ?? feed["artifact_url"]),
+           let parsed = URL(string: rawURL),
+           parsed.scheme?.lowercased() == "https" {
+            downloadURL = parsed
+        }
+        var sha256: String? = Self.stringValue(feed["sha256"] ?? feed["digest"] ?? feed["checksum"])
+        if let digest = sha256, digest.lowercased().hasPrefix("sha256:") {
+            sha256 = String(digest.dropFirst(7))
+        }
+        let hexDigits = Set("0123456789abcdefABCDEF".unicodeScalars)
+        if let candidate = sha256,
+           candidate.count == 64,
+           candidate.unicodeScalars.allSatisfy({ hexDigits.contains($0) }) {
+            sha256 = candidate.lowercased()
+        } else {
+            sha256 = nil
+        }
+        return UpdateInfo(
+            source: .vendor,
+            newestShortVersion: version,
+            newestBundleVersion: nil,
+            newestBuild: nil,
+            downloadURL: downloadURL,
+            sha256Hex: sha256,
+            minimumSystemVersion: Self.stringValue(feed["minimum_os_version"] ?? feed["minimumSystemVersion"]),
+            releaseDate: Self.stringValue(feed["release_date"] ?? feed["published_at"]).flatMap(Self.parseDate),
+            releaseNotes: nil,
+            confidence: sha256 == nil ? .low : .medium,
+            sourceDetail: "Vendor release feed: \(feedURL)"
+                + (sha256 == nil ? " (no sha256 in feed — info only, install refused)" : ""))
+    }
+
+    private static func stringValue(_ raw: Any?) -> String? {
+        if let s = raw as? String, !s.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty { return s }
+        if let n = raw as? NSNumber { return n.stringValue }
+        return nil
+    }
+
+    private static func parseDate(_ raw: String) -> Date? {
+        let formatter = ISO8601DateFormatter()
+        formatter.formatOptions = [.withInternetDateTime, .withFractionalSeconds]
+        if let date = formatter.date(from: raw) { return date }
+        formatter.formatOptions = [.withInternetDateTime]
+        return formatter.date(from: raw)
     }
 }
 

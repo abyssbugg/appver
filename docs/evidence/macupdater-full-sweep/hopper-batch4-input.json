@@ -1,0 +1,12 @@
+{"addresses":[
+"+[CGIInfoHelper _sendInfoForApp:plist:isMASApp:debugForceSend:appEntry:appInfo:ignoreStatus:]",
+"+[CGIInfoHelper receiveInfoForApp:storeSettings:]",
+"+[CGIInfoHelper sendSparkleReport:path:feedToIgnore:]",
+"+[CGIInfoHelper sendElectronReport:path:]",
+"+[AppScanHelper getMASUpdateinfo:appstoreFixup:appleArcade:]",
+"-[AppDelegate checksumAppBinary]",
+"-[AppDelegate checksumSparkleFramework]",
+"-[AppDelegate checksumCodeResources]",
+"-[PrivilegedInstallHelper descriptionForErrorReports]",
+"+[AppUpdateHelper checkIfPlist:isSameAsOldPlist:forAppInfo:fullPath:weAreDoingCaskRetry:useSparkleURL:caskNameOrDownloadURL:downloadURL:]"
+]}

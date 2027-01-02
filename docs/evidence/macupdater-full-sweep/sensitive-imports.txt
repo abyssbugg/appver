@@ -1,0 +1,14 @@
+_OBJC_CLASS_$_NSTask
+_OBJC_CLASS_$_SMAppService
+_SecCertificateCopyCommonName
+_SecCertificateCopyValues
+_SecCodeCopySigningInformation
+_SecKeyCreateWithData
+_SecKeyVerifySignature
+_SecPolicyCreateSSL
+_SecStaticCodeCheckValidity
+_SecStaticCodeCheckValidityWithErrors
+_SecStaticCodeCreateWithPath
+_SecTrustCopyCertificateChain
+_SecTrustEvaluateWithError
+_SecTrustSetPolicies

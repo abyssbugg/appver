@@ -5,6 +5,17 @@ import AppverCore
 /// Main window — Updatest layout: narrow left icon rail, table-style app list
 /// with Installed / Available / Source columns, Updatest-style detail pane,
 /// and the bottom status bar.
+extension AppAppearance {
+    /// SwiftUI color scheme for this appearance (`.auto` → nil = system).
+    var colorScheme: ColorScheme? {
+        switch self {
+        case .auto: return nil
+        case .light: return .light
+        case .dark: return .dark
+        }
+    }
+}
+
 struct MainWindowView: View {
     @EnvironmentObject private var appState: AppState
     @EnvironmentObject private var glue: GluePanelsModel
@@ -105,7 +116,9 @@ struct MainWindowView: View {
             }
         }
         .onAppear(perform: applyLaunchDefaults)
-        .preferredColorScheme(.dark)
+        // Honor the Appearance preference (auto/light/dark) — forcing
+        // `.dark` here made the Settings picker a no-op for this window.
+        .preferredColorScheme(appState.preferences.appearance.colorScheme)
         .navigationTitle(windowTitle)
         .frame(minWidth: 1100, minHeight: 600)
     }
@@ -163,6 +176,12 @@ struct MainWindowView: View {
         if list.rows.isEmpty { refreshNow() }
         if appState.homebrewSnapshot == nil {
             Task { await appState.loadHomebrewPackages() }
+        }
+        // System tab renders immediately on first open (Updatest parity):
+        // kick off the (slow) softwareupdate check in the background at
+        // launch instead of blocking the tab until the user clicks Refresh.
+        if appState.systemSnapshot == nil {
+            Task { await appState.loadSystemUpdates() }
         }
         applyRequestedSidebar()
     }

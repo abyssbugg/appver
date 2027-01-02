@@ -16,8 +16,9 @@
 #                               ⚠ Sparkle compares CFBundleVersion against the appcast's
 #                               sparkle:version — a release MUST advance BOTH (guarded in
 #                               Scripts/make-release.sh).
-# Automatic checks are hard-off (SUEnableAutomaticChecks=false): self-update runs only
-# through the explicit "Check for Self-Update…" menu action.
+# Automatic checks are ON by default (SUEnableAutomaticChecks=true, Updatest
+# parity): the Settings toggle ("Automatically check for updates") turns them
+# off per-user. Click-driven "Check for Updates" remains available regardless.
 set -euo pipefail
 
 CONFIG=${1:-release}
@@ -36,6 +37,13 @@ rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources" "$APP/Contents/Frameworks"
 
 cp ".build/$CONFIG/AppverApp" "$APP/Contents/MacOS/Appver"
+
+# Privileged helper (dormant). Embed it alongside the main executable so the
+# HelperStatusSheet probe (sibling AppverHelper path) finds it; the gate
+# still refuses until Developer ID + consent switches are set.
+if [ -f ".build/$CONFIG/AppverHelper" ]; then
+  cp ".build/$CONFIG/AppverHelper" "$APP/Contents/MacOS/AppverHelper"
+fi
 
 # Sparkle.framework embed (binary xcframework artifact from the SwiftPM checkout).
 # The binary links @rpath/Sparkle.framework/Versions/B/Sparkle and carries no
@@ -95,7 +103,7 @@ PLIST
 PB=/usr/libexec/PlistBuddy
 $PB -c "Set :CFBundleShortVersionString $VERSION" "$APP/Contents/Info.plist"
 $PB -c "Set :CFBundleVersion $BUILD" "$APP/Contents/Info.plist"
-$PB -c "Add :SUEnableAutomaticChecks bool false" "$APP/Contents/Info.plist"
+$PB -c "Add :SUEnableAutomaticChecks bool true" "$APP/Contents/Info.plist"
 FEED_URL="${APPVER_FEED_URL:-https://raw.githubusercontent.com/abyssbugg/appver/main/appcast.xml}"
 $PB -c "Add :SUFeedURL string $FEED_URL" "$APP/Contents/Info.plist"
 # PUBLIC EdDSA key (safe to commit — the private half lives ONLY in the owner's
@@ -104,9 +112,24 @@ PUBLIC_ED_KEY="${APPVER_PUBLIC_ED_KEY:-MHC1fFI4O3w/kNBDff8VIxJaJ/vkpyUrKiNvr73n2
 $PB -c "Add :SUPublicEDKey string $PUBLIC_ED_KEY" "$APP/Contents/Info.plist"
 
 # Sign nested code first, then the outer bundle (Sparkle validates its own
-# helpers' signatures at runtime). Ad-hoc personal-use signing for now —
-# Developer ID + notarization is the documented future slot (no distribution
-# claims until the owner enrolls: AGENTS.md LOCKED decision 9).
-codesign --force --deep --sign - "$APP/Contents/Frameworks/Sparkle.framework" >/dev/null 2>&1
-codesign --force --sign - "$APP" >/dev/null 2>&1
+# helpers' signatures at runtime). Default identity: the owner's Apple
+# Development cert (team 2S5339KJAY, valid to Dec 2027) when present —
+# real team ID + hardened runtime for local builds. APPVER_SIGN_IDENTITY
+# overrides; "-" forces ad-hoc (CI / no-keychain machines). Developer ID +
+# notarization stays the pending distribution slot (AGENTS.md decision 9);
+# development certificates cannot sign privileged helpers for distribution.
+SIGN_IDENTITY="${APPVER_SIGN_IDENTITY:-}"
+if [ -z "$SIGN_IDENTITY" ] && security find-identity -v -p codesigning 2>/dev/null \
+     | grep -q 'Apple Development: kageyaama@icloud.com (2S5339KJAY)'; then
+  SIGN_IDENTITY="Apple Development: kageyaama@icloud.com (2S5339KJAY)"
+fi
+if [ -z "$SIGN_IDENTITY" ]; then SIGN_IDENTITY="-"; fi
+echo "Signing with identity: $SIGN_IDENTITY"
+codesign --force --deep --sign "$SIGN_IDENTITY" "$APP/Contents/Frameworks/Sparkle.framework" >/dev/null 2>&1
+# Sign the helper explicitly (SwiftPM ships it linker-signed; bundle signing
+# alone does not re-sign nested executables without --deep).
+if [ -f "$APP/Contents/MacOS/AppverHelper" ]; then
+  codesign --force --sign "$SIGN_IDENTITY" "$APP/Contents/MacOS/AppverHelper" >/dev/null 2>&1
+fi
+codesign --force --sign "$SIGN_IDENTITY" "$APP" >/dev/null 2>&1
 echo "Assembled: $APP"

@@ -76,8 +76,10 @@ struct HelperInstallServiceTests {
         // Never auto-start: a loaded entry stays dormant (§6 mirror).
         #expect(dict["RunAtLoad"] as? Bool == false)
         #expect(dict["AssociatedBundleIdentifiers"] as? [String] == ["io.appver.Appver"])
-        // Exactly the five real launchd keys — nothing invented.
-        #expect(dict.count == 5)
+        // Exactly six real launchd keys: five base + MachServices (a Mach
+        // service, not a plain job) — nothing invented.
+        #expect(dict.count == 6)
+        #expect((dict["MachServices"] as? [String: Bool])?["io.appver.Appver.PrivilegedInstallHelper"] == true)
     }
 
     @Test

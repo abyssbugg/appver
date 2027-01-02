@@ -61,7 +61,7 @@ public struct SoftwareUpdateNotesService: Sendable {
         request.timeoutInterval = 15
         request.setValue("Appver/0.1 (macOS)", forHTTPHeaderField: "User-Agent")
         do {
-            let (data, response) = try await session.data(for: request)
+            let (data, response) = try await session.data(for: request, delegate: HTTPSOnlyRedirectDelegate())
             guard let http = response as? HTTPURLResponse, http.statusCode == 200,
                   http.url?.scheme?.lowercased() == "https" else { return nil }
             return data

@@ -104,8 +104,9 @@ extension AppState {
     /// vanished-row branch (nil otherwise; never a silent no-op, never a
     /// fabricated success):
     /// - `.openMainWindow` → ``openMainWindowFromNotification()``.
-    /// - `.stageInstall` → ``requestInstall(bundleID:)`` ONLY when the app
-    ///   is still in the current rows.
+    /// - `.stageInstall` → ``stageNotificationInstall(bundleID:appName:)``:
+    ///   stages the owner-run CLI command (pasteboard only) when the row is
+    ///   still present and its claim is installable; NEVER installs.
     /// - `.ignored` → executes nothing.
     func routeNotificationAction(
         _ outcome: NotificationActionRouter.Outcome
@@ -115,13 +116,43 @@ extension AppState {
             openMainWindowFromNotification()
             return nil
         case .stageInstall(let bundleID, let appName):
-            if list.rows.contains(where: { $0.app.bundleIdentifier == bundleID }) {
-                Task { await requestInstall(bundleID: bundleID) }
-                return nil
-            }
-            return "Update for \(appName): it is no longer in the current list — run a check and update it from the window."
+            return stageNotificationInstall(bundleID: bundleID, appName: appName)
         case .ignored:
             return nil
+        }
+    }
+
+    /// Notification "Stage Install Command" — the pasteboard-only staging
+    /// the action's label promises. Refuses honestly (returns the error
+    /// text) when the row vanished, carries no update verdict, or the
+    /// planner refuses the claim (the same gate the click path runs, so a
+    /// notification can never stage a command the window would refuse).
+    /// On success the exact CLI command is copied and published exactly
+    /// like a window stage; nothing downloads, swaps, or executes.
+    func stageNotificationInstall(bundleID: String, appName: String) -> String? {
+        // Decision is pure (NotificationStageDecision, AppverCore — unit
+        // proven); this adapter only resolves the row, asks the planner,
+        // and writes the pasteboard. Nothing downloads or executes.
+        let row = list.rows.first(where: { $0.app.bundleIdentifier == bundleID })
+        let check = row?.check
+        let update = check?.resolved
+        let installable: Bool? = {
+            guard let row, let update else { return nil }
+            return InstallPlanner.installability(app: row.app, update: update) == .installable
+        }()
+        switch NotificationStageDecision.decide(
+            appName: row?.app.name ?? appName,
+            rowPresent: row != nil,
+            verdict: check?.verdict,
+            hasResolvedClaim: update != nil,
+            isMacAppStore: row?.app.isMacAppStore ?? false,
+            installable: installable
+        ) {
+        case .stage(let command):
+            stageCommand(command, bundleID: bundleID)
+            return nil
+        case .refuse(let message):
+            return message
         }
     }
 
